@@ -1,0 +1,8858 @@
+{
+ "status": "live",
+ "updated": "2026-12-05T15:47:49Z",
+ "mode": "hiscore_oldschool_hardcore_mains",
+ "overall": [
+  {
+   "rank": 1,
+   "name": "HCW Alfie",
+   "total": 2098,
+   "xp": 128337543,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 2,
+   "name": "HC BEARD",
+   "total": 2058,
+   "xp": 123354693,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 3,
+   "name": "50calRagDoll",
+   "total": 1930,
+   "xp": 73241293,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 4,
+   "name": "Dan tini",
+   "total": 1915,
+   "xp": 67751868,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 5,
+   "name": "3a egirl",
+   "total": 1898,
+   "xp": 83798786,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 6,
+   "name": "mooky wooky1",
+   "total": 1880,
+   "xp": 72967413,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 7,
+   "name": "Overcooking",
+   "total": 1865,
+   "xp": 52369770,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 8,
+   "name": "KlLLA DUCK",
+   "total": 1856,
+   "xp": 59859457,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 9,
+   "name": "pet bnuuy",
+   "total": 1854,
+   "xp": 70674876,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 10,
+   "name": "GhostsAhoy4",
+   "total": 1851,
+   "xp": 94334259,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 11,
+   "name": "TP at 1HP",
+   "total": 1849,
+   "xp": 72740738,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 12,
+   "name": "TN1K CRAFT",
+   "total": 1849,
+   "xp": 62146222,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 13,
+   "name": "MuspahManiac",
+   "total": 1846,
+   "xp": 75592342,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 14,
+   "name": "Munchey xD",
+   "total": 1844,
+   "xp": 68527625,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 15,
+   "name": "Corun HCW",
+   "total": 1841,
+   "xp": 63258962,
+   "dead": true,
+   "died_at": "2026-12-03T16:55:09Z"
+  },
+  {
+   "rank": 16,
+   "name": "hard coxie",
+   "total": 1837,
+   "xp": 70341176,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 17,
+   "name": "bomboclat72",
+   "total": 1836,
+   "xp": 70925507,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 18,
+   "name": "NOSWAPNOALTS",
+   "total": 1824,
+   "xp": 45748595,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 19,
+   "name": "Scottcore",
+   "total": 1820,
+   "xp": 68069693,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 20,
+   "name": "Life Timer",
+   "total": 1820,
+   "xp": 48697454,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 21,
+   "name": "Benobie",
+   "total": 1811,
+   "xp": 55709359,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 22,
+   "name": "Saeldor",
+   "total": 1807,
+   "xp": 52436638,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 23,
+   "name": "Ozempic67",
+   "total": 1806,
+   "xp": 50241848,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 24,
+   "name": "pixel sae",
+   "total": 1805,
+   "xp": 56765288,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 25,
+   "name": "ReeeBye",
+   "total": 1805,
+   "xp": 38913437,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 26,
+   "name": "ADDY H",
+   "total": 1800,
+   "xp": 105734484,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 27,
+   "name": "Savikuono",
+   "total": 1800,
+   "xp": 48380521,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 28,
+   "name": "Bailllie",
+   "total": 1799,
+   "xp": 73852474,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 29,
+   "name": "Endanger Rod",
+   "total": 1795,
+   "xp": 48890899,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 30,
+   "name": "Wigib HCW",
+   "total": 1793,
+   "xp": 45432981,
+   "dead": true,
+   "died_at": "2026-11-29T10:11:20Z"
+  },
+  {
+   "rank": 31,
+   "name": "SoloMssion",
+   "total": 1791,
+   "xp": 49926147,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 32,
+   "name": "pnv",
+   "total": 1790,
+   "xp": 39230946,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 33,
+   "name": "MainingSwap",
+   "total": 1789,
+   "xp": 45983445,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 34,
+   "name": "Mind Yo Self",
+   "total": 1789,
+   "xp": 38917690,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 35,
+   "name": "Visst 2Mbits",
+   "total": 1789,
+   "xp": 38064106,
+   "dead": true,
+   "died_at": "2026-12-02T01:07:27Z"
+  },
+  {
+   "rank": 36,
+   "name": "87longbow341",
+   "total": 1787,
+   "xp": 56235083,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 37,
+   "name": "UNICEF HC",
+   "total": 1787,
+   "xp": 48239300,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 38,
+   "name": "Oppai Gyunyu",
+   "total": 1778,
+   "xp": 52171594,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 39,
+   "name": "eenter",
+   "total": 1776,
+   "xp": 50273172,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 40,
+   "name": "Pesky Toads",
+   "total": 1771,
+   "xp": 61069154,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 41,
+   "name": "Glub Grub",
+   "total": 1771,
+   "xp": 52290398,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 42,
+   "name": "Laggade",
+   "total": 1771,
+   "xp": 36287444,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 43,
+   "name": "Oispa Hp",
+   "total": 1771,
+   "xp": 35302711,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 44,
+   "name": "Fatguard sdf",
+   "total": 1770,
+   "xp": 51531105,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 45,
+   "name": "Cold Is Old",
+   "total": 1766,
+   "xp": 63577256,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 46,
+   "name": "boo ya",
+   "total": 1766,
+   "xp": 54302891,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 47,
+   "name": "1t calls",
+   "total": 1765,
+   "xp": 60822241,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 48,
+   "name": "Clemzima",
+   "total": 1764,
+   "xp": 34393562,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 49,
+   "name": "Adios Time",
+   "total": 1761,
+   "xp": 36550867,
+   "dead": false,
+   "died_at": null
+  },
+  {
+   "rank": 50,
+   "name": "Vaix",
+   "total": 1760,
+   "xp": 41936449,
+   "dead": false,
+   "died_at": null
+  }
+ ],
+ "skills": {
+  "Attack": [
+   {
+    "rank": 1,
+    "name": "HCW Devanir",
+    "level": 99,
+    "xp": 13069439,
+    "dead": false
+   },
+   {
+    "rank": 2,
+    "name": "Maztism",
+    "level": 98,
+    "xp": 12979984,
+    "dead": false
+   },
+   {
+    "rank": 3,
+    "name": "AttackDiff",
+    "level": 96,
+    "xp": 10361865,
+    "dead": false
+   },
+   {
+    "rank": 4,
+    "name": "OneHotCake",
+    "level": 94,
+    "xp": 8499221,
+    "dead": false
+   },
+   {
+    "rank": 5,
+    "name": "Hcm Otter",
+    "level": 93,
+    "xp": 7702382,
+    "dead": false
+   },
+   {
+    "rank": 6,
+    "name": "HCW Alfie",
+    "level": 93,
+    "xp": 7699901,
+    "dead": false
+   },
+   {
+    "rank": 7,
+    "name": "OneWayTrip",
+    "level": 93,
+    "xp": 7242548,
+    "dead": false
+   },
+   {
+    "rank": 8,
+    "name": "More Pk Saw",
+    "level": 92,
+    "xp": 7168285,
+    "dead": false
+   },
+   {
+    "rank": 9,
+    "name": "Hxc Paladin",
+    "level": 92,
+    "xp": 6837993,
+    "dead": false
+   },
+   {
+    "rank": 10,
+    "name": "10v10v10v10",
+    "level": 92,
+    "xp": 6660311,
+    "dead": false
+   },
+   {
+    "rank": 11,
+    "name": "hcm otter3",
+    "level": 92,
+    "xp": 6614712,
+    "dead": false
+   },
+   {
+    "rank": 12,
+    "name": "br0therkyle5",
+    "level": 92,
+    "xp": 6531320,
+    "dead": false
+   },
+   {
+    "rank": 13,
+    "name": "HCworld07",
+    "level": 92,
+    "xp": 6524497,
+    "dead": false
+   },
+   {
+    "rank": 14,
+    "name": "GET IT HARD",
+    "level": 92,
+    "xp": 6518809,
+    "dead": false
+   },
+   {
+    "rank": 15,
+    "name": "Lopiusdopius",
+    "level": 91,
+    "xp": 6127997,
+    "dead": false
+   },
+   {
+    "rank": 16,
+    "name": "Aja",
+    "level": 91,
+    "xp": 5913930,
+    "dead": false
+   },
+   {
+    "rank": 17,
+    "name": "Pixeliest",
+    "level": 90,
+    "xp": 5902766,
+    "dead": false
+   },
+   {
+    "rank": 18,
+    "name": "wolk away",
+    "level": 90,
+    "xp": 5805027,
+    "dead": false
+   },
+   {
+    "rank": 19,
+    "name": "Kimvincible",
+    "level": 90,
+    "xp": 5782123,
+    "dead": false
+   },
+   {
+    "rank": 20,
+    "name": "infected bob",
+    "level": 90,
+    "xp": 5663704,
+    "dead": false
+   },
+   {
+    "rank": 21,
+    "name": "Helios light",
+    "level": 90,
+    "xp": 5645288,
+    "dead": false
+   },
+   {
+    "rank": 22,
+    "name": "Hard Ockerus",
+    "level": 90,
+    "xp": 5592952,
+    "dead": false
+   },
+   {
+    "rank": 23,
+    "name": "Rad0nks",
+    "level": 90,
+    "xp": 5589720,
+    "dead": false
+   },
+   {
+    "rank": 24,
+    "name": "hcm Otter2",
+    "level": 90,
+    "xp": 5568322,
+    "dead": false
+   },
+   {
+    "rank": 25,
+    "name": "Ebp9T",
+    "level": 90,
+    "xp": 5516745,
+    "dead": false
+   },
+   {
+    "rank": 26,
+    "name": "SireCheese",
+    "level": 90,
+    "xp": 5380728,
+    "dead": false
+   },
+   {
+    "rank": 27,
+    "name": "EasyOutplay1",
+    "level": 90,
+    "xp": 5379133,
+    "dead": false
+   },
+   {
+    "rank": 28,
+    "name": "1t calls",
+    "level": 90,
+    "xp": 5361954,
+    "dead": false
+   },
+   {
+    "rank": 29,
+    "name": "mooky wooky2",
+    "level": 90,
+    "xp": 5361111,
+    "dead": false
+   },
+   {
+    "rank": 30,
+    "name": "Mr D1ngl3",
+    "level": 90,
+    "xp": 5355277,
+    "dead": false
+   },
+   {
+    "rank": 31,
+    "name": "billybob38",
+    "level": 90,
+    "xp": 5348096,
+    "dead": false
+   },
+   {
+    "rank": 32,
+    "name": "Polar Goose",
+    "level": 90,
+    "xp": 5347181,
+    "dead": false
+   },
+   {
+    "rank": 33,
+    "name": "Pukenangina",
+    "level": 90,
+    "xp": 5346418,
+    "dead": false
+   },
+   {
+    "rank": 34,
+    "name": "Thaidee HCW",
+    "level": 89,
+    "xp": 5294927,
+    "dead": false
+   },
+   {
+    "rank": 35,
+    "name": "HCM Bullet",
+    "level": 89,
+    "xp": 5285867,
+    "dead": false
+   },
+   {
+    "rank": 36,
+    "name": "pepecucumber",
+    "level": 89,
+    "xp": 5271275,
+    "dead": false
+   },
+   {
+    "rank": 37,
+    "name": "TokHaar-Core",
+    "level": 89,
+    "xp": 5120149,
+    "dead": false
+   },
+   {
+    "rank": 38,
+    "name": "CITY E-BIKE",
+    "level": 89,
+    "xp": 5115984,
+    "dead": false
+   },
+   {
+    "rank": 39,
+    "name": "HCbtw Hands",
+    "level": 89,
+    "xp": 5103293,
+    "dead": false
+   },
+   {
+    "rank": 40,
+    "name": "hcm otter4",
+    "level": 89,
+    "xp": 4966614,
+    "dead": false
+   },
+   {
+    "rank": 41,
+    "name": "Sp33dy AC",
+    "level": 89,
+    "xp": 4947155,
+    "dead": false
+   },
+   {
+    "rank": 42,
+    "name": "DogDaFrog",
+    "level": 89,
+    "xp": 4930276,
+    "dead": false
+   },
+   {
+    "rank": 43,
+    "name": "Da Tank ar",
+    "level": 89,
+    "xp": 4899358,
+    "dead": false
+   },
+   {
+    "rank": 44,
+    "name": "AC Tangie",
+    "level": 89,
+    "xp": 4871272,
+    "dead": false
+   },
+   {
+    "rank": 45,
+    "name": "i_afk_crab_2",
+    "level": 89,
+    "xp": 4863382,
+    "dead": false
+   },
+   {
+    "rank": 46,
+    "name": "Kalmaarbwan",
+    "level": 88,
+    "xp": 4798769,
+    "dead": false
+   },
+   {
+    "rank": 47,
+    "name": "HCWPrayIPK",
+    "level": 88,
+    "xp": 4609146,
+    "dead": false
+   },
+   {
+    "rank": 48,
+    "name": "NALDSMCDO",
+    "level": 88,
+    "xp": 4547605,
+    "dead": false
+   },
+   {
+    "rank": 49,
+    "name": "DagonHaiMage",
+    "level": 88,
+    "xp": 4432879,
+    "dead": false
+   },
+   {
+    "rank": 50,
+    "name": "proggyyy",
+    "level": 88,
+    "xp": 4386686,
+    "dead": false
+   }
+  ],
+  "Defence": [
+   {
+    "rank": 1,
+    "name": "Pooping Days",
+    "level": 99,
+    "xp": 13373918,
+    "dead": false
+   },
+   {
+    "rank": 2,
+    "name": "baoxing",
+    "level": 99,
+    "xp": 13107009,
+    "dead": false
+   },
+   {
+    "rank": 3,
+    "name": "br0therkyle5",
+    "level": 99,
+    "xp": 13035327,
+    "dead": false
+   },
+   {
+    "rank": 4,
+    "name": "10v10v10v10",
+    "level": 97,
+    "xp": 11711792,
+    "dead": false
+   },
+   {
+    "rank": 5,
+    "name": "mattdafuuuuh",
+    "level": 96,
+    "xp": 9865260,
+    "dead": false
+   },
+   {
+    "rank": 6,
+    "name": "SunnyEllz",
+    "level": 95,
+    "xp": 8794383,
+    "dead": false
+   },
+   {
+    "rank": 7,
+    "name": "Raatuh",
+    "level": 94,
+    "xp": 8122642,
+    "dead": false
+   },
+   {
+    "rank": 8,
+    "name": "Nuko But HC",
+    "level": 93,
+    "xp": 7662227,
+    "dead": false
+   },
+   {
+    "rank": 9,
+    "name": "Kalmaarbwan",
+    "level": 93,
+    "xp": 7625126,
+    "dead": false
+   },
+   {
+    "rank": 10,
+    "name": "BIG J P",
+    "level": 93,
+    "xp": 7450635,
+    "dead": false
+   },
+   {
+    "rank": 11,
+    "name": "OneWayTrip",
+    "level": 93,
+    "xp": 7321385,
+    "dead": false
+   },
+   {
+    "rank": 12,
+    "name": "GhostsAhoy4",
+    "level": 93,
+    "xp": 7277512,
+    "dead": false
+   },
+   {
+    "rank": 13,
+    "name": "Prison Cig",
+    "level": 92,
+    "xp": 6997123,
+    "dead": false
+   },
+   {
+    "rank": 14,
+    "name": "KlLLA CROC",
+    "level": 92,
+    "xp": 6922742,
+    "dead": false
+   },
+   {
+    "rank": 15,
+    "name": "Manked HC",
+    "level": 92,
+    "xp": 6906750,
+    "dead": false
+   },
+   {
+    "rank": 16,
+    "name": "Guardian BA",
+    "level": 92,
+    "xp": 6866685,
+    "dead": false
+   },
+   {
+    "rank": 17,
+    "name": "65NORTHSOUTH",
+    "level": 92,
+    "xp": 6782323,
+    "dead": false
+   },
+   {
+    "rank": 18,
+    "name": "Cold Is Old",
+    "level": 92,
+    "xp": 6676059,
+    "dead": false
+   },
+   {
+    "rank": 19,
+    "name": "3a egirl",
+    "level": 91,
+    "xp": 6509684,
+    "dead": false
+   },
+   {
+    "rank": 20,
+    "name": "Hcm atm",
+    "level": 91,
+    "xp": 6506880,
+    "dead": false
+   },
+   {
+    "rank": 21,
+    "name": "BIG DAAAAWG",
+    "level": 91,
+    "xp": 6305667,
+    "dead": false
+   },
+   {
+    "rank": 22,
+    "name": "BorkPlanker",
+    "level": 91,
+    "xp": 6202434,
+    "dead": false
+   },
+   {
+    "rank": 23,
+    "name": "Duncann",
+    "level": 91,
+    "xp": 6198182,
+    "dead": false
+   },
+   {
+    "rank": 24,
+    "name": "SunnyEly",
+    "level": 91,
+    "xp": 6034122,
+    "dead": false
+   },
+   {
+    "rank": 25,
+    "name": "infected bob",
+    "level": 90,
+    "xp": 5718957,
+    "dead": false
+   },
+   {
+    "rank": 26,
+    "name": "HC Snoo",
+    "level": 90,
+    "xp": 5575095,
+    "dead": false
+   },
+   {
+    "rank": 27,
+    "name": "COXSKIP",
+    "level": 90,
+    "xp": 5535791,
+    "dead": false
+   },
+   {
+    "rank": 28,
+    "name": "WhiteLightGn",
+    "level": 90,
+    "xp": 5481746,
+    "dead": false
+   },
+   {
+    "rank": 29,
+    "name": "dhca",
+    "level": 90,
+    "xp": 5456220,
+    "dead": false
+   },
+   {
+    "rank": 30,
+    "name": "Bailllie",
+    "level": 90,
+    "xp": 5448180,
+    "dead": false
+   },
+   {
+    "rank": 31,
+    "name": "ODA A MIDGET",
+    "level": 90,
+    "xp": 5434536,
+    "dead": false
+   },
+   {
+    "rank": 32,
+    "name": "Polar Goose",
+    "level": 90,
+    "xp": 5357220,
+    "dead": false
+   },
+   {
+    "rank": 33,
+    "name": "Teletuby",
+    "level": 90,
+    "xp": 5352096,
+    "dead": false
+   },
+   {
+    "rank": 34,
+    "name": "McSkittles73",
+    "level": 90,
+    "xp": 5350317,
+    "dead": false
+   },
+   {
+    "rank": 35,
+    "name": "L0LOL",
+    "level": 90,
+    "xp": 5348458,
+    "dead": false
+   },
+   {
+    "rank": 36,
+    "name": "Too Nexlife",
+    "level": 89,
+    "xp": 5319693,
+    "dead": false
+   },
+   {
+    "rank": 37,
+    "name": "TP at 1HP",
+    "level": 89,
+    "xp": 5218405,
+    "dead": false
+   },
+   {
+    "rank": 38,
+    "name": "boo ya",
+    "level": 89,
+    "xp": 5137193,
+    "dead": false
+   },
+   {
+    "rank": 39,
+    "name": "Gaycore 90s",
+    "level": 89,
+    "xp": 4958168,
+    "dead": false
+   },
+   {
+    "rank": 40,
+    "name": "g unit HC",
+    "level": 89,
+    "xp": 4927526,
+    "dead": false
+   },
+   {
+    "rank": 41,
+    "name": "i_afk_crab_2",
+    "level": 89,
+    "xp": 4863382,
+    "dead": false
+   },
+   {
+    "rank": 42,
+    "name": "bomboclat72",
+    "level": 89,
+    "xp": 4844021,
+    "dead": false
+   },
+   {
+    "rank": 43,
+    "name": "Munchey xD",
+    "level": 88,
+    "xp": 4812675,
+    "dead": false
+   },
+   {
+    "rank": 44,
+    "name": "HC BEARD",
+    "level": 88,
+    "xp": 4741327,
+    "dead": false
+   },
+   {
+    "rank": 45,
+    "name": "TarToush",
+    "level": 88,
+    "xp": 4675146,
+    "dead": false
+   },
+   {
+    "rank": 46,
+    "name": "byoalt",
+    "level": 88,
+    "xp": 4642282,
+    "dead": false
+   },
+   {
+    "rank": 47,
+    "name": "1t calls",
+    "level": 88,
+    "xp": 4578062,
+    "dead": false
+   },
+   {
+    "rank": 48,
+    "name": "1 HC To Go",
+    "level": 88,
+    "xp": 4490113,
+    "dead": false
+   },
+   {
+    "rank": 49,
+    "name": "IceHCW",
+    "level": 88,
+    "xp": 4481889,
+    "dead": false
+   },
+   {
+    "rank": 50,
+    "name": "fat rat rick",
+    "level": 88,
+    "xp": 4392691,
+    "dead": false
+   }
+  ],
+  "Strength": [
+   {
+    "rank": 1,
+    "name": "GET IT HARD",
+    "level": 99,
+    "xp": 18681749,
+    "dead": false
+   },
+   {
+    "rank": 2,
+    "name": "TheFlexMan",
+    "level": 99,
+    "xp": 17590562,
+    "dead": false
+   },
+   {
+    "rank": 3,
+    "name": "lea1959",
+    "level": 99,
+    "xp": 17574731,
+    "dead": false
+   },
+   {
+    "rank": 4,
+    "name": "Big Netyhu",
+    "level": 99,
+    "xp": 16657403,
+    "dead": false
+   },
+   {
+    "rank": 5,
+    "name": "carbondated6",
+    "level": 99,
+    "xp": 14549230,
+    "dead": false
+   },
+   {
+    "rank": 6,
+    "name": "Pixeliest",
+    "level": 99,
+    "xp": 14112924,
+    "dead": false
+   },
+   {
+    "rank": 7,
+    "name": "Hard Apparat",
+    "level": 99,
+    "xp": 13341086,
+    "dead": false
+   },
+   {
+    "rank": 8,
+    "name": "Check Pointo",
+    "level": 99,
+    "xp": 13279870,
+    "dead": false
+   },
+   {
+    "rank": 9,
+    "name": "DogDaFrog",
+    "level": 99,
+    "xp": 13221265,
+    "dead": false
+   },
+   {
+    "rank": 10,
+    "name": "Dry Corpse",
+    "level": 99,
+    "xp": 13209859,
+    "dead": false
+   },
+   {
+    "rank": 11,
+    "name": "Naukkissss",
+    "level": 99,
+    "xp": 13202176,
+    "dead": false
+   },
+   {
+    "rank": 12,
+    "name": "OutCrow",
+    "level": 99,
+    "xp": 13146811,
+    "dead": false
+   },
+   {
+    "rank": 13,
+    "name": "Norzor",
+    "level": 99,
+    "xp": 13133122,
+    "dead": false
+   },
+   {
+    "rank": 14,
+    "name": "Maztism",
+    "level": 99,
+    "xp": 13116803,
+    "dead": false
+   },
+   {
+    "rank": 15,
+    "name": "baoxing",
+    "level": 99,
+    "xp": 13091777,
+    "dead": false
+   },
+   {
+    "rank": 16,
+    "name": "Haro Hans",
+    "level": 99,
+    "xp": 13085076,
+    "dead": false
+   },
+   {
+    "rank": 17,
+    "name": "HCW Ponyo",
+    "level": 99,
+    "xp": 13082323,
+    "dead": false
+   },
+   {
+    "rank": 18,
+    "name": "OneHotCake",
+    "level": 99,
+    "xp": 13074305,
+    "dead": false
+   },
+   {
+    "rank": 19,
+    "name": "HCW aubury",
+    "level": 99,
+    "xp": 13055788,
+    "dead": false
+   },
+   {
+    "rank": 20,
+    "name": "Nuko But HC",
+    "level": 99,
+    "xp": 13051059,
+    "dead": false
+   },
+   {
+    "rank": 21,
+    "name": "DavidisHard",
+    "level": 99,
+    "xp": 13048869,
+    "dead": false
+   },
+   {
+    "rank": 22,
+    "name": "fat rat rick",
+    "level": 99,
+    "xp": 13047581,
+    "dead": false
+   },
+   {
+    "rank": 23,
+    "name": "Hashleepy",
+    "level": 99,
+    "xp": 13045080,
+    "dead": false
+   },
+   {
+    "rank": 24,
+    "name": "HC Adder",
+    "level": 99,
+    "xp": 13044552,
+    "dead": false
+   },
+   {
+    "rank": 25,
+    "name": "SunnyEly",
+    "level": 99,
+    "xp": 13044444,
+    "dead": false
+   },
+   {
+    "rank": 26,
+    "name": "bV60",
+    "level": 99,
+    "xp": 13041033,
+    "dead": false
+   },
+   {
+    "rank": 27,
+    "name": "Road Rebel",
+    "level": 99,
+    "xp": 13039690,
+    "dead": false
+   },
+   {
+    "rank": 28,
+    "name": "ReformNow",
+    "level": 99,
+    "xp": 13039685,
+    "dead": false
+   },
+   {
+    "rank": 29,
+    "name": "HCW Leachi",
+    "level": 99,
+    "xp": 13039211,
+    "dead": false
+   },
+   {
+    "rank": 30,
+    "name": "World of HC",
+    "level": 99,
+    "xp": 13039025,
+    "dead": false
+   },
+   {
+    "rank": 31,
+    "name": "SunnyEllz",
+    "level": 99,
+    "xp": 13036655,
+    "dead": false
+   },
+   {
+    "rank": 32,
+    "name": "highcore420",
+    "level": 99,
+    "xp": 13036370,
+    "dead": false
+   },
+   {
+    "rank": 33,
+    "name": "Lopiusdopius",
+    "level": 99,
+    "xp": 13036367,
+    "dead": false
+   },
+   {
+    "rank": 34,
+    "name": "yeen myslime",
+    "level": 99,
+    "xp": 13034994,
+    "dead": false
+   },
+   {
+    "rank": 35,
+    "name": "Graardcore",
+    "level": 99,
+    "xp": 13034763,
+    "dead": false
+   },
+   {
+    "rank": 36,
+    "name": "HCW Neo",
+    "level": 99,
+    "xp": 13034720,
+    "dead": false
+   },
+   {
+    "rank": 37,
+    "name": "mattdafuuuuh",
+    "level": 99,
+    "xp": 13034672,
+    "dead": false
+   },
+   {
+    "rank": 38,
+    "name": "bob wiperton",
+    "level": 99,
+    "xp": 13034662,
+    "dead": false
+   },
+   {
+    "rank": 39,
+    "name": "mooky wooky2",
+    "level": 99,
+    "xp": 13034660,
+    "dead": false
+   },
+   {
+    "rank": 40,
+    "name": "RI229x",
+    "level": 99,
+    "xp": 13034500,
+    "dead": false
+   },
+   {
+    "rank": 41,
+    "name": "Peolda",
+    "level": 99,
+    "xp": 13034466,
+    "dead": false
+   },
+   {
+    "rank": 42,
+    "name": "hcworldguy67",
+    "level": 99,
+    "xp": 13034439,
+    "dead": false
+   },
+   {
+    "rank": 43,
+    "name": "silverchillx",
+    "level": 98,
+    "xp": 12876007,
+    "dead": false
+   },
+   {
+    "rank": 44,
+    "name": "Lino de Hond",
+    "level": 98,
+    "xp": 12856450,
+    "dead": false
+   },
+   {
+    "rank": 45,
+    "name": "Hard Ockerus",
+    "level": 98,
+    "xp": 12674009,
+    "dead": false
+   },
+   {
+    "rank": 46,
+    "name": "Aja",
+    "level": 98,
+    "xp": 12626787,
+    "dead": false
+   },
+   {
+    "rank": 47,
+    "name": "ZenSuuri",
+    "level": 98,
+    "xp": 12548299,
+    "dead": false
+   },
+   {
+    "rank": 48,
+    "name": "Ashleys Hard",
+    "level": 98,
+    "xp": 12527457,
+    "dead": false
+   },
+   {
+    "rank": 49,
+    "name": "711Sushi",
+    "level": 98,
+    "xp": 12495966,
+    "dead": false
+   },
+   {
+    "rank": 50,
+    "name": "Deathbysnoo",
+    "level": 98,
+    "xp": 12345386,
+    "dead": false
+   }
+  ],
+  "Hitpoints": [
+   {
+    "rank": 1,
+    "name": "10v10v10v10",
+    "level": 99,
+    "xp": 24099528,
+    "dead": false
+   },
+   {
+    "rank": 2,
+    "name": "Pooping Days",
+    "level": 99,
+    "xp": 22820882,
+    "dead": false
+   },
+   {
+    "rank": 3,
+    "name": "fat rat rick",
+    "level": 99,
+    "xp": 18054456,
+    "dead": false
+   },
+   {
+    "rank": 4,
+    "name": "GhostsAhoy4",
+    "level": 99,
+    "xp": 16984749,
+    "dead": false
+   },
+   {
+    "rank": 5,
+    "name": "Maztism",
+    "level": 99,
+    "xp": 16453217,
+    "dead": false
+   },
+   {
+    "rank": 6,
+    "name": "Raatuh",
+    "level": 99,
+    "xp": 16309325,
+    "dead": false
+   },
+   {
+    "rank": 7,
+    "name": "mattdafuuuuh",
+    "level": 99,
+    "xp": 15710703,
+    "dead": false
+   },
+   {
+    "rank": 8,
+    "name": "IceHCW",
+    "level": 99,
+    "xp": 14749115,
+    "dead": false
+   },
+   {
+    "rank": 9,
+    "name": "COXSKIP",
+    "level": 99,
+    "xp": 14497874,
+    "dead": false
+   },
+   {
+    "rank": 10,
+    "name": "1ynA",
+    "level": 99,
+    "xp": 14468720,
+    "dead": false
+   },
+   {
+    "rank": 11,
+    "name": "Kalmaarbwan",
+    "level": 99,
+    "xp": 14460397,
+    "dead": false
+   },
+   {
+    "rank": 12,
+    "name": "Bailllie",
+    "level": 99,
+    "xp": 14108020,
+    "dead": false
+   },
+   {
+    "rank": 13,
+    "name": "HCW Alfie",
+    "level": 99,
+    "xp": 13987972,
+    "dead": false
+   },
+   {
+    "rank": 14,
+    "name": "MuspahManiac",
+    "level": 99,
+    "xp": 13773801,
+    "dead": false
+   },
+   {
+    "rank": 15,
+    "name": "BorkPlanker",
+    "level": 99,
+    "xp": 13694940,
+    "dead": false
+   },
+   {
+    "rank": 16,
+    "name": "Duncann",
+    "level": 99,
+    "xp": 13443362,
+    "dead": false
+   },
+   {
+    "rank": 17,
+    "name": "3a egirl",
+    "level": 98,
+    "xp": 12804736,
+    "dead": false
+   },
+   {
+    "rank": 18,
+    "name": "hard coxie",
+    "level": 98,
+    "xp": 12799939,
+    "dead": false
+   },
+   {
+    "rank": 19,
+    "name": "pet bnuuy",
+    "level": 98,
+    "xp": 12335233,
+    "dead": false
+   },
+   {
+    "rank": 20,
+    "name": "Cold Is Old",
+    "level": 98,
+    "xp": 12201652,
+    "dead": false
+   },
+   {
+    "rank": 21,
+    "name": "HC Snoo",
+    "level": 98,
+    "xp": 12195919,
+    "dead": false
+   },
+   {
+    "rank": 22,
+    "name": "bomboclat72",
+    "level": 98,
+    "xp": 12048561,
+    "dead": false
+   },
+   {
+    "rank": 23,
+    "name": "Scottcore",
+    "level": 98,
+    "xp": 12040446,
+    "dead": false
+   },
+   {
+    "rank": 24,
+    "name": "Pesky Toads",
+    "level": 98,
+    "xp": 11934363,
+    "dead": false
+   },
+   {
+    "rank": 25,
+    "name": "Delete You",
+    "level": 97,
+    "xp": 11701148,
+    "dead": false
+   },
+   {
+    "rank": 26,
+    "name": "Conecrusher9",
+    "level": 97,
+    "xp": 11625906,
+    "dead": false
+   },
+   {
+    "rank": 27,
+    "name": "Beem rules",
+    "level": 97,
+    "xp": 11600920,
+    "dead": false
+   },
+   {
+    "rank": 28,
+    "name": "TP at 1HP",
+    "level": 97,
+    "xp": 11506742,
+    "dead": false
+   },
+   {
+    "rank": 29,
+    "name": "1t calls",
+    "level": 97,
+    "xp": 11466471,
+    "dead": false
+   },
+   {
+    "rank": 30,
+    "name": "Hcm atm",
+    "level": 97,
+    "xp": 11310824,
+    "dead": false
+   },
+   {
+    "rank": 31,
+    "name": "hcw atm",
+    "level": 97,
+    "xp": 11289081,
+    "dead": false
+   },
+   {
+    "rank": 32,
+    "name": "DR HYPEEE",
+    "level": 97,
+    "xp": 11219021,
+    "dead": false
+   },
+   {
+    "rank": 33,
+    "name": "87longbow341",
+    "level": 97,
+    "xp": 11195492,
+    "dead": false
+   },
+   {
+    "rank": 34,
+    "name": "mooky wooky1",
+    "level": 97,
+    "xp": 11031929,
+    "dead": false
+   },
+   {
+    "rank": 35,
+    "name": "Vammane",
+    "level": 97,
+    "xp": 10995522,
+    "dead": false
+   },
+   {
+    "rank": 36,
+    "name": "Sewers",
+    "level": 97,
+    "xp": 10962709,
+    "dead": false
+   },
+   {
+    "rank": 37,
+    "name": "Munchey xD",
+    "level": 97,
+    "xp": 10932688,
+    "dead": false
+   },
+   {
+    "rank": 38,
+    "name": "Ilovefrogs7",
+    "level": 97,
+    "xp": 10929213,
+    "dead": false
+   },
+   {
+    "rank": 39,
+    "name": "Rad0nks",
+    "level": 97,
+    "xp": 10878463,
+    "dead": false
+   },
+   {
+    "rank": 40,
+    "name": "MANDY WYA",
+    "level": 97,
+    "xp": 10788762,
+    "dead": false
+   },
+   {
+    "rank": 41,
+    "name": "Corun HCW",
+    "level": 96,
+    "xp": 10611247,
+    "dead": true
+   },
+   {
+    "rank": 42,
+    "name": "br0therkyle5",
+    "level": 96,
+    "xp": 10587646,
+    "dead": false
+   },
+   {
+    "rank": 43,
+    "name": "olave garden",
+    "level": 96,
+    "xp": 10515973,
+    "dead": false
+   },
+   {
+    "rank": 44,
+    "name": "MajorRegardo",
+    "level": 96,
+    "xp": 10497661,
+    "dead": false
+   },
+   {
+    "rank": 45,
+    "name": "gatorgobbler",
+    "level": 96,
+    "xp": 10450142,
+    "dead": false
+   },
+   {
+    "rank": 46,
+    "name": "boo ya",
+    "level": 96,
+    "xp": 10380962,
+    "dead": false
+   },
+   {
+    "rank": 47,
+    "name": "Yung Monica",
+    "level": 96,
+    "xp": 10380117,
+    "dead": false
+   },
+   {
+    "rank": 48,
+    "name": "Gaycore 90s",
+    "level": 96,
+    "xp": 10373081,
+    "dead": false
+   },
+   {
+    "rank": 49,
+    "name": "BIG DAAAAWG",
+    "level": 96,
+    "xp": 10360594,
+    "dead": false
+   },
+   {
+    "rank": 50,
+    "name": "baoxing",
+    "level": 96,
+    "xp": 10343472,
+    "dead": false
+   }
+  ],
+  "Ranged": [
+   {
+    "rank": 1,
+    "name": "Shivambhu",
+    "level": 99,
+    "xp": 24468666,
+    "dead": false
+   },
+   {
+    "rank": 2,
+    "name": "8each",
+    "level": 99,
+    "xp": 24358979,
+    "dead": false
+   },
+   {
+    "rank": 3,
+    "name": "Pooping Days",
+    "level": 99,
+    "xp": 17701167,
+    "dead": false
+   },
+   {
+    "rank": 4,
+    "name": "lCannotdie",
+    "level": 99,
+    "xp": 16834966,
+    "dead": false
+   },
+   {
+    "rank": 5,
+    "name": "L0LOL",
+    "level": 99,
+    "xp": 14838647,
+    "dead": false
+   },
+   {
+    "rank": 6,
+    "name": "Yung Monica",
+    "level": 99,
+    "xp": 14245233,
+    "dead": false
+   },
+   {
+    "rank": 7,
+    "name": "fat rat rick",
+    "level": 99,
+    "xp": 14068037,
+    "dead": false
+   },
+   {
+    "rank": 8,
+    "name": "1ynA",
+    "level": 99,
+    "xp": 13468369,
+    "dead": false
+   },
+   {
+    "rank": 9,
+    "name": "Wigib HCW",
+    "level": 99,
+    "xp": 13127629,
+    "dead": true
+   },
+   {
+    "rank": 10,
+    "name": "Hammerman67",
+    "level": 99,
+    "xp": 13038801,
+    "dead": false
+   },
+   {
+    "rank": 11,
+    "name": "Eripiyo",
+    "level": 99,
+    "xp": 13034537,
+    "dead": false
+   },
+   {
+    "rank": 12,
+    "name": "T1 crashies",
+    "level": 99,
+    "xp": 13034532,
+    "dead": false
+   },
+   {
+    "rank": 13,
+    "name": "Pesky Toads",
+    "level": 98,
+    "xp": 12844921,
+    "dead": false
+   },
+   {
+    "rank": 14,
+    "name": "Sable HC",
+    "level": 98,
+    "xp": 12682711,
+    "dead": false
+   },
+   {
+    "rank": 15,
+    "name": "bimcollectr1",
+    "level": 98,
+    "xp": 12574769,
+    "dead": false
+   },
+   {
+    "rank": 16,
+    "name": "LilTatakae",
+    "level": 98,
+    "xp": 12433575,
+    "dead": false
+   },
+   {
+    "rank": 17,
+    "name": "1t calls",
+    "level": 98,
+    "xp": 12275201,
+    "dead": false
+   },
+   {
+    "rank": 18,
+    "name": "nuoh0oja",
+    "level": 98,
+    "xp": 12045206,
+    "dead": false
+   },
+   {
+    "rank": 19,
+    "name": "pet bnuuy",
+    "level": 97,
+    "xp": 11791126,
+    "dead": false
+   },
+   {
+    "rank": 20,
+    "name": "87longbow341",
+    "level": 97,
+    "xp": 11099667,
+    "dead": false
+   },
+   {
+    "rank": 21,
+    "name": "BIG DAAAAWG",
+    "level": 97,
+    "xp": 11042981,
+    "dead": false
+   },
+   {
+    "rank": 22,
+    "name": "SoloMssion",
+    "level": 97,
+    "xp": 10961137,
+    "dead": false
+   },
+   {
+    "rank": 23,
+    "name": "P ofthe C",
+    "level": 97,
+    "xp": 10950392,
+    "dead": false
+   },
+   {
+    "rank": 24,
+    "name": "mattdafuuuuh",
+    "level": 97,
+    "xp": 10904364,
+    "dead": false
+   },
+   {
+    "rank": 25,
+    "name": "Harold Corum",
+    "level": 97,
+    "xp": 10903862,
+    "dead": false
+   },
+   {
+    "rank": 26,
+    "name": "HCW meleer",
+    "level": 97,
+    "xp": 10792116,
+    "dead": false
+   },
+   {
+    "rank": 27,
+    "name": "BIG DAAAAAWG",
+    "level": 96,
+    "xp": 10581407,
+    "dead": false
+   },
+   {
+    "rank": 28,
+    "name": "TzTtoz",
+    "level": 96,
+    "xp": 10480818,
+    "dead": false
+   },
+   {
+    "rank": 29,
+    "name": "TP at 1HP",
+    "level": 96,
+    "xp": 10455913,
+    "dead": false
+   },
+   {
+    "rank": 30,
+    "name": "MainingSwap",
+    "level": 96,
+    "xp": 10292504,
+    "dead": false
+   },
+   {
+    "rank": 31,
+    "name": "Taffes",
+    "level": 96,
+    "xp": 10249373,
+    "dead": false
+   },
+   {
+    "rank": 32,
+    "name": "DWH Trisjon",
+    "level": 96,
+    "xp": 10095132,
+    "dead": false
+   },
+   {
+    "rank": 33,
+    "name": "Manked HC",
+    "level": 96,
+    "xp": 9930315,
+    "dead": false
+   },
+   {
+    "rank": 34,
+    "name": "Ilovefrogs7",
+    "level": 96,
+    "xp": 9870343,
+    "dead": false
+   },
+   {
+    "rank": 35,
+    "name": "pepecucumber",
+    "level": 96,
+    "xp": 9745314,
+    "dead": false
+   },
+   {
+    "rank": 36,
+    "name": "Maztism",
+    "level": 96,
+    "xp": 9739852,
+    "dead": false
+   },
+   {
+    "rank": 37,
+    "name": "Scottcore",
+    "level": 96,
+    "xp": 9732545,
+    "dead": false
+   },
+   {
+    "rank": 38,
+    "name": "the gazelle",
+    "level": 95,
+    "xp": 9601092,
+    "dead": false
+   },
+   {
+    "rank": 39,
+    "name": "HcJimbo",
+    "level": 95,
+    "xp": 9381607,
+    "dead": false
+   },
+   {
+    "rank": 40,
+    "name": "lol player73",
+    "level": 95,
+    "xp": 9237622,
+    "dead": false
+   },
+   {
+    "rank": 41,
+    "name": "MANDY WYA",
+    "level": 95,
+    "xp": 9198917,
+    "dead": false
+   },
+   {
+    "rank": 42,
+    "name": "HC 0 6",
+    "level": 95,
+    "xp": 9177175,
+    "dead": false
+   },
+   {
+    "rank": 43,
+    "name": "Kami Pimp",
+    "level": 95,
+    "xp": 9175436,
+    "dead": false
+   },
+   {
+    "rank": 44,
+    "name": "Benobie",
+    "level": 95,
+    "xp": 9173194,
+    "dead": false
+   },
+   {
+    "rank": 45,
+    "name": "Dinobear6000",
+    "level": 95,
+    "xp": 9119952,
+    "dead": false
+   },
+   {
+    "rank": 46,
+    "name": "HCW Peta",
+    "level": 95,
+    "xp": 9094818,
+    "dead": false
+   },
+   {
+    "rank": 47,
+    "name": "Rata is Hard",
+    "level": 95,
+    "xp": 9060824,
+    "dead": false
+   },
+   {
+    "rank": 48,
+    "name": "Dinostwong",
+    "level": 95,
+    "xp": 9027244,
+    "dead": false
+   },
+   {
+    "rank": 49,
+    "name": "HC BEARD",
+    "level": 95,
+    "xp": 8901383,
+    "dead": false
+   },
+   {
+    "rank": 50,
+    "name": "HC DIVORCE",
+    "level": 95,
+    "xp": 8896566,
+    "dead": false
+   }
+  ],
+  "Prayer": [
+   {
+    "rank": 1,
+    "name": "Thunderc8ck",
+    "level": 99,
+    "xp": 13037700,
+    "dead": false
+   },
+   {
+    "rank": 2,
+    "name": "HCW C8",
+    "level": 99,
+    "xp": 13034492,
+    "dead": false
+   },
+   {
+    "rank": 3,
+    "name": "HC BEARD",
+    "level": 90,
+    "xp": 5453443,
+    "dead": false
+   },
+   {
+    "rank": 4,
+    "name": "HCW NaCly",
+    "level": 85,
+    "xp": 3553282,
+    "dead": false
+   },
+   {
+    "rank": 5,
+    "name": "asdkjfbhak",
+    "level": 84,
+    "xp": 3065360,
+    "dead": false
+   },
+   {
+    "rank": 6,
+    "name": "siera",
+    "level": 82,
+    "xp": 2568013,
+    "dead": false
+   },
+   {
+    "rank": 7,
+    "name": "Lalrani",
+    "level": 82,
+    "xp": 2561670,
+    "dead": false
+   },
+   {
+    "rank": 8,
+    "name": "mooky wooky1",
+    "level": 82,
+    "xp": 2477948,
+    "dead": false
+   },
+   {
+    "rank": 9,
+    "name": "Boxsaw Bamf",
+    "level": 81,
+    "xp": 2318678,
+    "dead": false
+   },
+   {
+    "rank": 10,
+    "name": "HCW Alfie",
+    "level": 80,
+    "xp": 2168339,
+    "dead": false
+   },
+   {
+    "rank": 11,
+    "name": "GhostsAhoy4",
+    "level": 80,
+    "xp": 2131249,
+    "dead": false
+   },
+   {
+    "rank": 12,
+    "name": "Dan tini",
+    "level": 80,
+    "xp": 2089737,
+    "dead": false
+   },
+   {
+    "rank": 13,
+    "name": "UNICEF HC",
+    "level": 80,
+    "xp": 2063686,
+    "dead": false
+   },
+   {
+    "rank": 14,
+    "name": "hc bc why",
+    "level": 80,
+    "xp": 2047198,
+    "dead": false
+   },
+   {
+    "rank": 15,
+    "name": "GET IT HARD",
+    "level": 80,
+    "xp": 2038295,
+    "dead": false
+   },
+   {
+    "rank": 16,
+    "name": "JoeRoonScape",
+    "level": 80,
+    "xp": 2005840,
+    "dead": false
+   },
+   {
+    "rank": 17,
+    "name": "DA 1ST HC",
+    "level": 80,
+    "xp": 1995571,
+    "dead": false
+   },
+   {
+    "rank": 18,
+    "name": "I HARDBUDOO",
+    "level": 80,
+    "xp": 1988278,
+    "dead": false
+   },
+   {
+    "rank": 19,
+    "name": "Jannikske",
+    "level": 80,
+    "xp": 1987826,
+    "dead": false
+   },
+   {
+    "rank": 20,
+    "name": "hc mixiy",
+    "level": 80,
+    "xp": 1986268,
+    "dead": false
+   },
+   {
+    "rank": 21,
+    "name": "Hammerman67",
+    "level": 80,
+    "xp": 1986130,
+    "dead": false
+   },
+   {
+    "rank": 22,
+    "name": "pnv",
+    "level": 78,
+    "xp": 1687829,
+    "dead": false
+   },
+   {
+    "rank": 23,
+    "name": "Larafay HCW",
+    "level": 78,
+    "xp": 1646327,
+    "dead": false
+   },
+   {
+    "rank": 24,
+    "name": "Saeldor",
+    "level": 78,
+    "xp": 1639993,
+    "dead": false
+   },
+   {
+    "rank": 25,
+    "name": "bomboclat72",
+    "level": 78,
+    "xp": 1634447,
+    "dead": false
+   },
+   {
+    "rank": 26,
+    "name": "pixel sae",
+    "level": 78,
+    "xp": 1634319,
+    "dead": false
+   },
+   {
+    "rank": 27,
+    "name": "GoatBandit",
+    "level": 77,
+    "xp": 1590806,
+    "dead": false
+   },
+   {
+    "rank": 28,
+    "name": "AtFullHP",
+    "level": 77,
+    "xp": 1558167,
+    "dead": false
+   },
+   {
+    "rank": 29,
+    "name": "Stolit K",
+    "level": 77,
+    "xp": 1543962,
+    "dead": false
+   },
+   {
+    "rank": 30,
+    "name": "Wigib HCW",
+    "level": 77,
+    "xp": 1491233,
+    "dead": true
+   },
+   {
+    "rank": 31,
+    "name": "Completineer",
+    "level": 77,
+    "xp": 1487753,
+    "dead": false
+   },
+   {
+    "rank": 32,
+    "name": "fat rat rick",
+    "level": 77,
+    "xp": 1481636,
+    "dead": false
+   },
+   {
+    "rank": 33,
+    "name": "Basmati Rhys",
+    "level": 77,
+    "xp": 1481055,
+    "dead": false
+   },
+   {
+    "rank": 34,
+    "name": "fMRI",
+    "level": 77,
+    "xp": 1480994,
+    "dead": false
+   },
+   {
+    "rank": 35,
+    "name": "Yung Monica",
+    "level": 77,
+    "xp": 1480202,
+    "dead": false
+   },
+   {
+    "rank": 36,
+    "name": "BIG DAAAAAWG",
+    "level": 77,
+    "xp": 1477648,
+    "dead": false
+   },
+   {
+    "rank": 37,
+    "name": "RSG HCM",
+    "level": 77,
+    "xp": 1477617,
+    "dead": false
+   },
+   {
+    "rank": 38,
+    "name": "mattdafuuuuh",
+    "level": 77,
+    "xp": 1476976,
+    "dead": false
+   },
+   {
+    "rank": 39,
+    "name": "Harold Corum",
+    "level": 77,
+    "xp": 1476407,
+    "dead": false
+   },
+   {
+    "rank": 40,
+    "name": "HC DIVORCE",
+    "level": 77,
+    "xp": 1476264,
+    "dead": false
+   },
+   {
+    "rank": 41,
+    "name": "DlTTERBITTER",
+    "level": 77,
+    "xp": 1476233,
+    "dead": false
+   },
+   {
+    "rank": 42,
+    "name": "YMQ",
+    "level": 77,
+    "xp": 1476142,
+    "dead": false
+   },
+   {
+    "rank": 43,
+    "name": "MRJOCKLICKER",
+    "level": 77,
+    "xp": 1476059,
+    "dead": false
+   },
+   {
+    "rank": 44,
+    "name": "Tod Stoolman",
+    "level": 77,
+    "xp": 1476031,
+    "dead": false
+   },
+   {
+    "rank": 45,
+    "name": "dont die lop",
+    "level": 77,
+    "xp": 1475970,
+    "dead": false
+   },
+   {
+    "rank": 46,
+    "name": "Munchey xD",
+    "level": 77,
+    "xp": 1475777,
+    "dead": false
+   },
+   {
+    "rank": 47,
+    "name": "BIG DAAAAWG",
+    "level": 77,
+    "xp": 1475585,
+    "dead": false
+   },
+   {
+    "rank": 48,
+    "name": "Casual to HC",
+    "level": 76,
+    "xp": 1463993,
+    "dead": false
+   },
+   {
+    "rank": 49,
+    "name": "Visst 2Mbits",
+    "level": 76,
+    "xp": 1415622,
+    "dead": true
+   },
+   {
+    "rank": 50,
+    "name": "MisTickTimmy",
+    "level": 76,
+    "xp": 1392025,
+    "dead": false
+   }
+  ],
+  "Magic": [
+   {
+    "rank": 1,
+    "name": "Hashtag67",
+    "level": 99,
+    "xp": 31215659,
+    "dead": false
+   },
+   {
+    "rank": 2,
+    "name": "10v10v10v10",
+    "level": 99,
+    "xp": 28800247,
+    "dead": false
+   },
+   {
+    "rank": 3,
+    "name": "Pooping Days",
+    "level": 99,
+    "xp": 28620640,
+    "dead": false
+   },
+   {
+    "rank": 4,
+    "name": "GhostsAhoy4",
+    "level": 99,
+    "xp": 19750827,
+    "dead": false
+   },
+   {
+    "rank": 5,
+    "name": "Raatuh",
+    "level": 99,
+    "xp": 18691152,
+    "dead": false
+   },
+   {
+    "rank": 6,
+    "name": "COXSKIP",
+    "level": 99,
+    "xp": 17453463,
+    "dead": false
+   },
+   {
+    "rank": 7,
+    "name": "HC Snoo",
+    "level": 99,
+    "xp": 16462281,
+    "dead": false
+   },
+   {
+    "rank": 8,
+    "name": "MajorRegardo",
+    "level": 99,
+    "xp": 15576396,
+    "dead": false
+   },
+   {
+    "rank": 9,
+    "name": "Duncann",
+    "level": 99,
+    "xp": 15532288,
+    "dead": false
+   },
+   {
+    "rank": 10,
+    "name": "READING B00K",
+    "level": 99,
+    "xp": 15423796,
+    "dead": false
+   },
+   {
+    "rank": 11,
+    "name": "Conecrusher9",
+    "level": 99,
+    "xp": 15408860,
+    "dead": false
+   },
+   {
+    "rank": 12,
+    "name": "IceHCW",
+    "level": 99,
+    "xp": 14526035,
+    "dead": false
+   },
+   {
+    "rank": 13,
+    "name": "LexiLoverr69",
+    "level": 99,
+    "xp": 14169938,
+    "dead": false
+   },
+   {
+    "rank": 14,
+    "name": "KlLLA DUCK",
+    "level": 99,
+    "xp": 13766939,
+    "dead": false
+   },
+   {
+    "rank": 15,
+    "name": "fat rat rick",
+    "level": 99,
+    "xp": 13630547,
+    "dead": false
+   },
+   {
+    "rank": 16,
+    "name": "bomboclat72",
+    "level": 99,
+    "xp": 13542618,
+    "dead": false
+   },
+   {
+    "rank": 17,
+    "name": "Welshlover69",
+    "level": 99,
+    "xp": 13503155,
+    "dead": false
+   },
+   {
+    "rank": 18,
+    "name": "Cold Is Old",
+    "level": 99,
+    "xp": 13485772,
+    "dead": false
+   },
+   {
+    "rank": 19,
+    "name": "Hcm atm",
+    "level": 99,
+    "xp": 13415889,
+    "dead": false
+   },
+   {
+    "rank": 20,
+    "name": "Kalmaarbwan",
+    "level": 99,
+    "xp": 13414659,
+    "dead": false
+   },
+   {
+    "rank": 21,
+    "name": "Bailllie",
+    "level": 99,
+    "xp": 13358252,
+    "dead": false
+   },
+   {
+    "rank": 22,
+    "name": "boo ya",
+    "level": 99,
+    "xp": 13157512,
+    "dead": false
+   },
+   {
+    "rank": 23,
+    "name": "3a egirl",
+    "level": 99,
+    "xp": 13045824,
+    "dead": false
+   },
+   {
+    "rank": 24,
+    "name": "Sewers",
+    "level": 98,
+    "xp": 12981362,
+    "dead": false
+   },
+   {
+    "rank": 25,
+    "name": "DR HYPEEE",
+    "level": 98,
+    "xp": 12864167,
+    "dead": false
+   },
+   {
+    "rank": 26,
+    "name": "zebshc",
+    "level": 98,
+    "xp": 12564126,
+    "dead": false
+   },
+   {
+    "rank": 27,
+    "name": "1ynA",
+    "level": 98,
+    "xp": 12536126,
+    "dead": false
+   },
+   {
+    "rank": 28,
+    "name": "Delete You",
+    "level": 98,
+    "xp": 12383956,
+    "dead": false
+   },
+   {
+    "rank": 29,
+    "name": "yes honey",
+    "level": 98,
+    "xp": 12368957,
+    "dead": false
+   },
+   {
+    "rank": 30,
+    "name": "WILDY0FFICER",
+    "level": 98,
+    "xp": 12363981,
+    "dead": false
+   },
+   {
+    "rank": 31,
+    "name": "hard coxie",
+    "level": 98,
+    "xp": 12267224,
+    "dead": false
+   },
+   {
+    "rank": 32,
+    "name": "gatorgobbler",
+    "level": 98,
+    "xp": 12154874,
+    "dead": false
+   },
+   {
+    "rank": 33,
+    "name": "Scottcore",
+    "level": 98,
+    "xp": 12105284,
+    "dead": false
+   },
+   {
+    "rank": 34,
+    "name": "mooky wooky1",
+    "level": 98,
+    "xp": 12078993,
+    "dead": false
+   },
+   {
+    "rank": 35,
+    "name": "BorkPlanker",
+    "level": 98,
+    "xp": 11990645,
+    "dead": false
+   },
+   {
+    "rank": 36,
+    "name": "Yung Monica",
+    "level": 98,
+    "xp": 11867502,
+    "dead": false
+   },
+   {
+    "rank": 37,
+    "name": "Corun HCW",
+    "level": 97,
+    "xp": 11722443,
+    "dead": true
+   },
+   {
+    "rank": 38,
+    "name": "MuspahManiac",
+    "level": 97,
+    "xp": 11651894,
+    "dead": false
+   },
+   {
+    "rank": 39,
+    "name": "Munchey xD",
+    "level": 97,
+    "xp": 11539783,
+    "dead": false
+   },
+   {
+    "rank": 40,
+    "name": "Trader Dilly",
+    "level": 97,
+    "xp": 11454563,
+    "dead": false
+   },
+   {
+    "rank": 41,
+    "name": "Exiled57",
+    "level": 97,
+    "xp": 11414364,
+    "dead": false
+   },
+   {
+    "rank": 42,
+    "name": "Timzz HC",
+    "level": 97,
+    "xp": 11388192,
+    "dead": false
+   },
+   {
+    "rank": 43,
+    "name": "Exiled58",
+    "level": 97,
+    "xp": 11375325,
+    "dead": false
+   },
+   {
+    "rank": 44,
+    "name": "thc atm",
+    "level": 97,
+    "xp": 11167329,
+    "dead": false
+   },
+   {
+    "rank": 45,
+    "name": "Oppai Gyunyu",
+    "level": 97,
+    "xp": 11147781,
+    "dead": false
+   },
+   {
+    "rank": 46,
+    "name": "osuuspankki",
+    "level": 97,
+    "xp": 11024848,
+    "dead": false
+   },
+   {
+    "rank": 47,
+    "name": "Gaycore 90s",
+    "level": 97,
+    "xp": 10962440,
+    "dead": false
+   },
+   {
+    "rank": 48,
+    "name": "50calRagDoll",
+    "level": 97,
+    "xp": 10912496,
+    "dead": false
+   },
+   {
+    "rank": 49,
+    "name": "HCW Alfie",
+    "level": 97,
+    "xp": 10903171,
+    "dead": false
+   },
+   {
+    "rank": 50,
+    "name": "Yama nfs HC",
+    "level": 97,
+    "xp": 10754351,
+    "dead": false
+   }
+  ],
+  "Cooking": [
+   {
+    "rank": 1,
+    "name": "Herbinox",
+    "level": 99,
+    "xp": 58344973,
+    "dead": false
+   },
+   {
+    "rank": 2,
+    "name": "Eluvian",
+    "level": 99,
+    "xp": 36177551,
+    "dead": false
+   },
+   {
+    "rank": 3,
+    "name": "HC BTN 6",
+    "level": 99,
+    "xp": 25632888,
+    "dead": false
+   },
+   {
+    "rank": 4,
+    "name": "Corolla Gang",
+    "level": 99,
+    "xp": 21940754,
+    "dead": false
+   },
+   {
+    "rank": 5,
+    "name": "BraveNewHC",
+    "level": 99,
+    "xp": 20347955,
+    "dead": false
+   },
+   {
+    "rank": 6,
+    "name": "HC_Kassuu",
+    "level": 99,
+    "xp": 20018642,
+    "dead": false
+   },
+   {
+    "rank": 7,
+    "name": "DoNotDieThx",
+    "level": 99,
+    "xp": 19872977,
+    "dead": false
+   },
+   {
+    "rank": 8,
+    "name": "Clamy",
+    "level": 99,
+    "xp": 19629031,
+    "dead": false
+   },
+   {
+    "rank": 9,
+    "name": "ChefMasterfe",
+    "level": 99,
+    "xp": 19102006,
+    "dead": false
+   },
+   {
+    "rank": 10,
+    "name": "BQuinlan",
+    "level": 99,
+    "xp": 18525571,
+    "dead": false
+   },
+   {
+    "rank": 11,
+    "name": "ta o",
+    "level": 99,
+    "xp": 17529272,
+    "dead": false
+   },
+   {
+    "rank": 12,
+    "name": "HCW Erica",
+    "level": 99,
+    "xp": 15915821,
+    "dead": false
+   },
+   {
+    "rank": 13,
+    "name": "Acquire Goop",
+    "level": 99,
+    "xp": 15575899,
+    "dead": false
+   },
+   {
+    "rank": 14,
+    "name": "LiT Duncy HC",
+    "level": 99,
+    "xp": 14561152,
+    "dead": false
+   },
+   {
+    "rank": 15,
+    "name": "hcwuber",
+    "level": 99,
+    "xp": 14333043,
+    "dead": false
+   },
+   {
+    "rank": 16,
+    "name": "TiukkaAnneli",
+    "level": 99,
+    "xp": 13759097,
+    "dead": false
+   },
+   {
+    "rank": 17,
+    "name": "Camflip",
+    "level": 99,
+    "xp": 13548321,
+    "dead": false
+   },
+   {
+    "rank": 18,
+    "name": "Vihaaansua",
+    "level": 99,
+    "xp": 13510930,
+    "dead": false
+   },
+   {
+    "rank": 19,
+    "name": "MindGoblen",
+    "level": 99,
+    "xp": 13435236,
+    "dead": false
+   },
+   {
+    "rank": 20,
+    "name": "DanHCTrade",
+    "level": 99,
+    "xp": 13172309,
+    "dead": false
+   },
+   {
+    "rank": 21,
+    "name": "Taiyaki Tank",
+    "level": 99,
+    "xp": 13111655,
+    "dead": false
+   },
+   {
+    "rank": 22,
+    "name": "Bat Boss",
+    "level": 99,
+    "xp": 13105133,
+    "dead": false
+   },
+   {
+    "rank": 23,
+    "name": "ADDY H",
+    "level": 99,
+    "xp": 13037229,
+    "dead": false
+   },
+   {
+    "rank": 24,
+    "name": "Skelen7",
+    "level": 99,
+    "xp": 13036291,
+    "dead": false
+   },
+   {
+    "rank": 25,
+    "name": "eXampL",
+    "level": 99,
+    "xp": 13034530,
+    "dead": false
+   },
+   {
+    "rank": 26,
+    "name": "ChardWorker1",
+    "level": 98,
+    "xp": 11837028,
+    "dead": false
+   },
+   {
+    "rank": 27,
+    "name": "DailyFrog67",
+    "level": 96,
+    "xp": 10574349,
+    "dead": false
+   },
+   {
+    "rank": 28,
+    "name": "HcwSkillsDoe",
+    "level": 96,
+    "xp": 10562364,
+    "dead": false
+   },
+   {
+    "rank": 29,
+    "name": "LumberBallz",
+    "level": 96,
+    "xp": 10420270,
+    "dead": false
+   },
+   {
+    "rank": 30,
+    "name": "HC Capes 6",
+    "level": 95,
+    "xp": 9600945,
+    "dead": false
+   },
+   {
+    "rank": 31,
+    "name": "FunkoLyn",
+    "level": 95,
+    "xp": 9567470,
+    "dead": false
+   },
+   {
+    "rank": 32,
+    "name": "Ubermensch F",
+    "level": 95,
+    "xp": 9005407,
+    "dead": false
+   },
+   {
+    "rank": 33,
+    "name": "Lemme C00K",
+    "level": 95,
+    "xp": 8986077,
+    "dead": false
+   },
+   {
+    "rank": 34,
+    "name": "HCW Cohosh",
+    "level": 94,
+    "xp": 8706341,
+    "dead": false
+   },
+   {
+    "rank": 35,
+    "name": "PadMightDie",
+    "level": 94,
+    "xp": 8509190,
+    "dead": false
+   },
+   {
+    "rank": 36,
+    "name": "Ska the 3rd",
+    "level": 94,
+    "xp": 8260154,
+    "dead": false
+   },
+   {
+    "rank": 37,
+    "name": "Two 18s",
+    "level": 94,
+    "xp": 8250870,
+    "dead": false
+   },
+   {
+    "rank": 38,
+    "name": "Zor 95",
+    "level": 93,
+    "xp": 7710057,
+    "dead": false
+   },
+   {
+    "rank": 39,
+    "name": "FungiJman",
+    "level": 93,
+    "xp": 7418391,
+    "dead": false
+   },
+   {
+    "rank": 40,
+    "name": "A Hard Crab",
+    "level": 93,
+    "xp": 7195791,
+    "dead": false
+   },
+   {
+    "rank": 41,
+    "name": "TTBVI",
+    "level": 92,
+    "xp": 6868070,
+    "dead": false
+   },
+   {
+    "rank": 42,
+    "name": "Hikeeks",
+    "level": 91,
+    "xp": 6408776,
+    "dead": false
+   },
+   {
+    "rank": 43,
+    "name": "192 168 0 7",
+    "level": 91,
+    "xp": 6294273,
+    "dead": false
+   },
+   {
+    "rank": 44,
+    "name": "Imdoingmaths",
+    "level": 91,
+    "xp": 6240720,
+    "dead": false
+   },
+   {
+    "rank": 45,
+    "name": "HC Cmon Now",
+    "level": 91,
+    "xp": 6151114,
+    "dead": false
+   },
+   {
+    "rank": 46,
+    "name": "I will last",
+    "level": 91,
+    "xp": 6088827,
+    "dead": false
+   },
+   {
+    "rank": 47,
+    "name": "Red Chango",
+    "level": 90,
+    "xp": 5836444,
+    "dead": false
+   },
+   {
+    "rank": 48,
+    "name": "SMH Greenbar",
+    "level": 90,
+    "xp": 5834663,
+    "dead": false
+   },
+   {
+    "rank": 49,
+    "name": "Snorey Jr",
+    "level": 90,
+    "xp": 5628619,
+    "dead": false
+   },
+   {
+    "rank": 50,
+    "name": "HealingSlime",
+    "level": 90,
+    "xp": 5569812,
+    "dead": false
+   }
+  ],
+  "Woodcutting": [
+   {
+    "rank": 1,
+    "name": "HC OneWish",
+    "level": 99,
+    "xp": 26515052,
+    "dead": false
+   },
+   {
+    "rank": 2,
+    "name": "Rougewood",
+    "level": 99,
+    "xp": 24048909,
+    "dead": false
+   },
+   {
+    "rank": 3,
+    "name": "shibai zhe",
+    "level": 99,
+    "xp": 18858171,
+    "dead": false
+   },
+   {
+    "rank": 4,
+    "name": "Arsenal F C",
+    "level": 99,
+    "xp": 18626011,
+    "dead": false
+   },
+   {
+    "rank": 5,
+    "name": "DM if needed",
+    "level": 99,
+    "xp": 18115433,
+    "dead": false
+   },
+   {
+    "rank": 6,
+    "name": "Wood Choppah",
+    "level": 99,
+    "xp": 16808913,
+    "dead": false
+   },
+   {
+    "rank": 7,
+    "name": "june xo",
+    "level": 99,
+    "xp": 16396108,
+    "dead": false
+   },
+   {
+    "rank": 8,
+    "name": "Sarapai",
+    "level": 99,
+    "xp": 16051682,
+    "dead": false
+   },
+   {
+    "rank": 9,
+    "name": "F LlCK ME",
+    "level": 99,
+    "xp": 15052382,
+    "dead": false
+   },
+   {
+    "rank": 10,
+    "name": "umberlit ble",
+    "level": 99,
+    "xp": 14989090,
+    "dead": false
+   },
+   {
+    "rank": 11,
+    "name": "HC Lachy",
+    "level": 99,
+    "xp": 14891525,
+    "dead": false
+   },
+   {
+    "rank": 12,
+    "name": "HCW Chopper",
+    "level": 99,
+    "xp": 13698634,
+    "dead": false
+   },
+   {
+    "rank": 13,
+    "name": "HCM0nk3y",
+    "level": 99,
+    "xp": 13651679,
+    "dead": false
+   },
+   {
+    "rank": 14,
+    "name": "Rusted Omar",
+    "level": 99,
+    "xp": 13277607,
+    "dead": false
+   },
+   {
+    "rank": 15,
+    "name": "hc not iron",
+    "level": 99,
+    "xp": 13091563,
+    "dead": false
+   },
+   {
+    "rank": 16,
+    "name": "99 Atk",
+    "level": 99,
+    "xp": 13037751,
+    "dead": false
+   },
+   {
+    "rank": 17,
+    "name": "Hickory Jake",
+    "level": 99,
+    "xp": 13035464,
+    "dead": false
+   },
+   {
+    "rank": 18,
+    "name": "ADDY H",
+    "level": 99,
+    "xp": 13035251,
+    "dead": false
+   },
+   {
+    "rank": 19,
+    "name": "Sierra Club",
+    "level": 98,
+    "xp": 12830863,
+    "dead": false
+   },
+   {
+    "rank": 20,
+    "name": "Taurela",
+    "level": 98,
+    "xp": 12778629,
+    "dead": false
+   },
+   {
+    "rank": 21,
+    "name": "DropHotpoket",
+    "level": 98,
+    "xp": 12254291,
+    "dead": false
+   },
+   {
+    "rank": 22,
+    "name": "mooky wooky3",
+    "level": 98,
+    "xp": 12066786,
+    "dead": false
+   },
+   {
+    "rank": 23,
+    "name": "Entery",
+    "level": 98,
+    "xp": 11936207,
+    "dead": false
+   },
+   {
+    "rank": 24,
+    "name": "EmmittFinnie",
+    "level": 97,
+    "xp": 11369138,
+    "dead": false
+   },
+   {
+    "rank": 25,
+    "name": "HCW HTX",
+    "level": 97,
+    "xp": 11328764,
+    "dead": false
+   },
+   {
+    "rank": 26,
+    "name": "Zheu hasLife",
+    "level": 97,
+    "xp": 11173788,
+    "dead": false
+   },
+   {
+    "rank": 27,
+    "name": "H1veMind125",
+    "level": 97,
+    "xp": 11039770,
+    "dead": false
+   },
+   {
+    "rank": 28,
+    "name": "shrmpfryr1ce",
+    "level": 97,
+    "xp": 11028627,
+    "dead": false
+   },
+   {
+    "rank": 29,
+    "name": "Kl3in Meisje",
+    "level": 97,
+    "xp": 10747380,
+    "dead": false
+   },
+   {
+    "rank": 30,
+    "name": "rudyyyyyyy",
+    "level": 97,
+    "xp": 10703380,
+    "dead": false
+   },
+   {
+    "rank": 31,
+    "name": "Sm4ckDaddyD",
+    "level": 96,
+    "xp": 10580290,
+    "dead": false
+   },
+   {
+    "rank": 32,
+    "name": "sn0wm4n41",
+    "level": 96,
+    "xp": 10501292,
+    "dead": false
+   },
+   {
+    "rank": 33,
+    "name": "Wise G0y",
+    "level": 96,
+    "xp": 10486875,
+    "dead": false
+   },
+   {
+    "rank": 34,
+    "name": "Edi5on James",
+    "level": 96,
+    "xp": 10466550,
+    "dead": false
+   },
+   {
+    "rank": 35,
+    "name": "TankingHC",
+    "level": 96,
+    "xp": 10267910,
+    "dead": false
+   },
+   {
+    "rank": 36,
+    "name": "Chuckwagoner",
+    "level": 96,
+    "xp": 10205305,
+    "dead": false
+   },
+   {
+    "rank": 37,
+    "name": "Xodhe",
+    "level": 96,
+    "xp": 10081215,
+    "dead": false
+   },
+   {
+    "rank": 38,
+    "name": "HC Spoonani",
+    "level": 96,
+    "xp": 9954936,
+    "dead": false
+   },
+   {
+    "rank": 39,
+    "name": "tank steve",
+    "level": 96,
+    "xp": 9907546,
+    "dead": false
+   },
+   {
+    "rank": 40,
+    "name": "Kaffe346",
+    "level": 96,
+    "xp": 9898341,
+    "dead": false
+   },
+   {
+    "rank": 41,
+    "name": "TClemmy",
+    "level": 96,
+    "xp": 9729805,
+    "dead": false
+   },
+   {
+    "rank": 42,
+    "name": "kirby suckin",
+    "level": 95,
+    "xp": 9647409,
+    "dead": false
+   },
+   {
+    "rank": 43,
+    "name": "chopperman96",
+    "level": 95,
+    "xp": 9346092,
+    "dead": false
+   },
+   {
+    "rank": 44,
+    "name": "BeautoTV3",
+    "level": 95,
+    "xp": 9295423,
+    "dead": false
+   },
+   {
+    "rank": 45,
+    "name": "chopperman93",
+    "level": 95,
+    "xp": 9293417,
+    "dead": false
+   },
+   {
+    "rank": 46,
+    "name": "chopperman95",
+    "level": 95,
+    "xp": 9273707,
+    "dead": false
+   },
+   {
+    "rank": 47,
+    "name": "thenewnew17",
+    "level": 95,
+    "xp": 9273275,
+    "dead": false
+   },
+   {
+    "rank": 48,
+    "name": "OneLifeTrade",
+    "level": 95,
+    "xp": 9256235,
+    "dead": false
+   },
+   {
+    "rank": 49,
+    "name": "chopperman67",
+    "level": 95,
+    "xp": 9235417,
+    "dead": false
+   },
+   {
+    "rank": 50,
+    "name": "chopperman89",
+    "level": 95,
+    "xp": 9205382,
+    "dead": false
+   }
+  ],
+  "Fletching": [
+   {
+    "rank": 1,
+    "name": "OtherNumbers",
+    "level": 99,
+    "xp": 44170751,
+    "dead": false
+   },
+   {
+    "rank": 2,
+    "name": "HCW Skiller",
+    "level": 99,
+    "xp": 42140921,
+    "dead": false
+   },
+   {
+    "rank": 3,
+    "name": "Furry Fartel",
+    "level": 99,
+    "xp": 28817625,
+    "dead": false
+   },
+   {
+    "rank": 4,
+    "name": "Azza 76",
+    "level": 99,
+    "xp": 28752118,
+    "dead": false
+   },
+   {
+    "rank": 5,
+    "name": "HCW JG",
+    "level": 99,
+    "xp": 25612107,
+    "dead": false
+   },
+   {
+    "rank": 6,
+    "name": "Alkrington",
+    "level": 99,
+    "xp": 22919011,
+    "dead": false
+   },
+   {
+    "rank": 7,
+    "name": "Broken Fey",
+    "level": 99,
+    "xp": 22148514,
+    "dead": false
+   },
+   {
+    "rank": 8,
+    "name": "Hows Claire",
+    "level": 99,
+    "xp": 21840469,
+    "dead": false
+   },
+   {
+    "rank": 9,
+    "name": "BIGBACKMULE",
+    "level": 99,
+    "xp": 20937992,
+    "dead": false
+   },
+   {
+    "rank": 10,
+    "name": "KlLLA KURRY",
+    "level": 99,
+    "xp": 20112110,
+    "dead": false
+   },
+   {
+    "rank": 11,
+    "name": "Loaded Kai",
+    "level": 99,
+    "xp": 19112206,
+    "dead": false
+   },
+   {
+    "rank": 12,
+    "name": "Lord Encrid",
+    "level": 99,
+    "xp": 18905362,
+    "dead": false
+   },
+   {
+    "rank": 13,
+    "name": "iHCW Dude",
+    "level": 99,
+    "xp": 18538229,
+    "dead": false
+   },
+   {
+    "rank": 14,
+    "name": "1 Life Harry",
+    "level": 99,
+    "xp": 18302298,
+    "dead": false
+   },
+   {
+    "rank": 15,
+    "name": "TiukkaAnneli",
+    "level": 99,
+    "xp": 18089198,
+    "dead": false
+   },
+   {
+    "rank": 16,
+    "name": "WanaGoCDeath",
+    "level": 99,
+    "xp": 16251618,
+    "dead": false
+   },
+   {
+    "rank": 17,
+    "name": "Bawwz Jr",
+    "level": 99,
+    "xp": 16210468,
+    "dead": false
+   },
+   {
+    "rank": 18,
+    "name": "Stripe Rat",
+    "level": 99,
+    "xp": 16130489,
+    "dead": false
+   },
+   {
+    "rank": 19,
+    "name": "HCW stevie",
+    "level": 99,
+    "xp": 15806183,
+    "dead": false
+   },
+   {
+    "rank": 20,
+    "name": "jlo feature",
+    "level": 99,
+    "xp": 15708852,
+    "dead": false
+   },
+   {
+    "rank": 21,
+    "name": "T SUBBB",
+    "level": 99,
+    "xp": 15617688,
+    "dead": false
+   },
+   {
+    "rank": 22,
+    "name": "GIM alt v2",
+    "level": 99,
+    "xp": 15223356,
+    "dead": false
+   },
+   {
+    "rank": 23,
+    "name": "hc conquer",
+    "level": 99,
+    "xp": 15096499,
+    "dead": false
+   },
+   {
+    "rank": 24,
+    "name": "Awetisticc",
+    "level": 99,
+    "xp": 14576630,
+    "dead": false
+   },
+   {
+    "rank": 25,
+    "name": "OMW ToDeath",
+    "level": 99,
+    "xp": 14486822,
+    "dead": false
+   },
+   {
+    "rank": 26,
+    "name": "HCW KodyKK",
+    "level": 99,
+    "xp": 14214860,
+    "dead": false
+   },
+   {
+    "rank": 27,
+    "name": "RaggyRooooo",
+    "level": 99,
+    "xp": 14189917,
+    "dead": false
+   },
+   {
+    "rank": 28,
+    "name": "Whisky Craft",
+    "level": 99,
+    "xp": 14185325,
+    "dead": false
+   },
+   {
+    "rank": 29,
+    "name": "HC m0ffe",
+    "level": 99,
+    "xp": 13990328,
+    "dead": false
+   },
+   {
+    "rank": 30,
+    "name": "HCW Lev Alt",
+    "level": 99,
+    "xp": 13652298,
+    "dead": false
+   },
+   {
+    "rank": 31,
+    "name": "PervystSage",
+    "level": 99,
+    "xp": 13490737,
+    "dead": false
+   },
+   {
+    "rank": 32,
+    "name": "ORTHOGONALY",
+    "level": 99,
+    "xp": 13181850,
+    "dead": false
+   },
+   {
+    "rank": 33,
+    "name": "HardReinHart",
+    "level": 99,
+    "xp": 13149082,
+    "dead": false
+   },
+   {
+    "rank": 34,
+    "name": "f regards",
+    "level": 99,
+    "xp": 13090769,
+    "dead": false
+   },
+   {
+    "rank": 35,
+    "name": "HC26Bunes123",
+    "level": 99,
+    "xp": 13089022,
+    "dead": false
+   },
+   {
+    "rank": 36,
+    "name": "Hard Jufinda",
+    "level": 99,
+    "xp": 13080065,
+    "dead": false
+   },
+   {
+    "rank": 37,
+    "name": "Scion KBoC",
+    "level": 99,
+    "xp": 13076221,
+    "dead": false
+   },
+   {
+    "rank": 38,
+    "name": "Kiwi Hammy G",
+    "level": 99,
+    "xp": 13067105,
+    "dead": false
+   },
+   {
+    "rank": 39,
+    "name": "Sourstrip",
+    "level": 99,
+    "xp": 13056193,
+    "dead": false
+   },
+   {
+    "rank": 40,
+    "name": "Reworkz",
+    "level": 99,
+    "xp": 13038414,
+    "dead": false
+   },
+   {
+    "rank": 41,
+    "name": "Obit Pending",
+    "level": 99,
+    "xp": 13036438,
+    "dead": false
+   },
+   {
+    "rank": 42,
+    "name": "Boothwooth",
+    "level": 99,
+    "xp": 13034480,
+    "dead": false
+   },
+   {
+    "rank": 43,
+    "name": "HC Main Chud",
+    "level": 98,
+    "xp": 12334993,
+    "dead": false
+   },
+   {
+    "rank": 44,
+    "name": "Oaken Oath",
+    "level": 98,
+    "xp": 12240864,
+    "dead": false
+   },
+   {
+    "rank": 45,
+    "name": "1rrefutable",
+    "level": 98,
+    "xp": 12124789,
+    "dead": false
+   },
+   {
+    "rank": 46,
+    "name": "Ximending",
+    "level": 97,
+    "xp": 10884274,
+    "dead": false
+   },
+   {
+    "rank": 47,
+    "name": "Rhyzuul",
+    "level": 97,
+    "xp": 10744822,
+    "dead": false
+   },
+   {
+    "rank": 48,
+    "name": "HC WAJ",
+    "level": 96,
+    "xp": 10395208,
+    "dead": false
+   },
+   {
+    "rank": 49,
+    "name": "L ochi",
+    "level": 96,
+    "xp": 10202462,
+    "dead": false
+   },
+   {
+    "rank": 50,
+    "name": "ChardWorker1",
+    "level": 96,
+    "xp": 10034114,
+    "dead": false
+   }
+  ],
+  "Fishing": [
+   {
+    "rank": 1,
+    "name": "HC Ho Li Puk",
+    "level": 99,
+    "xp": 35234383,
+    "dead": false
+   },
+   {
+    "rank": 2,
+    "name": "HC Liu Wang",
+    "level": 99,
+    "xp": 33889983,
+    "dead": false
+   },
+   {
+    "rank": 3,
+    "name": "HC Li HighT",
+    "level": 99,
+    "xp": 29525372,
+    "dead": false
+   },
+   {
+    "rank": 4,
+    "name": "HC God OB",
+    "level": 99,
+    "xp": 25940518,
+    "dead": false
+   },
+   {
+    "rank": 5,
+    "name": "rnoo",
+    "level": 99,
+    "xp": 24076536,
+    "dead": false
+   },
+   {
+    "rank": 6,
+    "name": "lvl3 Hc",
+    "level": 99,
+    "xp": 13039126,
+    "dead": false
+   },
+   {
+    "rank": 7,
+    "name": "FrigidSleep",
+    "level": 99,
+    "xp": 13036078,
+    "dead": false
+   },
+   {
+    "rank": 8,
+    "name": "Hickory Jake",
+    "level": 98,
+    "xp": 11947284,
+    "dead": false
+   },
+   {
+    "rank": 9,
+    "name": "Poker All In",
+    "level": 98,
+    "xp": 11939648,
+    "dead": false
+   },
+   {
+    "rank": 10,
+    "name": "Fishinq Tips",
+    "level": 97,
+    "xp": 11620246,
+    "dead": false
+   },
+   {
+    "rank": 11,
+    "name": "Juu en kuole",
+    "level": 97,
+    "xp": 11333624,
+    "dead": false
+   },
+   {
+    "rank": 12,
+    "name": "Vargaplika",
+    "level": 96,
+    "xp": 10576949,
+    "dead": false
+   },
+   {
+    "rank": 13,
+    "name": "Seclusionist",
+    "level": 95,
+    "xp": 9356542,
+    "dead": false
+   },
+   {
+    "rank": 14,
+    "name": "dfdszxc",
+    "level": 95,
+    "xp": 9041087,
+    "dead": false
+   },
+   {
+    "rank": 15,
+    "name": "maraceeralt",
+    "level": 95,
+    "xp": 8986578,
+    "dead": false
+   },
+   {
+    "rank": 16,
+    "name": "Hc Shibby",
+    "level": 94,
+    "xp": 8658946,
+    "dead": false
+   },
+   {
+    "rank": 17,
+    "name": "ADDY H",
+    "level": 94,
+    "xp": 8626227,
+    "dead": false
+   },
+   {
+    "rank": 18,
+    "name": "FuryHCW",
+    "level": 94,
+    "xp": 8394340,
+    "dead": false
+   },
+   {
+    "rank": 19,
+    "name": "Eddaptation",
+    "level": 94,
+    "xp": 8253114,
+    "dead": false
+   },
+   {
+    "rank": 20,
+    "name": "Day_M0",
+    "level": 93,
+    "xp": 7768023,
+    "dead": false
+   },
+   {
+    "rank": 21,
+    "name": "Lunarfoam843",
+    "level": 93,
+    "xp": 7613634,
+    "dead": false
+   },
+   {
+    "rank": 22,
+    "name": "NicDontDie",
+    "level": 93,
+    "xp": 7571039,
+    "dead": false
+   },
+   {
+    "rank": 23,
+    "name": "Ruunaa",
+    "level": 93,
+    "xp": 7461071,
+    "dead": false
+   },
+   {
+    "rank": 24,
+    "name": "HCW Slow2k",
+    "level": 93,
+    "xp": 7438017,
+    "dead": false
+   },
+   {
+    "rank": 25,
+    "name": "Magical Mole",
+    "level": 93,
+    "xp": 7361604,
+    "dead": false
+   },
+   {
+    "rank": 26,
+    "name": "WookieThumbs",
+    "level": 93,
+    "xp": 7250469,
+    "dead": false
+   },
+   {
+    "rank": 27,
+    "name": "Marks mule4",
+    "level": 93,
+    "xp": 7233412,
+    "dead": false
+   },
+   {
+    "rank": 28,
+    "name": "Large Taint2",
+    "level": 93,
+    "xp": 7199246,
+    "dead": false
+   },
+   {
+    "rank": 29,
+    "name": "Bwanadhd",
+    "level": 92,
+    "xp": 7014583,
+    "dead": false
+   },
+   {
+    "rank": 30,
+    "name": "RTansey",
+    "level": 92,
+    "xp": 6965187,
+    "dead": false
+   },
+   {
+    "rank": 31,
+    "name": "LumberBallz",
+    "level": 92,
+    "xp": 6956825,
+    "dead": false
+   },
+   {
+    "rank": 32,
+    "name": "hc not iron",
+    "level": 92,
+    "xp": 6757683,
+    "dead": false
+   },
+   {
+    "rank": 33,
+    "name": "Chaoscrab72",
+    "level": 92,
+    "xp": 6673422,
+    "dead": false
+   },
+   {
+    "rank": 34,
+    "name": "No Flukes",
+    "level": 92,
+    "xp": 6662073,
+    "dead": false
+   },
+   {
+    "rank": 35,
+    "name": "hcw alt m8",
+    "level": 92,
+    "xp": 6624600,
+    "dead": false
+   },
+   {
+    "rank": 36,
+    "name": "Baby_macer",
+    "level": 91,
+    "xp": 6367738,
+    "dead": false
+   },
+   {
+    "rank": 37,
+    "name": "Player2137",
+    "level": 91,
+    "xp": 6166058,
+    "dead": false
+   },
+   {
+    "rank": 38,
+    "name": "tfefahardcor",
+    "level": 91,
+    "xp": 6128303,
+    "dead": false
+   },
+   {
+    "rank": 39,
+    "name": "marakeshalt",
+    "level": 91,
+    "xp": 6079125,
+    "dead": false
+   },
+   {
+    "rank": 40,
+    "name": "Camflip",
+    "level": 91,
+    "xp": 6009140,
+    "dead": false
+   },
+   {
+    "rank": 41,
+    "name": "1992Miata",
+    "level": 91,
+    "xp": 5984340,
+    "dead": false
+   },
+   {
+    "rank": 42,
+    "name": "Rainlir",
+    "level": 91,
+    "xp": 5912208,
+    "dead": false
+   },
+   {
+    "rank": 43,
+    "name": "Are G Ess",
+    "level": 90,
+    "xp": 5830802,
+    "dead": false
+   },
+   {
+    "rank": 44,
+    "name": "HCW Bald",
+    "level": 90,
+    "xp": 5818758,
+    "dead": false
+   },
+   {
+    "rank": 45,
+    "name": "ZombiesHCAlt",
+    "level": 90,
+    "xp": 5768755,
+    "dead": false
+   },
+   {
+    "rank": 46,
+    "name": "Tuula",
+    "level": 90,
+    "xp": 5725386,
+    "dead": false
+   },
+   {
+    "rank": 47,
+    "name": "ElementHC",
+    "level": 90,
+    "xp": 5711114,
+    "dead": false
+   },
+   {
+    "rank": 48,
+    "name": "WheathnHC",
+    "level": 90,
+    "xp": 5709453,
+    "dead": false
+   },
+   {
+    "rank": 49,
+    "name": "marakeshceer",
+    "level": 90,
+    "xp": 5680781,
+    "dead": false
+   },
+   {
+    "rank": 50,
+    "name": "LEW15_G",
+    "level": 90,
+    "xp": 5625108,
+    "dead": false
+   }
+  ],
+  "Firemaking": [
+   {
+    "rank": 1,
+    "name": "Shawn Bay",
+    "level": 99,
+    "xp": 170007412,
+    "dead": false
+   },
+   {
+    "rank": 2,
+    "name": "softerichard",
+    "level": 99,
+    "xp": 101204266,
+    "dead": false
+   },
+   {
+    "rank": 3,
+    "name": "HCW Sirius",
+    "level": 99,
+    "xp": 89265558,
+    "dead": false
+   },
+   {
+    "rank": 4,
+    "name": "Mini Nav",
+    "level": 99,
+    "xp": 52943520,
+    "dead": false
+   },
+   {
+    "rank": 5,
+    "name": "HCW Swish",
+    "level": 99,
+    "xp": 47430563,
+    "dead": false
+   },
+   {
+    "rank": 6,
+    "name": "HCW zwijger",
+    "level": 99,
+    "xp": 46278428,
+    "dead": false
+   },
+   {
+    "rank": 7,
+    "name": "0nlySki11z",
+    "level": 99,
+    "xp": 46035419,
+    "dead": false
+   },
+   {
+    "rank": 8,
+    "name": "HCW 33",
+    "level": 99,
+    "xp": 41433236,
+    "dead": false
+   },
+   {
+    "rank": 9,
+    "name": "Pyrimancer",
+    "level": 99,
+    "xp": 36831686,
+    "dead": false
+   },
+   {
+    "rank": 10,
+    "name": "Solely Loz",
+    "level": 99,
+    "xp": 26387831,
+    "dead": false
+   },
+   {
+    "rank": 11,
+    "name": "3km v1",
+    "level": 99,
+    "xp": 23333892,
+    "dead": false
+   },
+   {
+    "rank": 12,
+    "name": "Whos Nav",
+    "level": 99,
+    "xp": 20785101,
+    "dead": false
+   },
+   {
+    "rank": 13,
+    "name": "RockMarket",
+    "level": 99,
+    "xp": 20218050,
+    "dead": false
+   },
+   {
+    "rank": 14,
+    "name": "LUCYCULT",
+    "level": 99,
+    "xp": 19410097,
+    "dead": false
+   },
+   {
+    "rank": 15,
+    "name": "Sole Breath",
+    "level": 99,
+    "xp": 18826442,
+    "dead": false
+   },
+   {
+    "rank": 16,
+    "name": "TrueTill",
+    "level": 99,
+    "xp": 18113955,
+    "dead": false
+   },
+   {
+    "rank": 17,
+    "name": "Hawdkore",
+    "level": 99,
+    "xp": 17607729,
+    "dead": false
+   },
+   {
+    "rank": 18,
+    "name": "Pyromanimak2",
+    "level": 99,
+    "xp": 16353931,
+    "dead": false
+   },
+   {
+    "rank": 19,
+    "name": "Merchscaping",
+    "level": 99,
+    "xp": 16087639,
+    "dead": false
+   },
+   {
+    "rank": 20,
+    "name": "Taurela",
+    "level": 99,
+    "xp": 15706996,
+    "dead": false
+   },
+   {
+    "rank": 21,
+    "name": "Raar HC",
+    "level": 99,
+    "xp": 15575879,
+    "dead": false
+   },
+   {
+    "rank": 22,
+    "name": "Amy Angler",
+    "level": 99,
+    "xp": 15497367,
+    "dead": false
+   },
+   {
+    "rank": 23,
+    "name": "SlinkySlanky",
+    "level": 99,
+    "xp": 15197191,
+    "dead": false
+   },
+   {
+    "rank": 24,
+    "name": "CH335Y HCBTW",
+    "level": 99,
+    "xp": 14925108,
+    "dead": false
+   },
+   {
+    "rank": 25,
+    "name": "Imma Live Yo",
+    "level": 99,
+    "xp": 14385712,
+    "dead": false
+   },
+   {
+    "rank": 26,
+    "name": "HC Hoodlands",
+    "level": 99,
+    "xp": 14378497,
+    "dead": false
+   },
+   {
+    "rank": 27,
+    "name": "ZezimasCurse",
+    "level": 99,
+    "xp": 14329110,
+    "dead": false
+   },
+   {
+    "rank": 28,
+    "name": "HC ARCHIE",
+    "level": 99,
+    "xp": 14112656,
+    "dead": false
+   },
+   {
+    "rank": 29,
+    "name": "ChubbyRoostr",
+    "level": 99,
+    "xp": 14046857,
+    "dead": false
+   },
+   {
+    "rank": 30,
+    "name": "HCW zog",
+    "level": 99,
+    "xp": 14016810,
+    "dead": false
+   },
+   {
+    "rank": 31,
+    "name": "I3ig on osrs",
+    "level": 99,
+    "xp": 13804276,
+    "dead": false
+   },
+   {
+    "rank": 32,
+    "name": "Rhia",
+    "level": 99,
+    "xp": 13575966,
+    "dead": false
+   },
+   {
+    "rank": 33,
+    "name": "Brav Chill",
+    "level": 99,
+    "xp": 13515108,
+    "dead": false
+   },
+   {
+    "rank": 34,
+    "name": "Silkie",
+    "level": 99,
+    "xp": 13454141,
+    "dead": false
+   },
+   {
+    "rank": 35,
+    "name": "Weeggah",
+    "level": 99,
+    "xp": 13443645,
+    "dead": false
+   },
+   {
+    "rank": 36,
+    "name": "Zeeezooo",
+    "level": 99,
+    "xp": 13268033,
+    "dead": false
+   },
+   {
+    "rank": 37,
+    "name": "Shurlock",
+    "level": 99,
+    "xp": 13219023,
+    "dead": false
+   },
+   {
+    "rank": 38,
+    "name": "safestplayer",
+    "level": 99,
+    "xp": 13164699,
+    "dead": false
+   },
+   {
+    "rank": 39,
+    "name": "I will last",
+    "level": 99,
+    "xp": 13143137,
+    "dead": false
+   },
+   {
+    "rank": 40,
+    "name": "Trzcinaa",
+    "level": 99,
+    "xp": 13140599,
+    "dead": false
+   },
+   {
+    "rank": 41,
+    "name": "RetroRab",
+    "level": 99,
+    "xp": 13125580,
+    "dead": false
+   },
+   {
+    "rank": 42,
+    "name": "Endgame1Day",
+    "level": 99,
+    "xp": 13103159,
+    "dead": false
+   },
+   {
+    "rank": 43,
+    "name": "Saeldor",
+    "level": 99,
+    "xp": 13101211,
+    "dead": false
+   },
+   {
+    "rank": 44,
+    "name": "fermented ox",
+    "level": 99,
+    "xp": 13088537,
+    "dead": false
+   },
+   {
+    "rank": 45,
+    "name": "HCW BYE",
+    "level": 99,
+    "xp": 13069840,
+    "dead": false
+   },
+   {
+    "rank": 46,
+    "name": "Audistic73",
+    "level": 99,
+    "xp": 13069078,
+    "dead": false
+   },
+   {
+    "rank": 47,
+    "name": "Fragile Kev",
+    "level": 99,
+    "xp": 13064685,
+    "dead": false
+   },
+   {
+    "rank": 48,
+    "name": "x ym",
+    "level": 99,
+    "xp": 13058329,
+    "dead": false
+   },
+   {
+    "rank": 49,
+    "name": "1LifeLeroy",
+    "level": 99,
+    "xp": 13052393,
+    "dead": false
+   },
+   {
+    "rank": 50,
+    "name": "TrouThroat69",
+    "level": 99,
+    "xp": 13052312,
+    "dead": false
+   }
+  ],
+  "Crafting": [
+   {
+    "rank": 1,
+    "name": "gpShuyi",
+    "level": 99,
+    "xp": 16478460,
+    "dead": false
+   },
+   {
+    "rank": 2,
+    "name": "Whisky Craft",
+    "level": 99,
+    "xp": 15009055,
+    "dead": false
+   },
+   {
+    "rank": 3,
+    "name": "sahara camel",
+    "level": 99,
+    "xp": 14157698,
+    "dead": false
+   },
+   {
+    "rank": 4,
+    "name": "TN1K CRAFT",
+    "level": 99,
+    "xp": 13235985,
+    "dead": false
+   },
+   {
+    "rank": 5,
+    "name": "Crafting 1",
+    "level": 99,
+    "xp": 13171786,
+    "dead": false
+   },
+   {
+    "rank": 6,
+    "name": "Lanpa",
+    "level": 99,
+    "xp": 13085305,
+    "dead": false
+   },
+   {
+    "rank": 7,
+    "name": "ADDY H",
+    "level": 99,
+    "xp": 13036255,
+    "dead": false
+   },
+   {
+    "rank": 8,
+    "name": "Whisky Tan",
+    "level": 97,
+    "xp": 11691719,
+    "dead": false
+   },
+   {
+    "rank": 9,
+    "name": "HCWSeven",
+    "level": 95,
+    "xp": 9117415,
+    "dead": false
+   },
+   {
+    "rank": 10,
+    "name": "Woolino",
+    "level": 95,
+    "xp": 8873198,
+    "dead": false
+   },
+   {
+    "rank": 11,
+    "name": "AirHardcore",
+    "level": 94,
+    "xp": 7945321,
+    "dead": false
+   },
+   {
+    "rank": 12,
+    "name": "PepsiMaxChry",
+    "level": 93,
+    "xp": 7539865,
+    "dead": false
+   },
+   {
+    "rank": 13,
+    "name": "HardcoreW2",
+    "level": 93,
+    "xp": 7241936,
+    "dead": false
+   },
+   {
+    "rank": 14,
+    "name": "HCW Vinny",
+    "level": 93,
+    "xp": 7230265,
+    "dead": false
+   },
+   {
+    "rank": 15,
+    "name": "FlRST TO 99",
+    "level": 92,
+    "xp": 6685579,
+    "dead": false
+   },
+   {
+    "rank": 16,
+    "name": "hc docka2",
+    "level": 90,
+    "xp": 5794404,
+    "dead": false
+   },
+   {
+    "rank": 17,
+    "name": "fanatichaos",
+    "level": 90,
+    "xp": 5703232,
+    "dead": false
+   },
+   {
+    "rank": 18,
+    "name": "Grim Escape",
+    "level": 90,
+    "xp": 5621553,
+    "dead": false
+   },
+   {
+    "rank": 19,
+    "name": "Fart Pear 7",
+    "level": 89,
+    "xp": 5215572,
+    "dead": false
+   },
+   {
+    "rank": 20,
+    "name": "HCProtestant",
+    "level": 89,
+    "xp": 4969737,
+    "dead": false
+   },
+   {
+    "rank": 21,
+    "name": "Hcwurpustink",
+    "level": 89,
+    "xp": 4942398,
+    "dead": false
+   },
+   {
+    "rank": 22,
+    "name": "TP at 1HP",
+    "level": 89,
+    "xp": 4865065,
+    "dead": false
+   },
+   {
+    "rank": 23,
+    "name": "AJewishMF",
+    "level": 88,
+    "xp": 4763700,
+    "dead": false
+   },
+   {
+    "rank": 24,
+    "name": "CostefReborn",
+    "level": 88,
+    "xp": 4660944,
+    "dead": false
+   },
+   {
+    "rank": 25,
+    "name": "tisukisu2222",
+    "level": 88,
+    "xp": 4436271,
+    "dead": false
+   },
+   {
+    "rank": 26,
+    "name": "HC BEARD",
+    "level": 88,
+    "xp": 4424820,
+    "dead": false
+   },
+   {
+    "rank": 27,
+    "name": "Hollyphant",
+    "level": 88,
+    "xp": 4403115,
+    "dead": false
+   },
+   {
+    "rank": 28,
+    "name": "UNICEF HC",
+    "level": 88,
+    "xp": 4387531,
+    "dead": false
+   },
+   {
+    "rank": 29,
+    "name": "LobsterDebt",
+    "level": 87,
+    "xp": 4303167,
+    "dead": false
+   },
+   {
+    "rank": 30,
+    "name": "LowkeyToxic",
+    "level": 87,
+    "xp": 4262663,
+    "dead": false
+   },
+   {
+    "rank": 31,
+    "name": "pnv",
+    "level": 87,
+    "xp": 4256802,
+    "dead": false
+   },
+   {
+    "rank": 32,
+    "name": "THlCC N HARD",
+    "level": 87,
+    "xp": 4181872,
+    "dead": false
+   },
+   {
+    "rank": 33,
+    "name": "Weedle Main",
+    "level": 87,
+    "xp": 4162924,
+    "dead": false
+   },
+   {
+    "rank": 34,
+    "name": "HCW Cedation",
+    "level": 87,
+    "xp": 4088209,
+    "dead": false
+   },
+   {
+    "rank": 35,
+    "name": "HCW Umbreon",
+    "level": 87,
+    "xp": 4050298,
+    "dead": false
+   },
+   {
+    "rank": 36,
+    "name": "DontDieDom",
+    "level": 87,
+    "xp": 4033465,
+    "dead": false
+   },
+   {
+    "rank": 37,
+    "name": "KyesHC",
+    "level": 86,
+    "xp": 3853325,
+    "dead": false
+   },
+   {
+    "rank": 38,
+    "name": "deathisup1",
+    "level": 86,
+    "xp": 3721390,
+    "dead": false
+   },
+   {
+    "rank": 39,
+    "name": "rilstwo",
+    "level": 86,
+    "xp": 3716811,
+    "dead": false
+   },
+   {
+    "rank": 40,
+    "name": "SkillerDunk",
+    "level": 86,
+    "xp": 3669495,
+    "dead": false
+   },
+   {
+    "rank": 41,
+    "name": "SupplyNoDie",
+    "level": 86,
+    "xp": 3604471,
+    "dead": false
+   },
+   {
+    "rank": 42,
+    "name": "HCW Alfie",
+    "level": 85,
+    "xp": 3501841,
+    "dead": false
+   },
+   {
+    "rank": 43,
+    "name": "Savikuono",
+    "level": 85,
+    "xp": 3472503,
+    "dead": false
+   },
+   {
+    "rank": 44,
+    "name": "Dan tini",
+    "level": 85,
+    "xp": 3276015,
+    "dead": false
+   },
+   {
+    "rank": 45,
+    "name": "Gay Handful",
+    "level": 84,
+    "xp": 3209445,
+    "dead": false
+   },
+   {
+    "rank": 46,
+    "name": "Hickory Jake",
+    "level": 84,
+    "xp": 3033479,
+    "dead": false
+   },
+   {
+    "rank": 47,
+    "name": "Ununalived",
+    "level": 83,
+    "xp": 2910033,
+    "dead": false
+   },
+   {
+    "rank": 48,
+    "name": "Bulk Fleas",
+    "level": 83,
+    "xp": 2867277,
+    "dead": false
+   },
+   {
+    "rank": 49,
+    "name": "nuoh0oja",
+    "level": 83,
+    "xp": 2787601,
+    "dead": false
+   },
+   {
+    "rank": 50,
+    "name": "Meow meow HC",
+    "level": 83,
+    "xp": 2736120,
+    "dead": false
+   }
+  ],
+  "Smithing": [
+   {
+    "rank": 1,
+    "name": "6 nines",
+    "level": 99,
+    "xp": 43358293,
+    "dead": false
+   },
+   {
+    "rank": 2,
+    "name": "SoulfulSam",
+    "level": 99,
+    "xp": 27686554,
+    "dead": false
+   },
+   {
+    "rank": 3,
+    "name": "ukko67",
+    "level": 99,
+    "xp": 25441901,
+    "dead": false
+   },
+   {
+    "rank": 4,
+    "name": "Ely Peanuts5",
+    "level": 99,
+    "xp": 22300119,
+    "dead": false
+   },
+   {
+    "rank": 5,
+    "name": "HCWSeven",
+    "level": 99,
+    "xp": 20078812,
+    "dead": false
+   },
+   {
+    "rank": 6,
+    "name": "HCworld01",
+    "level": 99,
+    "xp": 18333913,
+    "dead": false
+   },
+   {
+    "rank": 7,
+    "name": "Bonk on HC",
+    "level": 99,
+    "xp": 18053261,
+    "dead": false
+   },
+   {
+    "rank": 8,
+    "name": "im meltii",
+    "level": 99,
+    "xp": 15776349,
+    "dead": false
+   },
+   {
+    "rank": 9,
+    "name": "LoveAndLevel",
+    "level": 99,
+    "xp": 14353657,
+    "dead": false
+   },
+   {
+    "rank": 10,
+    "name": "mr egg428",
+    "level": 99,
+    "xp": 14272900,
+    "dead": false
+   },
+   {
+    "rank": 11,
+    "name": "HcoreMars",
+    "level": 99,
+    "xp": 13738072,
+    "dead": false
+   },
+   {
+    "rank": 12,
+    "name": "dirtieskirty",
+    "level": 99,
+    "xp": 13038464,
+    "dead": false
+   },
+   {
+    "rank": 13,
+    "name": "HCW Bry",
+    "level": 98,
+    "xp": 12206152,
+    "dead": false
+   },
+   {
+    "rank": 14,
+    "name": "Pete Dump",
+    "level": 96,
+    "xp": 10610118,
+    "dead": false
+   },
+   {
+    "rank": 15,
+    "name": "Butt Barf",
+    "level": 95,
+    "xp": 9292509,
+    "dead": false
+   },
+   {
+    "rank": 16,
+    "name": "HC Klausvank",
+    "level": 95,
+    "xp": 9047817,
+    "dead": false
+   },
+   {
+    "rank": 17,
+    "name": "Big Yakk",
+    "level": 94,
+    "xp": 8292481,
+    "dead": false
+   },
+   {
+    "rank": 18,
+    "name": "BigBushel",
+    "level": 94,
+    "xp": 8033584,
+    "dead": false
+   },
+   {
+    "rank": 19,
+    "name": "i 8 smithing",
+    "level": 94,
+    "xp": 7960006,
+    "dead": false
+   },
+   {
+    "rank": 20,
+    "name": "God Ashmus",
+    "level": 93,
+    "xp": 7432824,
+    "dead": false
+   },
+   {
+    "rank": 21,
+    "name": "CrispyisHard",
+    "level": 92,
+    "xp": 6732040,
+    "dead": false
+   },
+   {
+    "rank": 22,
+    "name": "deathisup1",
+    "level": 92,
+    "xp": 6589737,
+    "dead": false
+   },
+   {
+    "rank": 23,
+    "name": "Yatogamii25",
+    "level": 91,
+    "xp": 6326432,
+    "dead": false
+   },
+   {
+    "rank": 24,
+    "name": "Whiskysnake",
+    "level": 91,
+    "xp": 5973713,
+    "dead": false
+   },
+   {
+    "rank": 25,
+    "name": "Malphite R",
+    "level": 90,
+    "xp": 5868376,
+    "dead": false
+   },
+   {
+    "rank": 26,
+    "name": "AdamFromHCW",
+    "level": 90,
+    "xp": 5732778,
+    "dead": false
+   },
+   {
+    "rank": 27,
+    "name": "HC MaoZeDong",
+    "level": 90,
+    "xp": 5542005,
+    "dead": false
+   },
+   {
+    "rank": 28,
+    "name": "Jooooozz",
+    "level": 89,
+    "xp": 5301489,
+    "dead": false
+   },
+   {
+    "rank": 29,
+    "name": "hcsolo90",
+    "level": 89,
+    "xp": 5289152,
+    "dead": false
+   },
+   {
+    "rank": 30,
+    "name": "KnagenKAmyu",
+    "level": 89,
+    "xp": 5183099,
+    "dead": false
+   },
+   {
+    "rank": 31,
+    "name": "SodasSlave",
+    "level": 89,
+    "xp": 5177189,
+    "dead": false
+   },
+   {
+    "rank": 32,
+    "name": "Boloaglhc",
+    "level": 89,
+    "xp": 5025395,
+    "dead": false
+   },
+   {
+    "rank": 33,
+    "name": "Camelini",
+    "level": 88,
+    "xp": 4828079,
+    "dead": false
+   },
+   {
+    "rank": 34,
+    "name": "FundsAreS4fu",
+    "level": 88,
+    "xp": 4808191,
+    "dead": false
+   },
+   {
+    "rank": 35,
+    "name": "8ig Mike",
+    "level": 88,
+    "xp": 4765355,
+    "dead": false
+   },
+   {
+    "rank": 36,
+    "name": "Sats ATM",
+    "level": 88,
+    "xp": 4703106,
+    "dead": false
+   },
+   {
+    "rank": 37,
+    "name": "FrostNagua",
+    "level": 88,
+    "xp": 4681085,
+    "dead": false
+   },
+   {
+    "rank": 38,
+    "name": "HCworld03",
+    "level": 88,
+    "xp": 4571179,
+    "dead": false
+   },
+   {
+    "rank": 39,
+    "name": "The HC Main",
+    "level": 88,
+    "xp": 4451788,
+    "dead": false
+   },
+   {
+    "rank": 40,
+    "name": "fletcha alt",
+    "level": 88,
+    "xp": 4450501,
+    "dead": false
+   },
+   {
+    "rank": 41,
+    "name": "The HC Alt",
+    "level": 88,
+    "xp": 4443036,
+    "dead": false
+   },
+   {
+    "rank": 42,
+    "name": "HC Idle Most",
+    "level": 88,
+    "xp": 4389526,
+    "dead": false
+   },
+   {
+    "rank": 43,
+    "name": "HC M0THM4N",
+    "level": 87,
+    "xp": 4359701,
+    "dead": false
+   },
+   {
+    "rank": 44,
+    "name": "Allgator",
+    "level": 87,
+    "xp": 4276880,
+    "dead": false
+   },
+   {
+    "rank": 45,
+    "name": "HCworld05",
+    "level": 87,
+    "xp": 4250976,
+    "dead": false
+   },
+   {
+    "rank": 46,
+    "name": "Idle Most HC",
+    "level": 87,
+    "xp": 4224014,
+    "dead": false
+   },
+   {
+    "rank": 47,
+    "name": "HCworld06",
+    "level": 87,
+    "xp": 4209011,
+    "dead": false
+   },
+   {
+    "rank": 48,
+    "name": "GLlSTEN",
+    "level": 87,
+    "xp": 4122455,
+    "dead": false
+   },
+   {
+    "rank": 49,
+    "name": "I will last",
+    "level": 87,
+    "xp": 4081765,
+    "dead": false
+   },
+   {
+    "rank": 50,
+    "name": "HC Corado 1",
+    "level": 87,
+    "xp": 3997965,
+    "dead": false
+   }
+  ],
+  "Mining": [
+   {
+    "rank": 1,
+    "name": "beervarkens",
+    "level": 99,
+    "xp": 15659030,
+    "dead": false
+   },
+   {
+    "rank": 2,
+    "name": "Dom HCW",
+    "level": 99,
+    "xp": 15000002,
+    "dead": false
+   },
+   {
+    "rank": 3,
+    "name": "Nelsiii",
+    "level": 99,
+    "xp": 14112369,
+    "dead": false
+   },
+   {
+    "rank": 4,
+    "name": "Raknore",
+    "level": 99,
+    "xp": 13273771,
+    "dead": false
+   },
+   {
+    "rank": 5,
+    "name": "hc carter3",
+    "level": 99,
+    "xp": 13259810,
+    "dead": false
+   },
+   {
+    "rank": 6,
+    "name": "TTVSteven663",
+    "level": 99,
+    "xp": 13044594,
+    "dead": false
+   },
+   {
+    "rank": 7,
+    "name": "Hickory Jake",
+    "level": 99,
+    "xp": 13042859,
+    "dead": false
+   },
+   {
+    "rank": 8,
+    "name": "ADDY H",
+    "level": 99,
+    "xp": 13034915,
+    "dead": false
+   },
+   {
+    "rank": 9,
+    "name": "Boxsaw Bamf",
+    "level": 99,
+    "xp": 13034540,
+    "dead": false
+   },
+   {
+    "rank": 10,
+    "name": "Krypto Grief",
+    "level": 98,
+    "xp": 12361200,
+    "dead": false
+   },
+   {
+    "rank": 11,
+    "name": "Mowzie",
+    "level": 98,
+    "xp": 12057384,
+    "dead": false
+   },
+   {
+    "rank": 12,
+    "name": "FioTerraTV",
+    "level": 98,
+    "xp": 11959407,
+    "dead": false
+   },
+   {
+    "rank": 13,
+    "name": "Dingus McDoo",
+    "level": 98,
+    "xp": 11819897,
+    "dead": false
+   },
+   {
+    "rank": 14,
+    "name": "FrigidSleep",
+    "level": 97,
+    "xp": 11497171,
+    "dead": false
+   },
+   {
+    "rank": 15,
+    "name": "Rakau H",
+    "level": 97,
+    "xp": 10703159,
+    "dead": false
+   },
+   {
+    "rank": 16,
+    "name": "hak-der",
+    "level": 96,
+    "xp": 10675641,
+    "dead": false
+   },
+   {
+    "rank": 17,
+    "name": "chickendubb",
+    "level": 96,
+    "xp": 10630475,
+    "dead": false
+   },
+   {
+    "rank": 18,
+    "name": "HCskillgapz",
+    "level": 95,
+    "xp": 9614917,
+    "dead": false
+   },
+   {
+    "rank": 19,
+    "name": "FAKEROFHC",
+    "level": 95,
+    "xp": 9519910,
+    "dead": false
+   },
+   {
+    "rank": 20,
+    "name": "Undead Thagz",
+    "level": 95,
+    "xp": 9349569,
+    "dead": false
+   },
+   {
+    "rank": 21,
+    "name": "Majin Cell",
+    "level": 95,
+    "xp": 9069233,
+    "dead": false
+   },
+   {
+    "rank": 22,
+    "name": "SKILLERMANHC",
+    "level": 95,
+    "xp": 8887770,
+    "dead": false
+   },
+   {
+    "rank": 23,
+    "name": "Amex Platnm",
+    "level": 94,
+    "xp": 8754700,
+    "dead": false
+   },
+   {
+    "rank": 24,
+    "name": "somN7ium",
+    "level": 94,
+    "xp": 8711961,
+    "dead": false
+   },
+   {
+    "rank": 25,
+    "name": "FrijolithoS",
+    "level": 94,
+    "xp": 8646868,
+    "dead": false
+   },
+   {
+    "rank": 26,
+    "name": "Runite HC",
+    "level": 94,
+    "xp": 8456228,
+    "dead": false
+   },
+   {
+    "rank": 27,
+    "name": "TheAntitesis",
+    "level": 94,
+    "xp": 8404181,
+    "dead": false
+   },
+   {
+    "rank": 28,
+    "name": "Sats ATM",
+    "level": 94,
+    "xp": 8381559,
+    "dead": false
+   },
+   {
+    "rank": 29,
+    "name": "EBT WONT DIE",
+    "level": 94,
+    "xp": 8293497,
+    "dead": false
+   },
+   {
+    "rank": 30,
+    "name": "HC Cwick",
+    "level": 94,
+    "xp": 8072516,
+    "dead": false
+   },
+   {
+    "rank": 31,
+    "name": "Oreite m8",
+    "level": 94,
+    "xp": 8027745,
+    "dead": false
+   },
+   {
+    "rank": 32,
+    "name": "GrandeMolo",
+    "level": 93,
+    "xp": 7866378,
+    "dead": false
+   },
+   {
+    "rank": 33,
+    "name": "FisherDunk",
+    "level": 93,
+    "xp": 7863789,
+    "dead": false
+   },
+   {
+    "rank": 34,
+    "name": "HC Dutt",
+    "level": 93,
+    "xp": 7799179,
+    "dead": false
+   },
+   {
+    "rank": 35,
+    "name": "temp alt 2",
+    "level": 93,
+    "xp": 7763264,
+    "dead": false
+   },
+   {
+    "rank": 36,
+    "name": "Amethys hero",
+    "level": 93,
+    "xp": 7629274,
+    "dead": false
+   },
+   {
+    "rank": 37,
+    "name": "VIP Whale",
+    "level": 93,
+    "xp": 7627332,
+    "dead": false
+   },
+   {
+    "rank": 38,
+    "name": "Frio Glacial",
+    "level": 93,
+    "xp": 7586233,
+    "dead": false
+   },
+   {
+    "rank": 39,
+    "name": "ow06",
+    "level": 93,
+    "xp": 7584461,
+    "dead": false
+   },
+   {
+    "rank": 40,
+    "name": "rx-6",
+    "level": 93,
+    "xp": 7522491,
+    "dead": false
+   },
+   {
+    "rank": 41,
+    "name": "NorthOfSeven",
+    "level": 93,
+    "xp": 7508342,
+    "dead": false
+   },
+   {
+    "rank": 42,
+    "name": "HCW Jedi",
+    "level": 93,
+    "xp": 7500463,
+    "dead": false
+   },
+   {
+    "rank": 43,
+    "name": "I Eat Orez",
+    "level": 93,
+    "xp": 7460746,
+    "dead": false
+   },
+   {
+    "rank": 44,
+    "name": "manimjuuler",
+    "level": 93,
+    "xp": 7261950,
+    "dead": false
+   },
+   {
+    "rank": 45,
+    "name": "obors mate",
+    "level": 93,
+    "xp": 7229819,
+    "dead": false
+   },
+   {
+    "rank": 46,
+    "name": "CalmApa",
+    "level": 92,
+    "xp": 7150915,
+    "dead": false
+   },
+   {
+    "rank": 47,
+    "name": "I Stuff Butt",
+    "level": 92,
+    "xp": 7133112,
+    "dead": false
+   },
+   {
+    "rank": 48,
+    "name": "HC LOWGRE",
+    "level": 92,
+    "xp": 7034765,
+    "dead": false
+   },
+   {
+    "rank": 49,
+    "name": "Thrall Down",
+    "level": 92,
+    "xp": 7007559,
+    "dead": false
+   },
+   {
+    "rank": 50,
+    "name": "ChoroHC",
+    "level": 92,
+    "xp": 6999409,
+    "dead": false
+   }
+  ],
+  "Herblore": [
+   {
+    "rank": 1,
+    "name": "LionSwagMan",
+    "level": 99,
+    "xp": 33317217,
+    "dead": false
+   },
+   {
+    "rank": 2,
+    "name": "Hard 7G",
+    "level": 99,
+    "xp": 13752473,
+    "dead": false
+   },
+   {
+    "rank": 3,
+    "name": "HCW Herblore",
+    "level": 99,
+    "xp": 13500000,
+    "dead": false
+   },
+   {
+    "rank": 4,
+    "name": "HC BEARD",
+    "level": 98,
+    "xp": 12477031,
+    "dead": false
+   },
+   {
+    "rank": 5,
+    "name": "2Ticks",
+    "level": 97,
+    "xp": 10941552,
+    "dead": false
+   },
+   {
+    "rank": 6,
+    "name": "Vottaka",
+    "level": 97,
+    "xp": 10858687,
+    "dead": false
+   },
+   {
+    "rank": 7,
+    "name": "HCW Mikeman",
+    "level": 95,
+    "xp": 9607366,
+    "dead": false
+   },
+   {
+    "rank": 8,
+    "name": "pixel sae",
+    "level": 95,
+    "xp": 9564337,
+    "dead": false
+   },
+   {
+    "rank": 9,
+    "name": "n00bslayer67",
+    "level": 95,
+    "xp": 9055130,
+    "dead": false
+   },
+   {
+    "rank": 10,
+    "name": "Wa k",
+    "level": 95,
+    "xp": 9009802,
+    "dead": false
+   },
+   {
+    "rank": 11,
+    "name": "HCW NaCly",
+    "level": 94,
+    "xp": 8534959,
+    "dead": false
+   },
+   {
+    "rank": 12,
+    "name": "Camelini",
+    "level": 94,
+    "xp": 8067553,
+    "dead": false
+   },
+   {
+    "rank": 13,
+    "name": "ADDY H",
+    "level": 93,
+    "xp": 7782131,
+    "dead": false
+   },
+   {
+    "rank": 14,
+    "name": "Grokelator",
+    "level": 93,
+    "xp": 7319692,
+    "dead": false
+   },
+   {
+    "rank": 15,
+    "name": "Burting",
+    "level": 93,
+    "xp": 7300944,
+    "dead": false
+   },
+   {
+    "rank": 16,
+    "name": "SwagLionCub",
+    "level": 92,
+    "xp": 6866744,
+    "dead": false
+   },
+   {
+    "rank": 17,
+    "name": "Casino711",
+    "level": 92,
+    "xp": 6672407,
+    "dead": false
+   },
+   {
+    "rank": 18,
+    "name": "HcGenius",
+    "level": 91,
+    "xp": 6270189,
+    "dead": false
+   },
+   {
+    "rank": 19,
+    "name": "HCW Lumb",
+    "level": 91,
+    "xp": 5952709,
+    "dead": false
+   },
+   {
+    "rank": 20,
+    "name": "Thunderc8ck",
+    "level": 90,
+    "xp": 5768978,
+    "dead": false
+   },
+   {
+    "rank": 21,
+    "name": "DailyFrog67",
+    "level": 88,
+    "xp": 4551668,
+    "dead": false
+   },
+   {
+    "rank": 22,
+    "name": "HCW Alfie",
+    "level": 88,
+    "xp": 4539704,
+    "dead": false
+   },
+   {
+    "rank": 23,
+    "name": "Savikuono",
+    "level": 86,
+    "xp": 3655412,
+    "dead": false
+   },
+   {
+    "rank": 24,
+    "name": "hardcoreheck",
+    "level": 86,
+    "xp": 3651475,
+    "dead": false
+   },
+   {
+    "rank": 25,
+    "name": "Its Hebuu",
+    "level": 85,
+    "xp": 3378892,
+    "dead": false
+   },
+   {
+    "rank": 26,
+    "name": "budded herb",
+    "level": 85,
+    "xp": 3258672,
+    "dead": false
+   },
+   {
+    "rank": 27,
+    "name": "John HC Main",
+    "level": 84,
+    "xp": 3189203,
+    "dead": false
+   },
+   {
+    "rank": 28,
+    "name": "horisal",
+    "level": 84,
+    "xp": 3124255,
+    "dead": false
+   },
+   {
+    "rank": 29,
+    "name": "d0nt Mule",
+    "level": 83,
+    "xp": 2926937,
+    "dead": false
+   },
+   {
+    "rank": 30,
+    "name": "50calRagDoll",
+    "level": 83,
+    "xp": 2705202,
+    "dead": false
+   },
+   {
+    "rank": 31,
+    "name": "Duncann",
+    "level": 82,
+    "xp": 2555366,
+    "dead": false
+   },
+   {
+    "rank": 32,
+    "name": "UNICEF HC",
+    "level": 82,
+    "xp": 2541677,
+    "dead": false
+   },
+   {
+    "rank": 33,
+    "name": "Kaalee Jeeno",
+    "level": 82,
+    "xp": 2514505,
+    "dead": false
+   },
+   {
+    "rank": 34,
+    "name": "Munchey xD",
+    "level": 82,
+    "xp": 2456162,
+    "dead": false
+   },
+   {
+    "rank": 35,
+    "name": "ChardWorker2",
+    "level": 82,
+    "xp": 2424730,
+    "dead": false
+   },
+   {
+    "rank": 36,
+    "name": "HC-Tnelson45",
+    "level": 81,
+    "xp": 2350158,
+    "dead": false
+   },
+   {
+    "rank": 37,
+    "name": "Feral Clam",
+    "level": 81,
+    "xp": 2340457,
+    "dead": false
+   },
+   {
+    "rank": 38,
+    "name": "MlawOnOsu",
+    "level": 81,
+    "xp": 2335598,
+    "dead": false
+   },
+   {
+    "rank": 39,
+    "name": "Crine Farms",
+    "level": 81,
+    "xp": 2327764,
+    "dead": false
+   },
+   {
+    "rank": 40,
+    "name": "fanatichaos",
+    "level": 80,
+    "xp": 2171463,
+    "dead": false
+   },
+   {
+    "rank": 41,
+    "name": "Soft Coors",
+    "level": 80,
+    "xp": 2077720,
+    "dead": false
+   },
+   {
+    "rank": 42,
+    "name": "FrixzHCM",
+    "level": 80,
+    "xp": 2050590,
+    "dead": false
+   },
+   {
+    "rank": 43,
+    "name": "Reworkz",
+    "level": 79,
+    "xp": 1908657,
+    "dead": false
+   },
+   {
+    "rank": 44,
+    "name": "Lever LaPooh",
+    "level": 79,
+    "xp": 1905607,
+    "dead": false
+   },
+   {
+    "rank": 45,
+    "name": "CptnRooster",
+    "level": 79,
+    "xp": 1903097,
+    "dead": false
+   },
+   {
+    "rank": 46,
+    "name": "solace 73",
+    "level": 79,
+    "xp": 1889276,
+    "dead": false
+   },
+   {
+    "rank": 47,
+    "name": "TN1K CRAFT",
+    "level": 79,
+    "xp": 1887346,
+    "dead": false
+   },
+   {
+    "rank": 48,
+    "name": "8D HCM",
+    "level": 79,
+    "xp": 1886536,
+    "dead": false
+   },
+   {
+    "rank": 49,
+    "name": "SquidgyDove",
+    "level": 79,
+    "xp": 1868464,
+    "dead": false
+   },
+   {
+    "rank": 50,
+    "name": "Mr Fripppe",
+    "level": 79,
+    "xp": 1838162,
+    "dead": false
+   }
+  ],
+  "Agility": [
+   {
+    "rank": 1,
+    "name": "Watch me Di",
+    "level": 99,
+    "xp": 16636950,
+    "dead": false
+   },
+   {
+    "rank": 2,
+    "name": "TasteOfTism",
+    "level": 99,
+    "xp": 15869222,
+    "dead": false
+   },
+   {
+    "rank": 3,
+    "name": "eXampL",
+    "level": 99,
+    "xp": 14678953,
+    "dead": false
+   },
+   {
+    "rank": 4,
+    "name": "OG Bardock Z",
+    "level": 99,
+    "xp": 14612506,
+    "dead": false
+   },
+   {
+    "rank": 5,
+    "name": "Tuned Inside",
+    "level": 99,
+    "xp": 14589005,
+    "dead": false
+   },
+   {
+    "rank": 6,
+    "name": "HCW Y6X",
+    "level": 99,
+    "xp": 13468832,
+    "dead": false
+   },
+   {
+    "rank": 7,
+    "name": "S ooz",
+    "level": 99,
+    "xp": 13381257,
+    "dead": false
+   },
+   {
+    "rank": 8,
+    "name": "Zuck Me HC",
+    "level": 99,
+    "xp": 13336082,
+    "dead": false
+   },
+   {
+    "rank": 9,
+    "name": "Valor Combat",
+    "level": 99,
+    "xp": 13271799,
+    "dead": false
+   },
+   {
+    "rank": 10,
+    "name": "HUDDERSFlELD",
+    "level": 99,
+    "xp": 13034825,
+    "dead": false
+   },
+   {
+    "rank": 11,
+    "name": "Leaky Yuri",
+    "level": 99,
+    "xp": 13034768,
+    "dead": false
+   },
+   {
+    "rank": 12,
+    "name": "top_204",
+    "level": 98,
+    "xp": 12296589,
+    "dead": false
+   },
+   {
+    "rank": 13,
+    "name": "oshee_20",
+    "level": 98,
+    "xp": 12240886,
+    "dead": false
+   },
+   {
+    "rank": 14,
+    "name": "Hard WOPSZ",
+    "level": 98,
+    "xp": 12159519,
+    "dead": false
+   },
+   {
+    "rank": 15,
+    "name": "Port Traffic",
+    "level": 97,
+    "xp": 11716137,
+    "dead": false
+   },
+   {
+    "rank": 16,
+    "name": "zx_20",
+    "level": 97,
+    "xp": 11395378,
+    "dead": false
+   },
+   {
+    "rank": 17,
+    "name": "cox_20",
+    "level": 97,
+    "xp": 11350751,
+    "dead": false
+   },
+   {
+    "rank": 18,
+    "name": "Kaz uha",
+    "level": 97,
+    "xp": 11163113,
+    "dead": false
+   },
+   {
+    "rank": 19,
+    "name": "1HP Rayquaza",
+    "level": 96,
+    "xp": 10602100,
+    "dead": false
+   },
+   {
+    "rank": 20,
+    "name": "Louis P9",
+    "level": 96,
+    "xp": 10598590,
+    "dead": false
+   },
+   {
+    "rank": 21,
+    "name": "tezoo_20",
+    "level": 96,
+    "xp": 10302079,
+    "dead": false
+   },
+   {
+    "rank": 22,
+    "name": "zeboo_20",
+    "level": 96,
+    "xp": 10246888,
+    "dead": false
+   },
+   {
+    "rank": 23,
+    "name": "maggot_4",
+    "level": 96,
+    "xp": 10104947,
+    "dead": false
+   },
+   {
+    "rank": 24,
+    "name": "diross_25",
+    "level": 95,
+    "xp": 9417098,
+    "dead": false
+   },
+   {
+    "rank": 25,
+    "name": "slow_newedge",
+    "level": 95,
+    "xp": 9238677,
+    "dead": false
+   },
+   {
+    "rank": 26,
+    "name": "pizaa_20",
+    "level": 95,
+    "xp": 9064486,
+    "dead": false
+   },
+   {
+    "rank": 27,
+    "name": "HCW Trip",
+    "level": 95,
+    "xp": 9017483,
+    "dead": false
+   },
+   {
+    "rank": 28,
+    "name": "EndsAccounts",
+    "level": 95,
+    "xp": 9003330,
+    "dead": false
+   },
+   {
+    "rank": 29,
+    "name": "HardAsBrick",
+    "level": 95,
+    "xp": 8886437,
+    "dead": false
+   },
+   {
+    "rank": 30,
+    "name": "lover_25",
+    "level": 94,
+    "xp": 8471230,
+    "dead": false
+   },
+   {
+    "rank": 31,
+    "name": "AI Elon Musk",
+    "level": 94,
+    "xp": 8437621,
+    "dead": false
+   },
+   {
+    "rank": 32,
+    "name": "lukee_25",
+    "level": 94,
+    "xp": 8220267,
+    "dead": false
+   },
+   {
+    "rank": 33,
+    "name": "Overw8 Guy",
+    "level": 94,
+    "xp": 8167049,
+    "dead": false
+   },
+   {
+    "rank": 34,
+    "name": "Bippy Scoots",
+    "level": 93,
+    "xp": 7628278,
+    "dead": false
+   },
+   {
+    "rank": 35,
+    "name": "Lunarfoam843",
+    "level": 93,
+    "xp": 7407758,
+    "dead": false
+   },
+   {
+    "rank": 36,
+    "name": "ExeAltF4Del",
+    "level": 92,
+    "xp": 7031526,
+    "dead": false
+   },
+   {
+    "rank": 37,
+    "name": "PepsiMaxChry",
+    "level": 92,
+    "xp": 6957185,
+    "dead": false
+   },
+   {
+    "rank": 38,
+    "name": "Tough World",
+    "level": 92,
+    "xp": 6701168,
+    "dead": false
+   },
+   {
+    "rank": 39,
+    "name": "HCW SG2",
+    "level": 92,
+    "xp": 6547663,
+    "dead": false
+   },
+   {
+    "rank": 40,
+    "name": "84rt",
+    "level": 91,
+    "xp": 6285488,
+    "dead": false
+   },
+   {
+    "rank": 41,
+    "name": "vivuoo",
+    "level": 91,
+    "xp": 6065885,
+    "dead": false
+   },
+   {
+    "rank": 42,
+    "name": "Swamp F0x69",
+    "level": 91,
+    "xp": 5917262,
+    "dead": false
+   },
+   {
+    "rank": 43,
+    "name": "Golli 9750",
+    "level": 90,
+    "xp": 5803407,
+    "dead": false
+   },
+   {
+    "rank": 44,
+    "name": "Girthloser",
+    "level": 90,
+    "xp": 5736476,
+    "dead": false
+   },
+   {
+    "rank": 45,
+    "name": "HCW Chalk",
+    "level": 90,
+    "xp": 5710540,
+    "dead": false
+   },
+   {
+    "rank": 46,
+    "name": "Brmbo1ec",
+    "level": 90,
+    "xp": 5592024,
+    "dead": false
+   },
+   {
+    "rank": 47,
+    "name": "KlLLA COW",
+    "level": 90,
+    "xp": 5565631,
+    "dead": false
+   },
+   {
+    "rank": 48,
+    "name": "IIOSION",
+    "level": 90,
+    "xp": 5409769,
+    "dead": false
+   },
+   {
+    "rank": 49,
+    "name": "50calRagDoll",
+    "level": 90,
+    "xp": 5362288,
+    "dead": false
+   },
+   {
+    "rank": 50,
+    "name": "Plap0",
+    "level": 90,
+    "xp": 5353544,
+    "dead": false
+   }
+  ],
+  "Thieving": [
+   {
+    "rank": 1,
+    "name": "Gwabing",
+    "level": 99,
+    "xp": 37395022,
+    "dead": false
+   },
+   {
+    "rank": 2,
+    "name": "1cowboywoody",
+    "level": 99,
+    "xp": 33055032,
+    "dead": false
+   },
+   {
+    "rank": 3,
+    "name": "alt rei",
+    "level": 99,
+    "xp": 31097947,
+    "dead": false
+   },
+   {
+    "rank": 4,
+    "name": "HCWiener",
+    "level": 99,
+    "xp": 29042694,
+    "dead": false
+   },
+   {
+    "rank": 5,
+    "name": "Magenta Door",
+    "level": 99,
+    "xp": 28217861,
+    "dead": false
+   },
+   {
+    "rank": 6,
+    "name": "syndrakaa",
+    "level": 99,
+    "xp": 27039444,
+    "dead": false
+   },
+   {
+    "rank": 7,
+    "name": "hcge",
+    "level": 99,
+    "xp": 26562548,
+    "dead": false
+   },
+   {
+    "rank": 8,
+    "name": "goyalty",
+    "level": 99,
+    "xp": 24671535,
+    "dead": false
+   },
+   {
+    "rank": 9,
+    "name": "0N T",
+    "level": 99,
+    "xp": 23652725,
+    "dead": false
+   },
+   {
+    "rank": 10,
+    "name": "BootyHC",
+    "level": 99,
+    "xp": 21351534,
+    "dead": false
+   },
+   {
+    "rank": 11,
+    "name": "CrapHelmHC",
+    "level": 99,
+    "xp": 19222931,
+    "dead": false
+   },
+   {
+    "rank": 12,
+    "name": "iDontCareHC",
+    "level": 99,
+    "xp": 18613886,
+    "dead": false
+   },
+   {
+    "rank": 13,
+    "name": "gigBankHC",
+    "level": 99,
+    "xp": 18575711,
+    "dead": false
+   },
+   {
+    "rank": 14,
+    "name": "NoProfit xHC",
+    "level": 99,
+    "xp": 18399915,
+    "dead": false
+   },
+   {
+    "rank": 15,
+    "name": "NekkidanHard",
+    "level": 99,
+    "xp": 17909194,
+    "dead": false
+   },
+   {
+    "rank": 16,
+    "name": "Ruby HCW",
+    "level": 99,
+    "xp": 17615429,
+    "dead": false
+   },
+   {
+    "rank": 17,
+    "name": "HCM Harty",
+    "level": 99,
+    "xp": 16307009,
+    "dead": false
+   },
+   {
+    "rank": 18,
+    "name": "Aiwvia",
+    "level": 99,
+    "xp": 16094289,
+    "dead": false
+   },
+   {
+    "rank": 19,
+    "name": "LadyLabrynth",
+    "level": 99,
+    "xp": 15373811,
+    "dead": false
+   },
+   {
+    "rank": 20,
+    "name": "bwabing",
+    "level": 99,
+    "xp": 15368294,
+    "dead": false
+   },
+   {
+    "rank": 21,
+    "name": "Zaloog",
+    "level": 99,
+    "xp": 15312511,
+    "dead": false
+   },
+   {
+    "rank": 22,
+    "name": "Death Unpaid",
+    "level": 99,
+    "xp": 15118824,
+    "dead": false
+   },
+   {
+    "rank": 23,
+    "name": "F1extray",
+    "level": 99,
+    "xp": 15118664,
+    "dead": false
+   },
+   {
+    "rank": 24,
+    "name": "HCW BLEED",
+    "level": 99,
+    "xp": 15002996,
+    "dead": false
+   },
+   {
+    "rank": 25,
+    "name": "GO4T GOD 420",
+    "level": 99,
+    "xp": 14981731,
+    "dead": false
+   },
+   {
+    "rank": 26,
+    "name": "Helimule",
+    "level": 99,
+    "xp": 14708800,
+    "dead": false
+   },
+   {
+    "rank": 27,
+    "name": "COOKED WOOK",
+    "level": 99,
+    "xp": 14683394,
+    "dead": false
+   },
+   {
+    "rank": 28,
+    "name": "nekonyancer",
+    "level": 99,
+    "xp": 14647105,
+    "dead": false
+   },
+   {
+    "rank": 29,
+    "name": "LARCENlST",
+    "level": 99,
+    "xp": 14264277,
+    "dead": false
+   },
+   {
+    "rank": 30,
+    "name": "Mind73",
+    "level": 99,
+    "xp": 14198590,
+    "dead": false
+   },
+   {
+    "rank": 31,
+    "name": "B1omega",
+    "level": 99,
+    "xp": 14159739,
+    "dead": false
+   },
+   {
+    "rank": 32,
+    "name": "mk gunn3r",
+    "level": 99,
+    "xp": 14023497,
+    "dead": false
+   },
+   {
+    "rank": 33,
+    "name": "Kek of 8eer",
+    "level": 99,
+    "xp": 13917768,
+    "dead": false
+   },
+   {
+    "rank": 34,
+    "name": "Vihaaansua",
+    "level": 99,
+    "xp": 13879262,
+    "dead": false
+   },
+   {
+    "rank": 35,
+    "name": "HARHARHARH4R",
+    "level": 99,
+    "xp": 13449762,
+    "dead": false
+   },
+   {
+    "rank": 36,
+    "name": "GrandpaLives",
+    "level": 99,
+    "xp": 13417746,
+    "dead": false
+   },
+   {
+    "rank": 37,
+    "name": "HardReinHart",
+    "level": 99,
+    "xp": 13150226,
+    "dead": false
+   },
+   {
+    "rank": 38,
+    "name": "ChristizKang",
+    "level": 99,
+    "xp": 13128524,
+    "dead": false
+   },
+   {
+    "rank": 39,
+    "name": "Twiiq",
+    "level": 99,
+    "xp": 13119044,
+    "dead": false
+   },
+   {
+    "rank": 40,
+    "name": "L2ggs 07",
+    "level": 99,
+    "xp": 13097579,
+    "dead": false
+   },
+   {
+    "rank": 41,
+    "name": "HideProvide",
+    "level": 99,
+    "xp": 13035579,
+    "dead": false
+   },
+   {
+    "rank": 42,
+    "name": "Smorky Bork",
+    "level": 99,
+    "xp": 13034502,
+    "dead": false
+   },
+   {
+    "rank": 43,
+    "name": "bluejolt4670",
+    "level": 98,
+    "xp": 12766662,
+    "dead": false
+   },
+   {
+    "rank": 44,
+    "name": "kwabings",
+    "level": 98,
+    "xp": 12681032,
+    "dead": false
+   },
+   {
+    "rank": 45,
+    "name": "Zetahanced",
+    "level": 98,
+    "xp": 12560516,
+    "dead": false
+   },
+   {
+    "rank": 46,
+    "name": "Buckodaboo",
+    "level": 98,
+    "xp": 12170539,
+    "dead": false
+   },
+   {
+    "rank": 47,
+    "name": "Ardrose",
+    "level": 98,
+    "xp": 11895652,
+    "dead": false
+   },
+   {
+    "rank": 48,
+    "name": "Plank Titan",
+    "level": 97,
+    "xp": 11672935,
+    "dead": false
+   },
+   {
+    "rank": 49,
+    "name": "HcwFrippe",
+    "level": 97,
+    "xp": 11585061,
+    "dead": false
+   },
+   {
+    "rank": 50,
+    "name": "HC Medchill",
+    "level": 97,
+    "xp": 11142365,
+    "dead": false
+   }
+  ],
+  "Slayer": [
+   {
+    "rank": 1,
+    "name": "10v10v10v10",
+    "level": 99,
+    "xp": 21399377,
+    "dead": false
+   },
+   {
+    "rank": 2,
+    "name": "Pooping Days",
+    "level": 99,
+    "xp": 19952863,
+    "dead": false
+   },
+   {
+    "rank": 3,
+    "name": "Raatuh",
+    "level": 99,
+    "xp": 13071542,
+    "dead": false
+   },
+   {
+    "rank": 4,
+    "name": "GhostsAhoy4",
+    "level": 98,
+    "xp": 12633249,
+    "dead": false
+   },
+   {
+    "rank": 5,
+    "name": "IceHCW",
+    "level": 98,
+    "xp": 12246308,
+    "dead": false
+   },
+   {
+    "rank": 6,
+    "name": "Duncann",
+    "level": 97,
+    "xp": 11567917,
+    "dead": false
+   },
+   {
+    "rank": 7,
+    "name": "HCW Alfie",
+    "level": 97,
+    "xp": 11335449,
+    "dead": false
+   },
+   {
+    "rank": 8,
+    "name": "3a egirl",
+    "level": 97,
+    "xp": 11143999,
+    "dead": false
+   },
+   {
+    "rank": 9,
+    "name": "Conecrusher9",
+    "level": 96,
+    "xp": 10283525,
+    "dead": false
+   },
+   {
+    "rank": 10,
+    "name": "COXSKIP",
+    "level": 96,
+    "xp": 9881793,
+    "dead": false
+   },
+   {
+    "rank": 11,
+    "name": "HC Snoo",
+    "level": 96,
+    "xp": 9798644,
+    "dead": false
+   },
+   {
+    "rank": 12,
+    "name": "Bailllie",
+    "level": 96,
+    "xp": 9708376,
+    "dead": false
+   },
+   {
+    "rank": 13,
+    "name": "TP at 1HP",
+    "level": 95,
+    "xp": 9273217,
+    "dead": false
+   },
+   {
+    "rank": 14,
+    "name": "Sewers",
+    "level": 95,
+    "xp": 9191877,
+    "dead": false
+   },
+   {
+    "rank": 15,
+    "name": "Beem rules",
+    "level": 95,
+    "xp": 9055906,
+    "dead": false
+   },
+   {
+    "rank": 16,
+    "name": "BorkPlanker",
+    "level": 95,
+    "xp": 8984641,
+    "dead": false
+   },
+   {
+    "rank": 17,
+    "name": "yes honey",
+    "level": 95,
+    "xp": 8784592,
+    "dead": false
+   },
+   {
+    "rank": 18,
+    "name": "mooky wooky1",
+    "level": 94,
+    "xp": 8767871,
+    "dead": false
+   },
+   {
+    "rank": 19,
+    "name": "bomboclat72",
+    "level": 94,
+    "xp": 8385218,
+    "dead": false
+   },
+   {
+    "rank": 20,
+    "name": "MajorRegardo",
+    "level": 94,
+    "xp": 8337641,
+    "dead": false
+   },
+   {
+    "rank": 21,
+    "name": "Munchey xD",
+    "level": 94,
+    "xp": 8229160,
+    "dead": false
+   },
+   {
+    "rank": 22,
+    "name": "Scottcore",
+    "level": 94,
+    "xp": 8206253,
+    "dead": false
+   },
+   {
+    "rank": 23,
+    "name": "Cold Is Old",
+    "level": 94,
+    "xp": 8171034,
+    "dead": false
+   },
+   {
+    "rank": 24,
+    "name": "DR HYPEEE",
+    "level": 94,
+    "xp": 8153032,
+    "dead": false
+   },
+   {
+    "rank": 25,
+    "name": "Hcm atm",
+    "level": 94,
+    "xp": 7987643,
+    "dead": false
+   },
+   {
+    "rank": 26,
+    "name": "thc atm",
+    "level": 94,
+    "xp": 7954496,
+    "dead": false
+   },
+   {
+    "rank": 27,
+    "name": "le calm",
+    "level": 93,
+    "xp": 7901451,
+    "dead": false
+   },
+   {
+    "rank": 28,
+    "name": "MuspahManiac",
+    "level": 93,
+    "xp": 7863402,
+    "dead": false
+   },
+   {
+    "rank": 29,
+    "name": "Gaycore 90s",
+    "level": 93,
+    "xp": 7846741,
+    "dead": false
+   },
+   {
+    "rank": 30,
+    "name": "Kalmaarbwan",
+    "level": 93,
+    "xp": 7649405,
+    "dead": false
+   },
+   {
+    "rank": 31,
+    "name": "gatorgobbler",
+    "level": 93,
+    "xp": 7501327,
+    "dead": false
+   },
+   {
+    "rank": 32,
+    "name": "ultima nihil",
+    "level": 93,
+    "xp": 7313100,
+    "dead": false
+   },
+   {
+    "rank": 33,
+    "name": "Maztism",
+    "level": 93,
+    "xp": 7216748,
+    "dead": false
+   },
+   {
+    "rank": 34,
+    "name": "Oppai Gyunyu",
+    "level": 93,
+    "xp": 7199597,
+    "dead": false
+   },
+   {
+    "rank": 35,
+    "name": "RIP greeezy",
+    "level": 92,
+    "xp": 7098206,
+    "dead": false
+   },
+   {
+    "rank": 36,
+    "name": "Timzz HC",
+    "level": 92,
+    "xp": 7072045,
+    "dead": false
+   },
+   {
+    "rank": 37,
+    "name": "zebshc",
+    "level": 92,
+    "xp": 7058088,
+    "dead": false
+   },
+   {
+    "rank": 38,
+    "name": "pet bnuuy",
+    "level": 92,
+    "xp": 6589724,
+    "dead": false
+   },
+   {
+    "rank": 39,
+    "name": "hard coxie",
+    "level": 92,
+    "xp": 6589314,
+    "dead": false
+   },
+   {
+    "rank": 40,
+    "name": "Vddypu",
+    "level": 91,
+    "xp": 6296825,
+    "dead": false
+   },
+   {
+    "rank": 41,
+    "name": "Root beers7",
+    "level": 91,
+    "xp": 6155115,
+    "dead": false
+   },
+   {
+    "rank": 42,
+    "name": "Pork Purse69",
+    "level": 91,
+    "xp": 6045094,
+    "dead": false
+   },
+   {
+    "rank": 43,
+    "name": "Corun HCW",
+    "level": 91,
+    "xp": 6044044,
+    "dead": true
+   },
+   {
+    "rank": 44,
+    "name": "slay go brr",
+    "level": 90,
+    "xp": 5815323,
+    "dead": false
+   },
+   {
+    "rank": 45,
+    "name": "RM0",
+    "level": 90,
+    "xp": 5761705,
+    "dead": false
+   },
+   {
+    "rank": 46,
+    "name": "boo ya",
+    "level": 90,
+    "xp": 5666326,
+    "dead": false
+   },
+   {
+    "rank": 47,
+    "name": "Big Dave0",
+    "level": 90,
+    "xp": 5493823,
+    "dead": false
+   },
+   {
+    "rank": 48,
+    "name": "TarToush",
+    "level": 89,
+    "xp": 5232888,
+    "dead": false
+   },
+   {
+    "rank": 49,
+    "name": "Phil not die",
+    "level": 89,
+    "xp": 5173393,
+    "dead": false
+   },
+   {
+    "rank": 50,
+    "name": "Antikt",
+    "level": 89,
+    "xp": 5161603,
+    "dead": false
+   }
+  ],
+  "Farming": [
+   {
+    "rank": 1,
+    "name": "Ubermensch F",
+    "level": 99,
+    "xp": 16470279,
+    "dead": false
+   },
+   {
+    "rank": 2,
+    "name": "HC Weeds",
+    "level": 99,
+    "xp": 13840086,
+    "dead": false
+   },
+   {
+    "rank": 3,
+    "name": "DailyFrog67",
+    "level": 99,
+    "xp": 13607867,
+    "dead": false
+   },
+   {
+    "rank": 4,
+    "name": "Daddy Sylus",
+    "level": 99,
+    "xp": 13501289,
+    "dead": false
+   },
+   {
+    "rank": 5,
+    "name": "Khiwo",
+    "level": 99,
+    "xp": 13346321,
+    "dead": false
+   },
+   {
+    "rank": 6,
+    "name": "hcwsucks",
+    "level": 98,
+    "xp": 11824862,
+    "dead": false
+   },
+   {
+    "rank": 7,
+    "name": "FinalToastHC",
+    "level": 97,
+    "xp": 11246036,
+    "dead": false
+   },
+   {
+    "rank": 8,
+    "name": "UNICEF HC",
+    "level": 97,
+    "xp": 11205261,
+    "dead": false
+   },
+   {
+    "rank": 9,
+    "name": "smxxf",
+    "level": 97,
+    "xp": 11108162,
+    "dead": false
+   },
+   {
+    "rank": 10,
+    "name": "ChardWorker2",
+    "level": 96,
+    "xp": 10457498,
+    "dead": false
+   },
+   {
+    "rank": 11,
+    "name": "HP at 1TP",
+    "level": 96,
+    "xp": 9943442,
+    "dead": false
+   },
+   {
+    "rank": 12,
+    "name": "NaknikSalami",
+    "level": 96,
+    "xp": 9926708,
+    "dead": false
+   },
+   {
+    "rank": 13,
+    "name": "Malzberg",
+    "level": 96,
+    "xp": 9902515,
+    "dead": false
+   },
+   {
+    "rank": 14,
+    "name": "HCW Boudica",
+    "level": 95,
+    "xp": 9116556,
+    "dead": false
+   },
+   {
+    "rank": 15,
+    "name": "pixel sae",
+    "level": 95,
+    "xp": 8879055,
+    "dead": false
+   },
+   {
+    "rank": 16,
+    "name": "40 Rainy 386",
+    "level": 94,
+    "xp": 8705619,
+    "dead": false
+   },
+   {
+    "rank": 17,
+    "name": "Willlis HC",
+    "level": 94,
+    "xp": 8473560,
+    "dead": false
+   },
+   {
+    "rank": 18,
+    "name": "HC BEARD",
+    "level": 94,
+    "xp": 8442912,
+    "dead": false
+   },
+   {
+    "rank": 19,
+    "name": "IsldursBane",
+    "level": 94,
+    "xp": 8361759,
+    "dead": false
+   },
+   {
+    "rank": 20,
+    "name": "Mystitism",
+    "level": 94,
+    "xp": 8284894,
+    "dead": false
+   },
+   {
+    "rank": 21,
+    "name": "Norse Rune J",
+    "level": 94,
+    "xp": 8233849,
+    "dead": false
+   },
+   {
+    "rank": 22,
+    "name": "Kaalee Jeeno",
+    "level": 94,
+    "xp": 7977196,
+    "dead": false
+   },
+   {
+    "rank": 23,
+    "name": "HCWiener",
+    "level": 93,
+    "xp": 7725820,
+    "dead": false
+   },
+   {
+    "rank": 24,
+    "name": "Muad al Dib",
+    "level": 93,
+    "xp": 7709595,
+    "dead": false
+   },
+   {
+    "rank": 25,
+    "name": "Skosveinn",
+    "level": 93,
+    "xp": 7208377,
+    "dead": false
+   },
+   {
+    "rank": 26,
+    "name": "nerd scape2",
+    "level": 92,
+    "xp": 6889932,
+    "dead": false
+   },
+   {
+    "rank": 27,
+    "name": "Vaix",
+    "level": 92,
+    "xp": 6628539,
+    "dead": false
+   },
+   {
+    "rank": 28,
+    "name": "je7ski",
+    "level": 92,
+    "xp": 6550156,
+    "dead": false
+   },
+   {
+    "rank": 29,
+    "name": "Exc Hadj",
+    "level": 91,
+    "xp": 6476785,
+    "dead": false
+   },
+   {
+    "rank": 30,
+    "name": "AirHardcore",
+    "level": 91,
+    "xp": 6436169,
+    "dead": false
+   },
+   {
+    "rank": 31,
+    "name": "Dan tini",
+    "level": 91,
+    "xp": 6362458,
+    "dead": false
+   },
+   {
+    "rank": 32,
+    "name": "Hcw Sneg",
+    "level": 91,
+    "xp": 6357468,
+    "dead": false
+   },
+   {
+    "rank": 33,
+    "name": "hot sexy men",
+    "level": 91,
+    "xp": 6347974,
+    "dead": false
+   },
+   {
+    "rank": 34,
+    "name": "TN1K CRAFT",
+    "level": 91,
+    "xp": 6070011,
+    "dead": false
+   },
+   {
+    "rank": 35,
+    "name": "Taffes",
+    "level": 90,
+    "xp": 5639010,
+    "dead": false
+   },
+   {
+    "rank": 36,
+    "name": "HCW Alfie",
+    "level": 90,
+    "xp": 5599009,
+    "dead": false
+   },
+   {
+    "rank": 37,
+    "name": "Clemzima",
+    "level": 90,
+    "xp": 5469071,
+    "dead": false
+   },
+   {
+    "rank": 38,
+    "name": "Jono303",
+    "level": 90,
+    "xp": 5452984,
+    "dead": false
+   },
+   {
+    "rank": 39,
+    "name": "2Ticks",
+    "level": 89,
+    "xp": 5335793,
+    "dead": false
+   },
+   {
+    "rank": 40,
+    "name": "HC Vanc",
+    "level": 89,
+    "xp": 5328357,
+    "dead": false
+   },
+   {
+    "rank": 41,
+    "name": "HCW Joshua",
+    "level": 89,
+    "xp": 5281710,
+    "dead": false
+   },
+   {
+    "rank": 42,
+    "name": "The Seizerer",
+    "level": 89,
+    "xp": 5039689,
+    "dead": false
+   },
+   {
+    "rank": 43,
+    "name": "HC m0ffe",
+    "level": 89,
+    "xp": 4981694,
+    "dead": false
+   },
+   {
+    "rank": 44,
+    "name": "Trailsly",
+    "level": 89,
+    "xp": 4919025,
+    "dead": false
+   },
+   {
+    "rank": 45,
+    "name": "Greedy Devs",
+    "level": 89,
+    "xp": 4916644,
+    "dead": false
+   },
+   {
+    "rank": 46,
+    "name": "Hortivulture",
+    "level": 88,
+    "xp": 4841816,
+    "dead": false
+   },
+   {
+    "rank": 47,
+    "name": "Buckodaboo",
+    "level": 88,
+    "xp": 4826977,
+    "dead": false
+   },
+   {
+    "rank": 48,
+    "name": "An Ci En T S",
+    "level": 88,
+    "xp": 4802280,
+    "dead": false
+   },
+   {
+    "rank": 49,
+    "name": "Swap bro",
+    "level": 88,
+    "xp": 4665492,
+    "dead": false
+   },
+   {
+    "rank": 50,
+    "name": "Hickory Jake",
+    "level": 88,
+    "xp": 4610200,
+    "dead": false
+   }
+  ],
+  "Runecraft": [
+   {
+    "rank": 1,
+    "name": "Khiwo",
+    "level": 99,
+    "xp": 14377454,
+    "dead": false
+   },
+   {
+    "rank": 2,
+    "name": "violet house",
+    "level": 99,
+    "xp": 13880145,
+    "dead": false
+   },
+   {
+    "rank": 3,
+    "name": "glinter443",
+    "level": 99,
+    "xp": 13741503,
+    "dead": false
+   },
+   {
+    "rank": 4,
+    "name": "eldic rune",
+    "level": 99,
+    "xp": 13710289,
+    "dead": false
+   },
+   {
+    "rank": 5,
+    "name": "ethic surfer",
+    "level": 99,
+    "xp": 13678823,
+    "dead": false
+   },
+   {
+    "rank": 6,
+    "name": "parsnip443",
+    "level": 99,
+    "xp": 13326396,
+    "dead": false
+   },
+   {
+    "rank": 7,
+    "name": "JadLeftNut",
+    "level": 99,
+    "xp": 13034490,
+    "dead": false
+   },
+   {
+    "rank": 8,
+    "name": "Group Fun Jr",
+    "level": 96,
+    "xp": 10337949,
+    "dead": false
+   },
+   {
+    "rank": 9,
+    "name": "Conpermstate",
+    "level": 96,
+    "xp": 10254593,
+    "dead": false
+   },
+   {
+    "rank": 10,
+    "name": "putmametz",
+    "level": 96,
+    "xp": 10152294,
+    "dead": false
+   },
+   {
+    "rank": 11,
+    "name": "KrackKaren",
+    "level": 96,
+    "xp": 9931242,
+    "dead": false
+   },
+   {
+    "rank": 12,
+    "name": "Sana Bay",
+    "level": 95,
+    "xp": 9427424,
+    "dead": false
+   },
+   {
+    "rank": 13,
+    "name": "HC SO EZ",
+    "level": 95,
+    "xp": 9389820,
+    "dead": false
+   },
+   {
+    "rank": 14,
+    "name": "11 UTC",
+    "level": 95,
+    "xp": 8833905,
+    "dead": false
+   },
+   {
+    "rank": 15,
+    "name": "HCW Gun",
+    "level": 94,
+    "xp": 8712768,
+    "dead": false
+   },
+   {
+    "rank": 16,
+    "name": "coalfie",
+    "level": 94,
+    "xp": 8470766,
+    "dead": false
+   },
+   {
+    "rank": 17,
+    "name": "crookedback6",
+    "level": 94,
+    "xp": 8453306,
+    "dead": false
+   },
+   {
+    "rank": 18,
+    "name": "solace wins",
+    "level": 94,
+    "xp": 8363046,
+    "dead": false
+   },
+   {
+    "rank": 19,
+    "name": "horstu",
+    "level": 94,
+    "xp": 8336635,
+    "dead": false
+   },
+   {
+    "rank": 20,
+    "name": "hcw colm",
+    "level": 94,
+    "xp": 8305271,
+    "dead": false
+   },
+   {
+    "rank": 21,
+    "name": "HCW FR0Z3N",
+    "level": 94,
+    "xp": 7997710,
+    "dead": false
+   },
+   {
+    "rank": 22,
+    "name": "HCW Alice",
+    "level": 93,
+    "xp": 7823985,
+    "dead": false
+   },
+   {
+    "rank": 23,
+    "name": "Lamb5",
+    "level": 93,
+    "xp": 7766623,
+    "dead": false
+   },
+   {
+    "rank": 24,
+    "name": "forscorp",
+    "level": 93,
+    "xp": 7762412,
+    "dead": false
+   },
+   {
+    "rank": 25,
+    "name": "HCW SOMERSBY",
+    "level": 93,
+    "xp": 7675876,
+    "dead": false
+   },
+   {
+    "rank": 26,
+    "name": "HCW Tim",
+    "level": 93,
+    "xp": 7667752,
+    "dead": false
+   },
+   {
+    "rank": 27,
+    "name": "cadence bunf",
+    "level": 93,
+    "xp": 7625565,
+    "dead": false
+   },
+   {
+    "rank": 28,
+    "name": "HCW AURORA",
+    "level": 93,
+    "xp": 7571684,
+    "dead": false
+   },
+   {
+    "rank": 29,
+    "name": "hebrew67",
+    "level": 93,
+    "xp": 7484739,
+    "dead": false
+   },
+   {
+    "rank": 30,
+    "name": "GimmeDaMonie",
+    "level": 93,
+    "xp": 7462546,
+    "dead": false
+   },
+   {
+    "rank": 31,
+    "name": "pewtch",
+    "level": 93,
+    "xp": 7420054,
+    "dead": false
+   },
+   {
+    "rank": 32,
+    "name": "Exiled55",
+    "level": 93,
+    "xp": 7196610,
+    "dead": false
+   },
+   {
+    "rank": 33,
+    "name": "Stewbill",
+    "level": 92,
+    "xp": 7185517,
+    "dead": false
+   },
+   {
+    "rank": 34,
+    "name": "Capital Mur",
+    "level": 92,
+    "xp": 7143573,
+    "dead": false
+   },
+   {
+    "rank": 35,
+    "name": "Useless Alt9",
+    "level": 92,
+    "xp": 6976457,
+    "dead": false
+   },
+   {
+    "rank": 36,
+    "name": "Larafay HCW",
+    "level": 92,
+    "xp": 6886220,
+    "dead": false
+   },
+   {
+    "rank": 37,
+    "name": "They n Paris",
+    "level": 92,
+    "xp": 6849653,
+    "dead": false
+   },
+   {
+    "rank": 38,
+    "name": "Mr AbuuNazir",
+    "level": 92,
+    "xp": 6580793,
+    "dead": false
+   },
+   {
+    "rank": 39,
+    "name": "Tumekens Bro",
+    "level": 91,
+    "xp": 6393410,
+    "dead": false
+   },
+   {
+    "rank": 40,
+    "name": "bik sell",
+    "level": 91,
+    "xp": 6347686,
+    "dead": false
+   },
+   {
+    "rank": 41,
+    "name": "Pulderkens",
+    "level": 91,
+    "xp": 6293410,
+    "dead": false
+   },
+   {
+    "rank": 42,
+    "name": "H Mij",
+    "level": 91,
+    "xp": 6119332,
+    "dead": false
+   },
+   {
+    "rank": 43,
+    "name": "BloodRc73",
+    "level": 91,
+    "xp": 6030453,
+    "dead": false
+   },
+   {
+    "rank": 44,
+    "name": "hcw winner",
+    "level": 91,
+    "xp": 6008967,
+    "dead": false
+   },
+   {
+    "rank": 45,
+    "name": "S Rank Tilly",
+    "level": 91,
+    "xp": 5957907,
+    "dead": false
+   },
+   {
+    "rank": 46,
+    "name": "metal auger",
+    "level": 91,
+    "xp": 5948087,
+    "dead": false
+   },
+   {
+    "rank": 47,
+    "name": "Solace Emiru",
+    "level": 90,
+    "xp": 5810406,
+    "dead": false
+   },
+   {
+    "rank": 48,
+    "name": "boom knoeper",
+    "level": 90,
+    "xp": 5767226,
+    "dead": false
+   },
+   {
+    "rank": 49,
+    "name": "HCW Cash Cow",
+    "level": 90,
+    "xp": 5762781,
+    "dead": false
+   },
+   {
+    "rank": 50,
+    "name": "ddt oke car",
+    "level": 90,
+    "xp": 5670645,
+    "dead": false
+   }
+  ],
+  "Hunter": [
+   {
+    "rank": 1,
+    "name": "Gloryhound",
+    "level": 99,
+    "xp": 46783401,
+    "dead": false
+   },
+   {
+    "rank": 2,
+    "name": "Scorpiaboi22",
+    "level": 99,
+    "xp": 37594219,
+    "dead": false
+   },
+   {
+    "rank": 3,
+    "name": "WoofForMe",
+    "level": 99,
+    "xp": 34816766,
+    "dead": false
+   },
+   {
+    "rank": 4,
+    "name": "Xbow Tesla",
+    "level": 99,
+    "xp": 34485381,
+    "dead": false
+   },
+   {
+    "rank": 5,
+    "name": "Chinchomplie",
+    "level": 99,
+    "xp": 34340398,
+    "dead": false
+   },
+   {
+    "rank": 6,
+    "name": "Maniacalman2",
+    "level": 99,
+    "xp": 34242464,
+    "dead": false
+   },
+   {
+    "rank": 7,
+    "name": "CLAPSKY",
+    "level": 99,
+    "xp": 33042506,
+    "dead": false
+   },
+   {
+    "rank": 8,
+    "name": "Hunucked",
+    "level": 99,
+    "xp": 29527783,
+    "dead": false
+   },
+   {
+    "rank": 9,
+    "name": "Twin Chins",
+    "level": 99,
+    "xp": 23935907,
+    "dead": false
+   },
+   {
+    "rank": 10,
+    "name": "Chucky Chins",
+    "level": 99,
+    "xp": 23507654,
+    "dead": false
+   },
+   {
+    "rank": 11,
+    "name": "HCWiseLoner",
+    "level": 99,
+    "xp": 23363288,
+    "dead": false
+   },
+   {
+    "rank": 12,
+    "name": "Wrong HClol",
+    "level": 99,
+    "xp": 21236717,
+    "dead": false
+   },
+   {
+    "rank": 13,
+    "name": "HCW Lumb",
+    "level": 99,
+    "xp": 19001074,
+    "dead": false
+   },
+   {
+    "rank": 14,
+    "name": "CantTheKid26",
+    "level": 99,
+    "xp": 18910152,
+    "dead": false
+   },
+   {
+    "rank": 15,
+    "name": "HCWGeneralGP",
+    "level": 99,
+    "xp": 18615461,
+    "dead": false
+   },
+   {
+    "rank": 16,
+    "name": "HCW Tuh",
+    "level": 99,
+    "xp": 18332010,
+    "dead": false
+   },
+   {
+    "rank": 17,
+    "name": "HC Larry G",
+    "level": 99,
+    "xp": 18244391,
+    "dead": false
+   },
+   {
+    "rank": 18,
+    "name": "60 Worn 1507",
+    "level": 99,
+    "xp": 17738389,
+    "dead": false
+   },
+   {
+    "rank": 19,
+    "name": "Mageboy89",
+    "level": 99,
+    "xp": 17042389,
+    "dead": false
+   },
+   {
+    "rank": 20,
+    "name": "HCW Eshay",
+    "level": 99,
+    "xp": 16358847,
+    "dead": false
+   },
+   {
+    "rank": 21,
+    "name": "Always Reset",
+    "level": 99,
+    "xp": 16157464,
+    "dead": false
+   },
+   {
+    "rank": 22,
+    "name": "HCW Style",
+    "level": 99,
+    "xp": 15989046,
+    "dead": false
+   },
+   {
+    "rank": 23,
+    "name": "HC Karen72",
+    "level": 99,
+    "xp": 15823901,
+    "dead": false
+   },
+   {
+    "rank": 24,
+    "name": "Glorplet",
+    "level": 99,
+    "xp": 15660400,
+    "dead": false
+   },
+   {
+    "rank": 25,
+    "name": "HCW REXSCARY",
+    "level": 99,
+    "xp": 15649365,
+    "dead": false
+   },
+   {
+    "rank": 26,
+    "name": "HC ZEBAKSLAY",
+    "level": 99,
+    "xp": 15648188,
+    "dead": false
+   },
+   {
+    "rank": 27,
+    "name": "Pm 4 Imps",
+    "level": 99,
+    "xp": 15486375,
+    "dead": false
+   },
+   {
+    "rank": 28,
+    "name": "NoName HC",
+    "level": 99,
+    "xp": 14951593,
+    "dead": false
+   },
+   {
+    "rank": 29,
+    "name": "HCW PKERMAN",
+    "level": 99,
+    "xp": 14947858,
+    "dead": false
+   },
+   {
+    "rank": 30,
+    "name": "Primal Lus7",
+    "level": 99,
+    "xp": 14842926,
+    "dead": false
+   },
+   {
+    "rank": 31,
+    "name": "HC YaWhy",
+    "level": 99,
+    "xp": 14667022,
+    "dead": false
+   },
+   {
+    "rank": 32,
+    "name": "1rrefutable",
+    "level": 99,
+    "xp": 14487881,
+    "dead": false
+   },
+   {
+    "rank": 33,
+    "name": "Chompaplie",
+    "level": 99,
+    "xp": 14328443,
+    "dead": false
+   },
+   {
+    "rank": 34,
+    "name": "hcw crashhe",
+    "level": 99,
+    "xp": 14258302,
+    "dead": false
+   },
+   {
+    "rank": 35,
+    "name": "Beroler",
+    "level": 99,
+    "xp": 14174946,
+    "dead": false
+   },
+   {
+    "rank": 36,
+    "name": "Sugarcoated",
+    "level": 99,
+    "xp": 14160861,
+    "dead": false
+   },
+   {
+    "rank": 37,
+    "name": "Rei Barbos4",
+    "level": 99,
+    "xp": 13994348,
+    "dead": false
+   },
+   {
+    "rank": 38,
+    "name": "Go S4ve Cow",
+    "level": 99,
+    "xp": 13981716,
+    "dead": false
+   },
+   {
+    "rank": 39,
+    "name": "Life Timer",
+    "level": 99,
+    "xp": 13644233,
+    "dead": false
+   },
+   {
+    "rank": 40,
+    "name": "hcw 99wk",
+    "level": 99,
+    "xp": 13469904,
+    "dead": false
+   },
+   {
+    "rank": 41,
+    "name": "AtFullHP",
+    "level": 99,
+    "xp": 13378509,
+    "dead": false
+   },
+   {
+    "rank": 42,
+    "name": "GO13",
+    "level": 99,
+    "xp": 13352249,
+    "dead": false
+   },
+   {
+    "rank": 43,
+    "name": "hcw munkiee",
+    "level": 99,
+    "xp": 13260398,
+    "dead": false
+   },
+   {
+    "rank": 44,
+    "name": "V Pieterjan",
+    "level": 99,
+    "xp": 13199664,
+    "dead": false
+   },
+   {
+    "rank": 45,
+    "name": "hcw arena",
+    "level": 99,
+    "xp": 13198922,
+    "dead": false
+   },
+   {
+    "rank": 46,
+    "name": "ratitor",
+    "level": 99,
+    "xp": 13138647,
+    "dead": false
+   },
+   {
+    "rank": 47,
+    "name": "Lalrani",
+    "level": 99,
+    "xp": 13127474,
+    "dead": false
+   },
+   {
+    "rank": 48,
+    "name": "HCWorldMike",
+    "level": 99,
+    "xp": 13073902,
+    "dead": false
+   },
+   {
+    "rank": 49,
+    "name": "hc bc why",
+    "level": 99,
+    "xp": 13043745,
+    "dead": false
+   },
+   {
+    "rank": 50,
+    "name": "siera",
+    "level": 99,
+    "xp": 13042977,
+    "dead": false
+   }
+  ],
+  "Construction": [
+   {
+    "rank": 1,
+    "name": "Khiwo",
+    "level": 99,
+    "xp": 13726649,
+    "dead": false
+   },
+   {
+    "rank": 2,
+    "name": "BeautoTV",
+    "level": 99,
+    "xp": 13305377,
+    "dead": false
+   },
+   {
+    "rank": 3,
+    "name": "HC BEARD",
+    "level": 99,
+    "xp": 13255826,
+    "dead": false
+   },
+   {
+    "rank": 4,
+    "name": "Lanpa",
+    "level": 99,
+    "xp": 13080037,
+    "dead": false
+   },
+   {
+    "rank": 5,
+    "name": "AirHardcore",
+    "level": 93,
+    "xp": 7196064,
+    "dead": false
+   },
+   {
+    "rank": 6,
+    "name": "3a egirl",
+    "level": 87,
+    "xp": 4009161,
+    "dead": false
+   },
+   {
+    "rank": 7,
+    "name": "Durfing",
+    "level": 87,
+    "xp": 3988240,
+    "dead": false
+   },
+   {
+    "rank": 8,
+    "name": "bot ilabaca",
+    "level": 87,
+    "xp": 3981075,
+    "dead": false
+   },
+   {
+    "rank": 9,
+    "name": "HC DStat",
+    "level": 86,
+    "xp": 3625397,
+    "dead": false
+   },
+   {
+    "rank": 10,
+    "name": "HC Rune2h",
+    "level": 85,
+    "xp": 3275892,
+    "dead": false
+   },
+   {
+    "rank": 11,
+    "name": "HCW Senran",
+    "level": 85,
+    "xp": 3266157,
+    "dead": false
+   },
+   {
+    "rank": 12,
+    "name": "Snorey Jr",
+    "level": 84,
+    "xp": 3086438,
+    "dead": false
+   },
+   {
+    "rank": 13,
+    "name": "pixel sae",
+    "level": 84,
+    "xp": 3022454,
+    "dead": false
+   },
+   {
+    "rank": 14,
+    "name": "GhostsAhoy4",
+    "level": 84,
+    "xp": 3017448,
+    "dead": false
+   },
+   {
+    "rank": 15,
+    "name": "Frisky Toad",
+    "level": 84,
+    "xp": 3017125,
+    "dead": false
+   },
+   {
+    "rank": 16,
+    "name": "Laggade",
+    "level": 84,
+    "xp": 3001454,
+    "dead": false
+   },
+   {
+    "rank": 17,
+    "name": "Craft HCW",
+    "level": 84,
+    "xp": 3000453,
+    "dead": false
+   },
+   {
+    "rank": 18,
+    "name": "Zuzie",
+    "level": 84,
+    "xp": 2998109,
+    "dead": false
+   },
+   {
+    "rank": 19,
+    "name": "Rooki",
+    "level": 84,
+    "xp": 2991669,
+    "dead": false
+   },
+   {
+    "rank": 20,
+    "name": "Creamy Zussy",
+    "level": 84,
+    "xp": 2991511,
+    "dead": false
+   },
+   {
+    "rank": 21,
+    "name": "pnv",
+    "level": 84,
+    "xp": 2986883,
+    "dead": false
+   },
+   {
+    "rank": 22,
+    "name": "Faux Reborn",
+    "level": 84,
+    "xp": 2986107,
+    "dead": false
+   },
+   {
+    "rank": 23,
+    "name": "GimmeDaMonie",
+    "level": 84,
+    "xp": 2984105,
+    "dead": false
+   },
+   {
+    "rank": 24,
+    "name": "UNICEF HC",
+    "level": 84,
+    "xp": 2982882,
+    "dead": false
+   },
+   {
+    "rank": 25,
+    "name": "Meow meow HC",
+    "level": 84,
+    "xp": 2982490,
+    "dead": false
+   },
+   {
+    "rank": 26,
+    "name": "Phil not die",
+    "level": 84,
+    "xp": 2974098,
+    "dead": false
+   },
+   {
+    "rank": 27,
+    "name": "Fart Pear 7",
+    "level": 84,
+    "xp": 2957703,
+    "dead": false
+   },
+   {
+    "rank": 28,
+    "name": "Hc Shibby",
+    "level": 84,
+    "xp": 2951399,
+    "dead": false
+   },
+   {
+    "rank": 29,
+    "name": "Oispa Hp",
+    "level": 83,
+    "xp": 2807410,
+    "dead": false
+   },
+   {
+    "rank": 30,
+    "name": "MySlottyLife",
+    "level": 83,
+    "xp": 2757586,
+    "dead": false
+   },
+   {
+    "rank": 31,
+    "name": "1 False Fart",
+    "level": 83,
+    "xp": 2747222,
+    "dead": false
+   },
+   {
+    "rank": 32,
+    "name": "Dan tini",
+    "level": 83,
+    "xp": 2712569,
+    "dead": false
+   },
+   {
+    "rank": 33,
+    "name": "Wahkka",
+    "level": 83,
+    "xp": 2707315,
+    "dead": false
+   },
+   {
+    "rank": 34,
+    "name": "RespawnPrick",
+    "level": 83,
+    "xp": 2694198,
+    "dead": false
+   },
+   {
+    "rank": 35,
+    "name": "HC Wopsey",
+    "level": 83,
+    "xp": 2691226,
+    "dead": false
+   },
+   {
+    "rank": 36,
+    "name": "HC Vanc",
+    "level": 83,
+    "xp": 2690728,
+    "dead": false
+   },
+   {
+    "rank": 37,
+    "name": "Life Timer",
+    "level": 83,
+    "xp": 2690716,
+    "dead": false
+   },
+   {
+    "rank": 38,
+    "name": "hard jni",
+    "level": 82,
+    "xp": 2615756,
+    "dead": false
+   },
+   {
+    "rank": 39,
+    "name": "HCW Ronius",
+    "level": 82,
+    "xp": 2568423,
+    "dead": false
+   },
+   {
+    "rank": 40,
+    "name": "DontDieDom",
+    "level": 82,
+    "xp": 2466779,
+    "dead": false
+   },
+   {
+    "rank": 41,
+    "name": "lego yoda",
+    "level": 82,
+    "xp": 2457773,
+    "dead": false
+   },
+   {
+    "rank": 42,
+    "name": "Mr TYC00N",
+    "level": 82,
+    "xp": 2445111,
+    "dead": false
+   },
+   {
+    "rank": 43,
+    "name": "Shalomer",
+    "level": 82,
+    "xp": 2437202,
+    "dead": false
+   },
+   {
+    "rank": 44,
+    "name": "Capital Mur",
+    "level": 82,
+    "xp": 2422327,
+    "dead": false
+   },
+   {
+    "rank": 45,
+    "name": "Mushoku-kun",
+    "level": 81,
+    "xp": 2314379,
+    "dead": false
+   },
+   {
+    "rank": 46,
+    "name": "Trader Dilly",
+    "level": 81,
+    "xp": 2256616,
+    "dead": false
+   },
+   {
+    "rank": 47,
+    "name": "HCW Erica",
+    "level": 81,
+    "xp": 2248682,
+    "dead": false
+   },
+   {
+    "rank": 48,
+    "name": "HCW Alfie",
+    "level": 80,
+    "xp": 2002491,
+    "dead": false
+   },
+   {
+    "rank": 49,
+    "name": "im meltii",
+    "level": 80,
+    "xp": 1996638,
+    "dead": false
+   },
+   {
+    "rank": 50,
+    "name": "Boat Rental",
+    "level": 79,
+    "xp": 1884285,
+    "dead": false
+   }
+  ],
+  "Sailing": [
+   {
+    "rank": 1,
+    "name": "Avril Marine",
+    "level": 99,
+    "xp": 19422501,
+    "dead": false
+   },
+   {
+    "rank": 2,
+    "name": "Dryad",
+    "level": 99,
+    "xp": 18687552,
+    "dead": false
+   },
+   {
+    "rank": 3,
+    "name": "drainbtw",
+    "level": 99,
+    "xp": 18638102,
+    "dead": false
+   },
+   {
+    "rank": 4,
+    "name": "CROWNQUER",
+    "level": 99,
+    "xp": 17566748,
+    "dead": false
+   },
+   {
+    "rank": 5,
+    "name": "l8ll",
+    "level": 99,
+    "xp": 16088070,
+    "dead": false
+   },
+   {
+    "rank": 6,
+    "name": "ItchyMuntjac",
+    "level": 99,
+    "xp": 15441123,
+    "dead": false
+   },
+   {
+    "rank": 7,
+    "name": "I Sailing",
+    "level": 99,
+    "xp": 15306726,
+    "dead": false
+   },
+   {
+    "rank": 8,
+    "name": "hard jni",
+    "level": 99,
+    "xp": 14971930,
+    "dead": false
+   },
+   {
+    "rank": 9,
+    "name": "HCW Ron",
+    "level": 99,
+    "xp": 14471203,
+    "dead": false
+   },
+   {
+    "rank": 10,
+    "name": "Dead Man 67",
+    "level": 99,
+    "xp": 14385064,
+    "dead": false
+   },
+   {
+    "rank": 11,
+    "name": "H4RHARH4RHAR",
+    "level": 99,
+    "xp": 14188970,
+    "dead": false
+   },
+   {
+    "rank": 12,
+    "name": "Snorey Jr",
+    "level": 99,
+    "xp": 13892477,
+    "dead": false
+   },
+   {
+    "rank": 13,
+    "name": "Michael Hage",
+    "level": 99,
+    "xp": 13069558,
+    "dead": false
+   },
+   {
+    "rank": 14,
+    "name": "Mushoku-kun",
+    "level": 99,
+    "xp": 13035248,
+    "dead": false
+   },
+   {
+    "rank": 15,
+    "name": "bot ilabaca",
+    "level": 98,
+    "xp": 11875881,
+    "dead": false
+   },
+   {
+    "rank": 16,
+    "name": "Starlightn",
+    "level": 97,
+    "xp": 11789625,
+    "dead": false
+   },
+   {
+    "rank": 17,
+    "name": "fk orcas",
+    "level": 96,
+    "xp": 10352736,
+    "dead": false
+   },
+   {
+    "rank": 18,
+    "name": "i kill orcas",
+    "level": 96,
+    "xp": 10067733,
+    "dead": false
+   },
+   {
+    "rank": 19,
+    "name": "HcGoldfarmer",
+    "level": 96,
+    "xp": 9796525,
+    "dead": false
+   },
+   {
+    "rank": 20,
+    "name": "Smork Squad",
+    "level": 95,
+    "xp": 9611389,
+    "dead": false
+   },
+   {
+    "rank": 21,
+    "name": "m8r",
+    "level": 95,
+    "xp": 9505932,
+    "dead": false
+   },
+   {
+    "rank": 22,
+    "name": "Bad Boobs",
+    "level": 95,
+    "xp": 9383139,
+    "dead": false
+   },
+   {
+    "rank": 23,
+    "name": "PawnSailor",
+    "level": 95,
+    "xp": 9206241,
+    "dead": false
+   },
+   {
+    "rank": 24,
+    "name": "Nov 4 2026",
+    "level": 95,
+    "xp": 8862534,
+    "dead": false
+   },
+   {
+    "rank": 25,
+    "name": "Sterkewesa",
+    "level": 94,
+    "xp": 8729150,
+    "dead": false
+   },
+   {
+    "rank": 26,
+    "name": "Scarpa Jr",
+    "level": 94,
+    "xp": 8636628,
+    "dead": false
+   },
+   {
+    "rank": 27,
+    "name": "HC Wheathn",
+    "level": 94,
+    "xp": 8434825,
+    "dead": false
+   },
+   {
+    "rank": 28,
+    "name": "HC Mouho",
+    "level": 93,
+    "xp": 7841449,
+    "dead": false
+   },
+   {
+    "rank": 29,
+    "name": "HCW Nomad",
+    "level": 93,
+    "xp": 7685404,
+    "dead": false
+   },
+   {
+    "rank": 30,
+    "name": "Trader Dilly",
+    "level": 93,
+    "xp": 7355455,
+    "dead": false
+   },
+   {
+    "rank": 31,
+    "name": "Unifrown",
+    "level": 92,
+    "xp": 7027927,
+    "dead": false
+   },
+   {
+    "rank": 32,
+    "name": "Overcooking",
+    "level": 92,
+    "xp": 6526652,
+    "dead": false
+   },
+   {
+    "rank": 33,
+    "name": "HC Fat Dock",
+    "level": 91,
+    "xp": 6272396,
+    "dead": false
+   },
+   {
+    "rank": 34,
+    "name": "krabiss007",
+    "level": 91,
+    "xp": 6215115,
+    "dead": false
+   },
+   {
+    "rank": 35,
+    "name": "minuterman",
+    "level": 91,
+    "xp": 6173237,
+    "dead": false
+   },
+   {
+    "rank": 36,
+    "name": "i is alive",
+    "level": 91,
+    "xp": 6082168,
+    "dead": false
+   },
+   {
+    "rank": 37,
+    "name": "Boat Rental",
+    "level": 91,
+    "xp": 6073736,
+    "dead": false
+   },
+   {
+    "rank": 38,
+    "name": "Exiled58",
+    "level": 91,
+    "xp": 5985004,
+    "dead": false
+   },
+   {
+    "rank": 39,
+    "name": "Exiled57",
+    "level": 91,
+    "xp": 5916136,
+    "dead": false
+   },
+   {
+    "rank": 40,
+    "name": "Jagerblue",
+    "level": 91,
+    "xp": 5912066,
+    "dead": false
+   },
+   {
+    "rank": 41,
+    "name": "kickJ6NI",
+    "level": 90,
+    "xp": 5892159,
+    "dead": false
+   },
+   {
+    "rank": 42,
+    "name": "Foot Pursuit",
+    "level": 90,
+    "xp": 5750243,
+    "dead": false
+   },
+   {
+    "rank": 43,
+    "name": "Hc Shibby",
+    "level": 90,
+    "xp": 5678161,
+    "dead": false
+   },
+   {
+    "rank": 44,
+    "name": "qSoron",
+    "level": 90,
+    "xp": 5677634,
+    "dead": false
+   },
+   {
+    "rank": 45,
+    "name": "HCW Erica",
+    "level": 90,
+    "xp": 5672836,
+    "dead": false
+   },
+   {
+    "rank": 46,
+    "name": "WheathnHC",
+    "level": 90,
+    "xp": 5645043,
+    "dead": false
+   },
+   {
+    "rank": 47,
+    "name": "JohnHinckley",
+    "level": 90,
+    "xp": 5614177,
+    "dead": false
+   },
+   {
+    "rank": 48,
+    "name": "HCW SEEGS",
+    "level": 90,
+    "xp": 5545583,
+    "dead": false
+   },
+   {
+    "rank": 49,
+    "name": "HC Zhaosheng",
+    "level": 90,
+    "xp": 5366000,
+    "dead": false
+   },
+   {
+    "rank": 50,
+    "name": "Vaiyl-HC",
+    "level": 89,
+    "xp": 5333542,
+    "dead": false
+   }
+  ]
+ },
+ "notes": "Top 50 per table. In skill tables, 'dead' is only known for players also in the overall top 50."
+}
