@@ -1,0 +1,1488 @@
+{
+ "status": "live",
+ "updated": "2026-12-19T12:55:34Z",
+ "mode": "hiscore_oldschool_hardcore_mains",
+ "firsts": {
+  "total-1000": {
+   "id": "total-1000",
+   "cat": "total",
+   "label": "1,000 total level",
+   "names": [
+    "HCW Alfie",
+    "HC BEARD",
+    "50ca",
+    "HC BeeRye",
+    "Overcooking"
+   ],
+   "value": 2218,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "total-1500": {
+   "id": "total-1500",
+   "cat": "total",
+   "label": "1,500 total level",
+   "names": [
+    "HCW Alfie",
+    "HC BEARD",
+    "50ca",
+    "HC BeeRye",
+    "Overcooking"
+   ],
+   "value": 2218,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "total-2000": {
+   "id": "total-2000",
+   "cat": "total",
+   "label": "2,000 total level",
+   "names": [
+    "HCW Alfie",
+    "HC BEARD",
+    "50ca",
+    "HC BeeRye",
+    "Overcooking"
+   ],
+   "value": 2218,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "99-attack": {
+   "id": "99-attack",
+   "cat": "99",
+   "label": "99 Attack",
+   "names": [
+    "Pixeliest",
+    "HCW Devanir",
+    "Deathbysnoo",
+    "DogDaFrog",
+    "Maztism"
+   ],
+   "value": 20411491,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "99-defence": {
+   "id": "99-defence",
+   "cat": "99",
+   "label": "99 Defence",
+   "names": [
+    "Pooping Days",
+    "10v10v10v10",
+    "Dry Corpse",
+    "baoxing",
+    "mattdafuuuuh"
+   ],
+   "value": 20024386,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "99-strength": {
+   "id": "99-strength",
+   "cat": "99",
+   "label": "99 Strength",
+   "names": [
+    "TheFlexMan",
+    "GET IT HARD",
+    "lea1959",
+    "Big Netyhu",
+    "Beem rules"
+   ],
+   "value": 35525332,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "99-hitpoints": {
+   "id": "99-hitpoints",
+   "cat": "99",
+   "label": "99 Hitpoints",
+   "names": [
+    "10v10v10v10",
+    "Pooping Days",
+    "1t calls",
+    "Maztism",
+    "fat rat rick"
+   ],
+   "value": 36576901,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "99-ranged": {
+   "id": "99-ranged",
+   "cat": "99",
+   "label": "99 Ranged",
+   "names": [
+    "Shivambhu",
+    "8each",
+    "Pooping Days",
+    "Taffes",
+    "lCannotdie"
+   ],
+   "value": 42663416,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "99-prayer": {
+   "id": "99-prayer",
+   "cat": "99",
+   "label": "99 Prayer",
+   "names": [
+    "HCW C8"
+   ],
+   "value": 13034492,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "99-magic": {
+   "id": "99-magic",
+   "cat": "99",
+   "label": "99 Magic",
+   "names": [
+    "Hashtag67",
+    "10v10v10v10",
+    "Pooping Days",
+    "HC Snoo",
+    "boo ya"
+   ],
+   "value": 60792715,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "99-cooking": {
+   "id": "99-cooking",
+   "cat": "99",
+   "label": "99 Cooking",
+   "names": [
+    "Herbinox",
+    "Eluvian",
+    "Corolla Gang",
+    "HCW KASSUU",
+    "ChefMasterfe"
+   ],
+   "value": 90363197,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "99-woodcutting": {
+   "id": "99-woodcutting",
+   "cat": "99",
+   "label": "99 Woodcutting",
+   "names": [
+    "Rougewood",
+    "HC OneWish",
+    "Arsenal F C",
+    "Sarapai",
+    "Wood Choppah"
+   ],
+   "value": 35795071,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "99-fletching": {
+   "id": "99-fletching",
+   "cat": "99",
+   "label": "99 Fletching",
+   "names": [
+    "OtherNumbers",
+    "HCW Skiller",
+    "WanaGoCDeath",
+    "Azza 76",
+    "Broken Fey"
+   ],
+   "value": 64696443,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "99-fishing": {
+   "id": "99-fishing",
+   "cat": "99",
+   "label": "99 Fishing",
+   "names": [
+    "HC Ho Li Puk",
+    "HC Liu Wang",
+    "HC Li HighT",
+    "HC God OB",
+    "rnoo"
+   ],
+   "value": 35926393,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "99-firemaking": {
+   "id": "99-firemaking",
+   "cat": "99",
+   "label": "99 Firemaking",
+   "names": [
+    "Shawn Bay",
+    "softerichard",
+    "Mini Nav",
+    "0nlySki11z",
+    "HCW 33"
+   ],
+   "value": 200000000,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "99-crafting": {
+   "id": "99-crafting",
+   "cat": "99",
+   "label": "99 Crafting",
+   "names": [
+    "gpShuyi",
+    "Whisky Craft",
+    "sahara camel",
+    "TN1K CRAFT",
+    "HCWSeven"
+   ],
+   "value": 18634003,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "99-smithing": {
+   "id": "99-smithing",
+   "cat": "99",
+   "label": "99 Smithing",
+   "names": [
+    "6 nines",
+    "ukko67",
+    "HCWSeven",
+    "HCworld01",
+    "SoulfulSam"
+   ],
+   "value": 68782749,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "99-mining": {
+   "id": "99-mining",
+   "cat": "99",
+   "label": "99 Mining",
+   "names": [
+    "beervarkens",
+    "Raknore",
+    "Krypto Grief",
+    "NorthOfSeven",
+    "HCM Harty"
+   ],
+   "value": 23969215,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "99-herblore": {
+   "id": "99-herblore",
+   "cat": "99",
+   "label": "99 Herblore",
+   "names": [
+    "LionSwagMan",
+    "HCW Herblore",
+    "Hard 7G",
+    "Burting",
+    "pixel sae"
+   ],
+   "value": 33709916,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "99-agility": {
+   "id": "99-agility",
+   "cat": "99",
+   "label": "99 Agility",
+   "names": [
+    "eXampL",
+    "Watch me Di",
+    "Tuned Inside",
+    "TasteOfTism",
+    "oshee_20"
+   ],
+   "value": 27414913,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "99-thieving": {
+   "id": "99-thieving",
+   "cat": "99",
+   "label": "99 Thieving",
+   "names": [
+    "Thiev rank",
+    "HCWiener",
+    "1cowboywoody",
+    "Magenta Door",
+    "goyalty"
+   ],
+   "value": 61804053,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "99-slayer": {
+   "id": "99-slayer",
+   "cat": "99",
+   "label": "99 Slayer",
+   "names": [
+    "10v10v10v10",
+    "Pooping Days",
+    "IceHCW",
+    "HC Snoo",
+    "Conecrusher9"
+   ],
+   "value": 32306471,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "99-farming": {
+   "id": "99-farming",
+   "cat": "99",
+   "label": "99 Farming",
+   "names": [
+    "HC Weeds",
+    "HCW Boudica",
+    "NaknikSalami",
+    "Ubermensch F",
+    "UNICEF HC"
+   ],
+   "value": 21893448,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "99-runecraft": {
+   "id": "99-runecraft",
+   "cat": "99",
+   "label": "99 Runecraft",
+   "names": [
+    "violet house",
+    "ethic surfer",
+    "eldic rune",
+    "parsnip443",
+    "coalfie"
+   ],
+   "value": 23451944,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "99-hunter": {
+   "id": "99-hunter",
+   "cat": "99",
+   "label": "99 Hunter",
+   "names": [
+    "Wrong HClol",
+    "Hunucked",
+    "Twin Chins",
+    "HC Larry G",
+    "HCWiseLoner"
+   ],
+   "value": 36078042,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "99-construction": {
+   "id": "99-construction",
+   "cat": "99",
+   "label": "99 Construction",
+   "names": [
+    "BeautoTV",
+    "Khiwo",
+    "HC BEARD",
+    "Lanpa",
+    "AirHardcore"
+   ],
+   "value": 13797711,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "99-sailing": {
+   "id": "99-sailing",
+   "cat": "99",
+   "label": "99 Sailing",
+   "names": [
+    "HC Haloboy",
+    "drainbtw",
+    "CROWNQUER",
+    "Avril Marine",
+    "H4RHARH4RHAR"
+   ],
+   "value": 37275571,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "kc-13": {
+   "id": "kc-13",
+   "cat": "clue",
+   "label": "Master clue scroll",
+   "names": [
+    "Meow meow HC",
+    "NOSWAPNOALTS",
+    "hc mixiy",
+    "HCWORLDBEIN",
+    "99Hairlosing"
+   ],
+   "value": 9,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "kc-20": {
+   "id": "kc-20",
+   "cat": "boss",
+   "label": "Abyssal Sire",
+   "names": [
+    "Pesky Toads",
+    "pixel sae",
+    "JoeRoonScape",
+    "TN1K CRAFT",
+    "Death Mog"
+   ],
+   "value": 686,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": false
+  },
+  "kc-21": {
+   "id": "kc-21",
+   "cat": "boss",
+   "label": "Alchemical Hydra",
+   "names": [
+    "IceHCW",
+    "mr worldride",
+    "COXSKIP",
+    "boo ya",
+    "Sewers"
+   ],
+   "value": 1668,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "kc-22": {
+   "id": "kc-22",
+   "cat": "boss",
+   "label": "Amoxliatl",
+   "names": [
+    "Reggies Side",
+    "ABCDEFGHlJKL",
+    "masked-river",
+    "weeb triesHC",
+    "DeadDirtyDan"
+   ],
+   "value": 207,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": false
+  },
+  "kc-23": {
+   "id": "kc-23",
+   "cat": "boss",
+   "label": "Araxxor",
+   "names": [
+    "Beem rules",
+    "DR HYPEEE",
+    "ultima nihil",
+    "Duncann",
+    "HCW Alfie"
+   ],
+   "value": 1928,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "kc-24": {
+   "id": "kc-24",
+   "cat": "boss",
+   "label": "Artio",
+   "names": [
+    "72 Odin 2655",
+    "hugeandhardp",
+    "donut crying",
+    "9Oth",
+    "HC Cutler"
+   ],
+   "value": 1640,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": false
+  },
+  "kc-25": {
+   "id": "kc-25",
+   "cat": "boss",
+   "label": "Barrows Chests",
+   "names": [
+    "HCM Jacob",
+    "BobZily",
+    "w14",
+    "BucmowBamf",
+    "Hard Chama"
+   ],
+   "value": 1460,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": false
+  },
+  "kc-26": {
+   "id": "kc-26",
+   "cat": "boss",
+   "label": "Brutus",
+   "names": [
+    "HC Oral",
+    "KissByCupid",
+    "WarmTeaBag",
+    "Hard Chat",
+    "Zaxynn HCW"
+   ],
+   "value": 5005,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": false
+  },
+  "kc-27": {
+   "id": "kc-27",
+   "cat": "boss",
+   "label": "Bryophyta",
+   "names": [
+    "M0rnlngwood",
+    "Devidedby420",
+    "iamKiaSi",
+    "dudbub",
+    "dktito1"
+   ],
+   "value": 39,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": false
+  },
+  "kc-28": {
+   "id": "kc-28",
+   "cat": "boss",
+   "label": "Callisto",
+   "names": [
+    "CFC T0BY",
+    "HC Nisha",
+    "MULTI NFS",
+    "HC MAI LING",
+    "Newuay"
+   ],
+   "value": 2601,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": false
+  },
+  "kc-29": {
+   "id": "kc-29",
+   "cat": "boss",
+   "label": "Calvar'ion",
+   "names": [
+    "Wobert Chase",
+    "0100",
+    "rqwwqrqrqw",
+    "Pesky Toads",
+    "super coin F"
+   ],
+   "value": 2507,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": false
+  },
+  "kc-30": {
+   "id": "kc-30",
+   "cat": "boss",
+   "label": "Cerberus",
+   "names": [
+    "Bailllie",
+    "mooky wooky1",
+    "Hi Im Dough",
+    "Lordran",
+    "TarToush"
+   ],
+   "value": 1473,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": false
+  },
+  "kc-31": {
+   "id": "kc-31",
+   "cat": "raid",
+   "label": "Chambers of Xeric",
+   "names": [
+    "lol player73",
+    "hcw prada",
+    "FredaWillDie",
+    "COXSKIP",
+    "omw atm"
+   ],
+   "value": 255,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": true
+  },
+  "kc-33": {
+   "id": "kc-33",
+   "cat": "boss",
+   "label": "Chaos Elemental",
+   "names": [
+    "Rarghie",
+    "paulopogba",
+    "HCW CEO",
+    "nezadu mirt",
+    "BIGSTAXX HCW"
+   ],
+   "value": 448,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": false
+  },
+  "kc-34": {
+   "id": "kc-34",
+   "cat": "boss",
+   "label": "Chaos Fanatic",
+   "names": [
+    "guevoderro",
+    "HCWsuffrcate",
+    "Scorpiafan96",
+    "BIG DAAAAWG",
+    "400LB CHAIR"
+   ],
+   "value": 414,
+   "seen": "2026-12-18T23:35:26Z",
+   "headline": false
+  },
+  "death-1000": {
+   "id": "death-1000",
+   "cat": "death",
+   "label": "First 1,000+ total to fall",
+   "names": [
+    "damon hcw"
+   ],
+   "value": 1423,
+   "seen": "2026-11-29T19:25:37Z",
+   "headline": true
+  },
+  "death-1500": {
+   "id": "death-1500",
+   "cat": "death",
+   "label": "First 1,500+ total to fall",
+   "names": [
+    "Corun HCW"
+   ],
+   "value": 1841,
+   "seen": "2026-12-03T16:55:09Z",
+   "headline": true
+  },
+  "death-2000": {
+   "id": "death-2000",
+   "cat": "death",
+   "label": "First 2,000+ total to fall",
+   "names": [
+    "TN1K CRAFT"
+   ],
+   "value": 2000,
+   "seen": "2026-12-15T22:59:54Z",
+   "headline": true
+  },
+  "kc-50": {
+   "id": "kc-50",
+   "cat": "boss",
+   "label": "Kraken",
+   "names": [
+    "Wizzle I",
+    "HC Komex",
+    "4shizzle",
+    "NakkiJani",
+    "HCW Prefire"
+   ],
+   "value": 1772,
+   "seen": "2026-12-18T23:41:19Z",
+   "headline": false
+  },
+  "kc-51": {
+   "id": "kc-51",
+   "cat": "boss",
+   "label": "Kree'Arra",
+   "names": [
+    "RELAYERS",
+    "Tiny lron v2",
+    "harrd pirate",
+    "Rata is Hard",
+    "Yung Monica"
+   ],
+   "value": 1074,
+   "seen": "2026-12-18T23:41:19Z",
+   "headline": false
+  },
+  "kc-52": {
+   "id": "kc-52",
+   "cat": "boss",
+   "label": "K'ril Tsutsaroth",
+   "names": [
+    "HC Peepshow",
+    "JoeRoonScape",
+    "AC Mike",
+    "Hard for 73s",
+    "Bwanatistic"
+   ],
+   "value": 673,
+   "seen": "2026-12-18T23:41:19Z",
+   "headline": false
+  },
+  "kc-53": {
+   "id": "kc-53",
+   "cat": "boss",
+   "label": "Lunar Chests",
+   "names": [
+    "HC Bltdfrnt",
+    "Kyz rr",
+    "PotatoServer",
+    "HardMagician",
+    "haircored"
+   ],
+   "value": 795,
+   "seen": "2026-12-18T23:41:19Z",
+   "headline": false
+  },
+  "kc-54": {
+   "id": "kc-54",
+   "cat": "boss",
+   "label": "Mad Angel",
+   "names": [
+    "DEATHN0LYZE",
+    "ButahScach",
+    "Jubligator",
+    "73 67",
+    "Maztism"
+   ],
+   "value": 1697,
+   "seen": "2026-12-18T23:41:19Z",
+   "headline": false
+  },
+  "kc-55": {
+   "id": "kc-55",
+   "cat": "boss",
+   "label": "Maggot King",
+   "names": [
+    "yes honey",
+    "Soup Spooned",
+    "Creamy Zussy",
+    "bnuuy",
+    "Gilly Goated"
+   ],
+   "value": 1000,
+   "seen": "2026-12-18T23:41:19Z",
+   "headline": false
+  },
+  "kc-56": {
+   "id": "kc-56",
+   "cat": "boss",
+   "label": "Mimic",
+   "names": [
+    "mooky wooky1",
+    "JAPUSSY",
+    "BobHobgoblin",
+    "Capt Sloffy"
+   ],
+   "value": 1,
+   "seen": "2026-12-18T23:41:19Z",
+   "headline": false
+  },
+  "kc-57": {
+   "id": "kc-57",
+   "cat": "boss",
+   "label": "Nex",
+   "names": [
+    "HC Nexpert",
+    "ultima nihil",
+    "Content zayz",
+    "Dinostwong"
+   ],
+   "value": 16,
+   "seen": "2026-12-18T23:41:19Z",
+   "headline": true
+  },
+  "kc-59": {
+   "id": "kc-59",
+   "cat": "boss",
+   "label": "Phosani's Nightmare",
+   "names": [
+    "711Sushi",
+    "BKcrown alt",
+    "cdurpy",
+    "hard limez 1",
+    "basics hc"
+   ],
+   "value": 211,
+   "seen": "2026-12-18T23:41:19Z",
+   "headline": true
+  },
+  "kc-60": {
+   "id": "kc-60",
+   "cat": "boss",
+   "label": "Obor",
+   "names": [
+    "OborHurtMe",
+    "NunoOnReset",
+    "Badinternet2",
+    "hard rstley1",
+    "HC Razza"
+   ],
+   "value": 206,
+   "seen": "2026-12-18T23:41:19Z",
+   "headline": false
+  },
+  "kc-61": {
+   "id": "kc-61",
+   "cat": "boss",
+   "label": "Phantom Muspah",
+   "names": [
+    "Dinostwong",
+    "Endanger Rod",
+    "Fruzzo",
+    "Helt Cp",
+    "mooky wooky1"
+   ],
+   "value": 214,
+   "seen": "2026-12-18T23:41:19Z",
+   "headline": false
+  },
+  "kc-62": {
+   "id": "kc-62",
+   "cat": "boss",
+   "label": "Sarachnis",
+   "names": [
+    "READING B00K",
+    "SireCheese",
+    "HC Bltdfrnt",
+    "baoxing",
+    "HCW Arcane"
+   ],
+   "value": 1078,
+   "seen": "2026-12-18T23:41:19Z",
+   "headline": false
+  },
+  "kc-63": {
+   "id": "kc-63",
+   "cat": "boss",
+   "label": "Scorpia",
+   "names": [
+    "NINJ4 1VB",
+    "DADOS RGB",
+    "Bluehits888",
+    "Grandy Hefe",
+    "xenoph4t1"
+   ],
+   "value": 499,
+   "seen": "2026-12-18T23:41:19Z",
+   "headline": false
+  },
+  "kc-64": {
+   "id": "kc-64",
+   "cat": "boss",
+   "label": "Scurrius",
+   "names": [
+    "UonlyHave1Lf",
+    "bubablue4",
+    "dead meat1",
+    "FredaWillDie",
+    "g unit HC"
+   ],
+   "value": 800,
+   "seen": "2026-12-18T23:41:19Z",
+   "headline": false
+  },
+  "kc-65": {
+   "id": "kc-65",
+   "cat": "boss",
+   "label": "Shellbane Gryphon",
+   "names": [
+    "Sugarcoated",
+    "HCW Avac",
+    "fuhtooba",
+    "HC Duckass",
+    "Hugh Ganuss"
+   ],
+   "value": 1481,
+   "seen": "2026-12-18T23:41:19Z",
+   "headline": false
+  },
+  "kc-81": {
+   "id": "kc-81",
+   "cat": "raid",
+   "label": "Tombs of Amascut: Expert Mode",
+   "names": [
+    "soy ed",
+    "YT Sizzled",
+    "Oblv Gape",
+    "Dinobear6000",
+    "HCW Trix"
+   ],
+   "value": 90,
+   "seen": "2026-12-18T23:51:08Z",
+   "headline": true
+  },
+  "kc-82": {
+   "id": "kc-82",
+   "cat": "boss",
+   "label": "TzKal-Zuk",
+   "names": [
+    "Ilovefrogs7",
+    "Hcw Deviate",
+    "duh73",
+    "Hard R0CKET",
+    "P ofthe C"
+   ],
+   "value": 8,
+   "seen": "2026-12-18T23:51:08Z",
+   "headline": true
+  },
+  "kc-83": {
+   "id": "kc-83",
+   "cat": "boss",
+   "label": "TzTok-Jad",
+   "names": [
+    "blippybop",
+    "jillyish",
+    "Oispa Hp",
+    "slay go brr",
+    "chickenhard"
+   ],
+   "value": 7,
+   "seen": "2026-12-18T23:51:08Z",
+   "headline": true
+  },
+  "kc-84": {
+   "id": "kc-84",
+   "cat": "boss",
+   "label": "Vardorvis",
+   "names": [
+    "Absofruitly",
+    "Fatguard sdf",
+    "mooky wooky1",
+    "MainButHC",
+    "Mobile Suit"
+   ],
+   "value": 294,
+   "seen": "2026-12-18T23:51:08Z",
+   "headline": true
+  },
+  "kc-85": {
+   "id": "kc-85",
+   "cat": "boss",
+   "label": "Venenatis",
+   "names": [
+    "Lond",
+    "mn9",
+    "WN9",
+    "HC Hei Gui",
+    "Tiki Tokker"
+   ],
+   "value": 736,
+   "seen": "2026-12-18T23:51:08Z",
+   "headline": false
+  },
+  "kc-86": {
+   "id": "kc-86",
+   "cat": "boss",
+   "label": "Vet'ion",
+   "names": [
+    "Tiki Tokker",
+    "Slurpy HC",
+    "Bald Tiki",
+    "bro its safe",
+    "HCW Ambi"
+   ],
+   "value": 1241,
+   "seen": "2026-12-18T23:51:08Z",
+   "headline": false
+  },
+  "kc-87": {
+   "id": "kc-87",
+   "cat": "boss",
+   "label": "Vorkath",
+   "names": [
+    "Absofruitly",
+    "attempt 1 HC",
+    "Jubligator",
+    "Hard Af Ross",
+    "meplusdie"
+   ],
+   "value": 57,
+   "seen": "2026-12-18T23:51:08Z",
+   "headline": true
+  },
+  "kc-88": {
+   "id": "kc-88",
+   "cat": "boss",
+   "label": "Wintertodt",
+   "names": [
+    "Shawn Bay",
+    "softerichard",
+    "Mini Nav",
+    "0nlySki11z",
+    "Pyrimancer"
+   ],
+   "value": 6860,
+   "seen": "2026-12-18T23:51:08Z",
+   "headline": false
+  },
+  "kc-89": {
+   "id": "kc-89",
+   "cat": "boss",
+   "label": "Yama",
+   "names": [
+    "Glub Grub",
+    "MuspahManiac",
+    "Stiff Raikes",
+    "Yamaless",
+    "JoeRoonScape"
+   ],
+   "value": 200,
+   "seen": "2026-12-18T23:51:08Z",
+   "headline": true
+  },
+  "kc-90": {
+   "id": "kc-90",
+   "cat": "boss",
+   "label": "Zalcano",
+   "names": [
+    "Life Timer",
+    "RoryKnight",
+    "A Hard Crab",
+    "Lever LaPooh",
+    "MlawOnOsu"
+   ],
+   "value": 34,
+   "seen": "2026-12-18T23:51:08Z",
+   "headline": false
+  },
+  "kc-91": {
+   "id": "kc-91",
+   "cat": "boss",
+   "label": "Zulrah",
+   "names": [
+    "HCM Vis",
+    "Yama nfs HC",
+    "dhca",
+    "Sofuhh",
+    "HCW Manc"
+   ],
+   "value": 3488,
+   "seen": "2026-12-18T23:51:08Z",
+   "headline": true
+  },
+  "kc-35": {
+   "id": "kc-35",
+   "cat": "boss",
+   "label": "Commander Zilyana",
+   "names": [
+    "HCW Arima",
+    "Tiny lron v2",
+    "Yung Monica",
+    "Got Lows",
+    "short zuk"
+   ],
+   "value": 600,
+   "seen": "2026-12-18T23:51:08Z",
+   "headline": false
+  },
+  "kc-36": {
+   "id": "kc-36",
+   "cat": "boss",
+   "label": "Corporeal Beast",
+   "names": [
+    "HCW Arcane",
+    "HCW Elysian",
+    "Content zayz",
+    "Guild Taxer",
+    "afsdjkljslkd"
+   ],
+   "value": 21,
+   "seen": "2026-12-18T23:51:08Z",
+   "headline": true
+  },
+  "kc-37": {
+   "id": "kc-37",
+   "cat": "boss",
+   "label": "Crazy Archaeologist",
+   "names": [
+    "Shanes Gay",
+    "HCWsuffrcate",
+    "suffrcate",
+    "Rarghie",
+    "Harder Ray"
+   ],
+   "value": 260,
+   "seen": "2026-12-18T23:51:08Z",
+   "headline": false
+  },
+  "kc-38": {
+   "id": "kc-38",
+   "cat": "boss",
+   "label": "Dagannoth Prime",
+   "names": [
+    "Ymoo",
+    "Ron Dash",
+    "RIP greeezy",
+    "YMQ",
+    "Jalla-aho"
+   ],
+   "value": 341,
+   "seen": "2026-12-18T23:51:08Z",
+   "headline": false
+  },
+  "kc-43": {
+   "id": "kc-43",
+   "cat": "boss",
+   "label": "Duke Sucellus",
+   "names": [
+    "Dan tini",
+    "Pukumon",
+    "bnuuy",
+    "JoeRoonScape",
+    "Absofruitly"
+   ],
+   "value": 115,
+   "seen": "2026-12-19T00:12:00Z",
+   "headline": true
+  },
+  "kc-44": {
+   "id": "kc-44",
+   "cat": "boss",
+   "label": "General Graardor",
+   "names": [
+    "HCW Prefire",
+    "Lil Hash X",
+    "HCW Arcane",
+    "Korasuu",
+    "hcalfa"
+   ],
+   "value": 540,
+   "seen": "2026-12-19T00:12:00Z",
+   "headline": false
+  },
+  "kc-45": {
+   "id": "kc-45",
+   "cat": "boss",
+   "label": "Giant Mole",
+   "names": [
+    "Stresssing",
+    "dorky ape",
+    "Hc4aMinute",
+    "Mortaring",
+    "skaterdy3"
+   ],
+   "value": 131,
+   "seen": "2026-12-19T00:12:00Z",
+   "headline": false
+  },
+  "kc-46": {
+   "id": "kc-46",
+   "cat": "boss",
+   "label": "Grotesque Guardians",
+   "names": [
+    "CLE o_o",
+    "Nollie Hard",
+    "Nonthaburi",
+    "HC Barbaric",
+    "Hc Murritus"
+   ],
+   "value": 610,
+   "seen": "2026-12-19T00:12:00Z",
+   "headline": false
+  },
+  "kc-47": {
+   "id": "kc-47",
+   "cat": "boss",
+   "label": "Hespori",
+   "names": [
+    "KadraWasHere",
+    "Kaalee Jeeno",
+    "blippybop",
+    "Vaix",
+    "HCWORLDBEIN"
+   ],
+   "value": 34,
+   "seen": "2026-12-19T00:12:00Z",
+   "headline": false
+  },
+  "kc-48": {
+   "id": "kc-48",
+   "cat": "boss",
+   "label": "Kalphite Queen",
+   "names": [
+    "Stresssing",
+    "TzHock Tuah",
+    "Sids Toys",
+    "Aloo Boss",
+    "Toe Gogurt"
+   ],
+   "value": 28,
+   "seen": "2026-12-19T00:12:00Z",
+   "headline": false
+  },
+  "kc-49": {
+   "id": "kc-49",
+   "cat": "boss",
+   "label": "King Black Dragon",
+   "names": [
+    "cchirpchirp",
+    "Funatsu",
+    "DowntownBum",
+    "StillStandin",
+    "Pixeliest"
+   ],
+   "value": 314,
+   "seen": "2026-12-19T00:12:00Z",
+   "headline": false
+  },
+  "kc-66": {
+   "id": "kc-66",
+   "cat": "boss",
+   "label": "Skotizo",
+   "names": [
+    "Wants hard C",
+    "GhostsAhoy4",
+    "Cold Is Old",
+    "bomboclat72",
+    "gatorgobbler"
+   ],
+   "value": 95,
+   "seen": "2026-12-19T00:12:00Z",
+   "headline": true
+  },
+  "kc-67": {
+   "id": "kc-67",
+   "cat": "boss",
+   "label": "Sol Heredit",
+   "names": [
+    "kebab49",
+    "infected bob",
+    "kermitjump69",
+    "grain 10"
+   ],
+   "value": 9,
+   "seen": "2026-12-19T00:12:00Z",
+   "headline": true
+  },
+  "kc-68": {
+   "id": "kc-68",
+   "cat": "boss",
+   "label": "Spindel",
+   "names": [
+    "tonalztician",
+    "rqwwqrqrqw",
+    "hugeandhardp",
+    "tendons",
+    "Wobert Chase"
+   ],
+   "value": 1165,
+   "seen": "2026-12-19T00:12:00Z",
+   "headline": false
+  },
+  "kc-69": {
+   "id": "kc-69",
+   "cat": "boss",
+   "label": "Tempoross",
+   "names": [
+    "HC God OB",
+    "HC Ho Li Puk",
+    "HC Liu Wang",
+    "HC Li HighT",
+    "rnoo"
+   ],
+   "value": 3654,
+   "seen": "2026-12-19T00:12:00Z",
+   "headline": false
+  },
+  "kc-70": {
+   "id": "kc-70",
+   "cat": "boss",
+   "label": "The Gauntlet",
+   "names": [
+    "BK_Crowner",
+    "Ember Island",
+    "DefNotAnExHC",
+    "TN1K CRAFT",
+    "TzTok-Merch"
+   ],
+   "value": 41,
+   "seen": "2026-12-19T00:12:00Z",
+   "headline": true
+  },
+  "kc-71": {
+   "id": "kc-71",
+   "cat": "boss",
+   "label": "The Corrupted Gauntlet",
+   "names": [
+    "LilTatakae",
+    "MlawOnOsu",
+    "pet bnuuy",
+    "R ui rr",
+    "87longbow341"
+   ],
+   "value": 807,
+   "seen": "2026-12-19T00:12:00Z",
+   "headline": true
+  },
+  "kc-72": {
+   "id": "kc-72",
+   "cat": "boss",
+   "label": "The Hueycoatl",
+   "names": [
+    "hcw fara",
+    "CC-HC PVM-CC",
+    "DejaVoodo",
+    "READING B00K",
+    "Immortal Ash"
+   ],
+   "value": 667,
+   "seen": "2026-12-19T00:12:00Z",
+   "headline": false
+  },
+  "kc-73": {
+   "id": "kc-73",
+   "cat": "boss",
+   "label": "The Leviathan",
+   "names": [
+    "Pukumon",
+    "Helt Cp",
+    "meplusdie"
+   ],
+   "value": 381,
+   "seen": "2026-12-19T00:12:00Z",
+   "headline": true
+  },
+  "kc-76": {
+   "id": "kc-76",
+   "cat": "raid",
+   "label": "Theatre of Blood",
+   "names": [
+    "eS2L",
+    "dayool",
+    "Rad0nks",
+    "mooky wooky1",
+    "Pigeons Moo"
+   ],
+   "value": 88,
+   "seen": "2026-12-19T00:22:11Z",
+   "headline": true
+  },
+  "kc-78": {
+   "id": "kc-78",
+   "cat": "raid",
+   "label": "The Fractured Archive",
+   "names": [
+    "Creamy Zussy",
+    "Mobile Suit",
+    "Hcw Deviate",
+    "hc mixiy",
+    "tittiez420"
+   ],
+   "value": 60,
+   "seen": "2026-12-19T00:22:11Z",
+   "headline": true
+  },
+  "kc-79": {
+   "id": "kc-79",
+   "cat": "boss",
+   "label": "Thermonuclear Smoke Devil",
+   "names": [
+    "IceHCW",
+    "Mr Mangetout",
+    "Raatuh",
+    "Root beers7",
+    "Pooping Days"
+   ],
+   "value": 616,
+   "seen": "2026-12-19T00:22:11Z",
+   "headline": false
+  },
+  "kc-80": {
+   "id": "kc-80",
+   "cat": "raid",
+   "label": "Tombs of Amascut",
+   "names": [
+    "DancyEmuHC",
+    "ho 5",
+    "Hammerman67",
+    "HCWPrayIPK",
+    "6ii"
+   ],
+   "value": 141,
+   "seen": "2026-12-19T00:22:11Z",
+   "headline": true
+  },
+  "kc-39": {
+   "id": "kc-39",
+   "cat": "boss",
+   "label": "Dagannoth Rex",
+   "names": [
+    "Pagy 3",
+    "Pagy 4",
+    "pagy 7",
+    "Pagy 0",
+    "byoalt"
+   ],
+   "value": 4971,
+   "seen": "2026-12-19T00:22:11Z",
+   "headline": false
+  },
+  "kc-40": {
+   "id": "kc-40",
+   "cat": "boss",
+   "label": "Dagannoth Supreme",
+   "names": [
+    "Ymoo",
+    "Ron Dash",
+    "YMQ",
+    "RIP greeezy",
+    "Rolly Slays"
+   ],
+   "value": 341,
+   "seen": "2026-12-19T00:22:11Z",
+   "headline": false
+  },
+  "kc-41": {
+   "id": "kc-41",
+   "cat": "boss",
+   "label": "Deranged Archaeologist",
+   "names": [
+    "I cant nosh",
+    "Fat_Ph1lly",
+    "Orion Kro I",
+    "Vellek",
+    "SlayTheHC"
+   ],
+   "value": 1362,
+   "seen": "2026-12-19T00:22:11Z",
+   "headline": false
+  },
+  "kc-42": {
+   "id": "kc-42",
+   "cat": "boss",
+   "label": "Doom of Mokhaiotl",
+   "names": [
+    "TzTtoz",
+    "lCannotdie",
+    "OliveGarden",
+    "s2lkilledme",
+    "grain 10"
+   ],
+   "value": 472,
+   "seen": "2026-12-19T00:22:11Z",
+   "headline": true
+  },
+  "kc-74": {
+   "id": "kc-74",
+   "cat": "boss",
+   "label": "The Royal Titans",
+   "names": [
+    "HC Berch",
+    "hcalfa",
+    "KongGulerod9",
+    "o Adzy",
+    "Emo Goth"
+   ],
+   "value": 1281,
+   "seen": "2026-12-19T00:22:11Z",
+   "headline": false
+  },
+  "kc-75": {
+   "id": "kc-75",
+   "cat": "boss",
+   "label": "The Whisperer",
+   "names": [
+    "Pukumon",
+    "Absofruitly",
+    "Helt Cp",
+    "LovLance"
+   ],
+   "value": 304,
+   "seen": "2026-12-19T00:22:11Z",
+   "headline": true
+  }
+ },
+ "cursor": 2,
+ "max_total": 2376,
+ "total_categories": 105
+}
