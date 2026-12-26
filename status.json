@@ -1,0 +1,62 @@
+{
+ "last_run": "2026-12-26T19:15:02Z",
+ "steps": {
+  "population": {
+   "ok": true,
+   "at": "2026-12-26T19:10:21Z",
+   "ms": 267
+  },
+  "watcher": {
+   "ok": true,
+   "at": "2026-12-26T19:10:21Z",
+   "ms": 8555
+  },
+  "hiscores": {
+   "ok": true,
+   "at": "2026-12-26T19:10:30Z",
+   "ms": 69726
+  },
+  "firsts": {
+   "ok": true,
+   "at": "2026-12-26T19:11:39Z",
+   "ms": 1909
+  },
+  "graveyard": {
+   "ok": true,
+   "at": "2026-12-26T19:11:41Z",
+   "ms": 200721
+  },
+  "xposts": {
+   "ok": true,
+   "at": "2026-12-26T19:15:02Z",
+   "ms": 165
+  }
+ },
+ "graveyard": {
+  "mode": "hiscore_oldschool_hardcore_mains",
+  "page_scan": "ok",
+  "relay": true,
+  "pages": 1837,
+  "stop": 1083,
+  "min_total": 300,
+  "new_deaths": 1,
+  "requests": 179,
+  "cycle_page": 1005,
+  "tracking": {
+   "tracked": 2857,
+   "added": 0,
+   "checked": 71,
+   "deaths": 0,
+   "errors": 0,
+   "unchecked": 0
+  }
+ },
+ "last_ok": {
+  "population": "2026-12-26T19:10:21Z",
+  "watcher": "2026-12-26T19:10:21Z",
+  "hiscores": "2026-12-26T19:10:30Z",
+  "firsts": "2026-12-26T19:11:39Z",
+  "graveyard": "2026-12-26T19:11:41Z",
+  "xposts": "2026-12-26T19:15:02Z"
+ }
+}
